@@ -1,0 +1,3 @@
+/workspaces/build/opennav_docking_msgs/rosidl_adapter/opennav_docking_msgs:action/DockRobot.idl
+/workspaces/build/opennav_docking_msgs/rosidl_adapter/opennav_docking_msgs:action/UndockRobot.idl
+/workspaces/build/opennav_docking_msgs/rosidl_adapter/opennav_docking_msgs:srv/ReloadDatabase.idl

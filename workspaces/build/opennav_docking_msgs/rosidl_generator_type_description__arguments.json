@@ -1,0 +1,18 @@
+{
+  "package_name": "opennav_docking_msgs",
+  "output_dir": "/workspaces/build/opennav_docking_msgs/rosidl_generator_type_description/opennav_docking_msgs",
+  "idl_tuples": [
+    "/workspaces/build/opennav_docking_msgs/rosidl_adapter/opennav_docking_msgs:action/DockRobot.idl",
+    "/workspaces/build/opennav_docking_msgs/rosidl_adapter/opennav_docking_msgs:action/UndockRobot.idl",
+    "/workspaces/build/opennav_docking_msgs/rosidl_adapter/opennav_docking_msgs:srv/ReloadDatabase.idl"
+  ],
+  "include_paths": [
+    "builtin_interfaces:/opt/ros/jazzy/share/builtin_interfaces",
+    "geometry_msgs:/opt/ros/jazzy/share/geometry_msgs",
+    "std_msgs:/opt/ros/jazzy/share/std_msgs",
+    "action_msgs:/opt/ros/jazzy/share/action_msgs",
+    "unique_identifier_msgs:/opt/ros/jazzy/share/unique_identifier_msgs",
+    "service_msgs:/opt/ros/jazzy/share/service_msgs",
+    "nav_msgs:/opt/ros/jazzy/share/nav_msgs"
+  ]
+}

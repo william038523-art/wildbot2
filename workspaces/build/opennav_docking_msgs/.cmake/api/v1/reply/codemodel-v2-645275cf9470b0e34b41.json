@@ -1,0 +1,242 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-3ee8cf332e916916252d.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				},
+				{
+					"build" : "opennav_docking_msgs__py",
+					"jsonFile" : "directory-opennav_docking_msgs__py-0e9bd6123982b1e601c1.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/workspaces/build/opennav_docking_msgs/opennav_docking_msgs__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "opennav_docking_msgs",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_opennav_docking_msgs_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_opennav_docking_msgs_egg-8910f8603df02d86c429.json",
+					"name" : "ament_cmake_python_build_opennav_docking_msgs_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_opennav_docking_msgs::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_opennav_docking_msgs-41153499d28900463b39.json",
+					"name" : "ament_cmake_python_copy_opennav_docking_msgs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "opennav_docking_msgs::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-opennav_docking_msgs-fa4d73fb25535a1fc15b.json",
+					"name" : "opennav_docking_msgs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "opennav_docking_msgs__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-opennav_docking_msgs__cpp-3d26516a57243eeca9cb.json",
+					"name" : "opennav_docking_msgs__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "opennav_docking_msgs__py::@e3f226644bb32218a92d",
+					"jsonFile" : "target-opennav_docking_msgs__py-dac7e8399c253a68083f.json",
+					"name" : "opennav_docking_msgs__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "opennav_docking_msgs__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-opennav_docking_msgs__rosidl_generator_c-42f41bef2ba13a60e778.json",
+					"name" : "opennav_docking_msgs__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "opennav_docking_msgs__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-opennav_docking_msgs__rosidl_generator_py-2f1ca6328cf59f1b8687.json",
+					"name" : "opennav_docking_msgs__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "opennav_docking_msgs__rosidl_generator_type_description::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-opennav_docking_msgs__rosidl_generator_type_description-aa355857f9fd1d656ea9.json",
+					"name" : "opennav_docking_msgs__rosidl_generator_type_description",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "opennav_docking_msgs__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-opennav_docking_msgs__rosidl_typesupport_c-552224f5eec3fdab0165.json",
+					"name" : "opennav_docking_msgs__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "opennav_docking_msgs__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-opennav_docking_msgs__rosidl_typesupport_cpp-34e366478f9577ebab06.json",
+					"name" : "opennav_docking_msgs__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "opennav_docking_msgs__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-opennav_docking_msgs__rosidl_typesupport_fastrtps_c-019526563623d03e7dc2.json",
+					"name" : "opennav_docking_msgs__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "opennav_docking_msgs__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-opennav_docking_msgs__rosidl_typesupport_fastrtps_cpp-3cf90c41b8f16de92872.json",
+					"name" : "opennav_docking_msgs__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "opennav_docking_msgs__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-opennav_docking_msgs__rosidl_typesupport_introspection_c-4a5172bda3ca43e909af.json",
+					"name" : "opennav_docking_msgs__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "opennav_docking_msgs__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-opennav_docking_msgs__rosidl_typesupport_introspection_cpp-969cd1d3f5f5109e4def.json",
+					"name" : "opennav_docking_msgs__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "opennav_docking_msgs_s__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-opennav_docking_msgs_s__rosidl_typesupport_c-a6f18967718ff09b08e6.json",
+					"name" : "opennav_docking_msgs_s__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "opennav_docking_msgs_s__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-opennav_docking_msgs_s__rosidl_typesupport_fastrtps_c-691f96e8cdc5e939242e.json",
+					"name" : "opennav_docking_msgs_s__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "opennav_docking_msgs_s__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-opennav_docking_msgs_s__rosidl_typesupport_introspection_c-afcb49a3ffc7b30a3895.json",
+					"name" : "opennav_docking_msgs_s__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "opennav_docking_msgs_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-opennav_docking_msgs_uninstall-16e0c2b278ab51fd93b9.json",
+					"name" : "opennav_docking_msgs_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-72ed714272b7fce5b65d.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/workspaces/build/opennav_docking_msgs",
+		"source" : "/workspaces/src/opennav_docking_msgs"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

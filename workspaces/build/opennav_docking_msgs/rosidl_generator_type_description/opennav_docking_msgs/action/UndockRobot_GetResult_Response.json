@@ -1,0 +1,66 @@
+{
+  "type_description_msg": {
+    "type_description": {
+      "type_name": "opennav_docking_msgs/action/UndockRobot_GetResult_Response",
+      "fields": [
+        {
+          "name": "status",
+          "type": {
+            "type_id": 2,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        },
+        {
+          "name": "result",
+          "type": {
+            "type_id": 1,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": "opennav_docking_msgs/action/UndockRobot_Result"
+          },
+          "default_value": ""
+        }
+      ]
+    },
+    "referenced_type_descriptions": [
+      {
+        "type_name": "opennav_docking_msgs/action/UndockRobot_Result",
+        "fields": [
+          {
+            "name": "success",
+            "type": {
+              "type_id": 15,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": ""
+            },
+            "default_value": "True"
+          },
+          {
+            "name": "error_code",
+            "type": {
+              "type_id": 5,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": ""
+            },
+            "default_value": "0"
+          }
+        ]
+      }
+    ]
+  },
+  "type_hashes": [
+    {
+      "type_name": "opennav_docking_msgs/action/UndockRobot_GetResult_Response",
+      "hash_string": "RIHS01_10d367ab1acd8366a95f1872b70e53a585395d0c187e418e6495cca8db4a18af"
+    },
+    {
+      "type_name": "opennav_docking_msgs/action/UndockRobot_Result",
+      "hash_string": "RIHS01_c47ba494e19f791a75c07d9e09907024bcb5ca69a1ea03cb20944b0354c3a704"
+    }
+  ]
+}

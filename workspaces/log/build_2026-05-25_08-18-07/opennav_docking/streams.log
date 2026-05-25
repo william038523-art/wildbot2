@@ -1,0 +1,168 @@
+[0.022s] Invoking command in '/workspaces/build/opennav_docking': AMENT_PREFIX_PATH=/workspaces/install/opennav_docking_core:/workspaces/install/opennav_docking_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspaces/install/opennav_docking_core:/workspaces/install/opennav_docking_msgs:/robot_ws/install/orbbec_description:/robot_ws/install/orbbec_camera:/robot_ws/install/orbbec_camera_msgs:/robot_ws/install/oradar_lidar:/robot_ws/install/kros_car:/robot_ws/install/kros_car_description:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/robot_ws/install/lidar_pkg:/opt/ros/jazzy LD_LIBRARY_PATH=/workspaces/install/opennav_docking_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake /workspaces/src/opennav_docking -DCMAKE_INSTALL_PREFIX=/workspaces/install/opennav_docking
+[0.108s] -- The C compiler identification is GNU 13.3.0
+[0.188s] -- The CXX compiler identification is GNU 13.3.0
+[0.219s] -- Detecting C compiler ABI info
+[0.390s] -- Detecting C compiler ABI info - done
+[0.403s] -- Check for working C compiler: /usr/lib/ccache/cc - skipped
+[0.403s] -- Detecting C compile features
+[0.404s] -- Detecting C compile features - done
+[0.427s] -- Detecting CXX compiler ABI info
+[0.572s] -- Detecting CXX compiler ABI info - done
+[0.580s] -- Check for working CXX compiler: /usr/lib/ccache/c++ - skipped
+[0.581s] -- Detecting CXX compile features
+[0.581s] -- Detecting CXX compile features - done
+[0.585s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.798s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.997s] -- Found angles: 1.16.1 (/opt/ros/jazzy/share/angles/cmake)
+[1.002s] -- Found rclcpp: 28.1.16 (/opt/ros/jazzy/share/rclcpp/cmake)
+[1.064s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[1.086s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[1.104s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.128s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.252s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[1.263s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[1.402s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[1.428s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[1.477s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.606s] -- Found rclcpp_action: 28.1.16 (/opt/ros/jazzy/share/rclcpp_action/cmake)
+[1.668s] -- Found rclcpp_lifecycle: 28.1.16 (/opt/ros/jazzy/share/rclcpp_lifecycle/cmake)
+[1.728s] -- Found rclcpp_components: 28.1.16 (/opt/ros/jazzy/share/rclcpp_components/cmake)
+[1.768s] -- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)
+[1.797s] -- Found sensor_msgs: 5.3.6 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+[1.848s] -- Found visualization_msgs: 5.3.6 (/opt/ros/jazzy/share/visualization_msgs/cmake)
+[1.906s] -- Found nav2_msgs: 1.3.11 (/opt/ros/jazzy/share/nav2_msgs/cmake)
+[2.033s] -- Found nav2_util: 1.3.11 (/opt/ros/jazzy/share/nav2_util/cmake)
+[2.110s] -- Found eigen3_cmake_module: 0.3.0 (/opt/ros/jazzy/share/eigen3_cmake_module/cmake)
+[2.111s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[2.111s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[2.164s] -- Found pluginlib: 5.4.4 (/opt/ros/jazzy/share/pluginlib/cmake)
+[2.172s] -- Found yaml_cpp_vendor: 9.0.1 (/opt/ros/jazzy/share/yaml_cpp_vendor/cmake)
+[2.172s] -- Setting yaml-cpp_DIR to: '/opt/ros/jazzy/share/yaml_cpp_vendor/cmake/../../../opt/yaml_cpp_vendor/share/cmake/yaml-cpp'
+[2.173s] -- Found opennav_docking_msgs: 0.0.2 (/workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/cmake)
+[2.206s] -- Found opennav_docking_core: 0.0.2 (/workspaces/install/opennav_docking_core/share/opennav_docking_core/cmake)
+[2.280s] -- Found ament_lint_auto: 0.17.4 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[2.283s] -- Found ament_cmake_gtest: 2.5.5 (/opt/ros/jazzy/share/ament_cmake_gtest/cmake)
+[2.286s] -- Found ament_cmake_pytest: 2.5.5 (/opt/ros/jazzy/share/ament_cmake_pytest/cmake)
+[2.428s] -- Found gtest sources under '/opt/ros/jazzy/src/gtest_vendor': C++ tests using 'Google Test' will be built
+[2.431s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[2.591s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[2.593s] -- Found Threads: TRUE  
+[3.100s] -- Added test 'copyright' to check source files copyright and LICENSE
+[3.102s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[3.103s] -- Configured cppcheck include dirs: /workspaces/src/opennav_docking/include
+[3.103s] -- Configured cppcheck exclude dirs and/or files: 
+[3.105s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[3.105s] -- Configured cpplint exclude dirs and/or files: 
+[3.105s] -- Added test 'flake8' to check Python code syntax and style conventions
+[3.105s] -- Configured 'flake8' exclude dirs and/or files: 
+[3.106s] -- Added test 'lint_cmake' to check CMake code style
+[3.107s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[3.109s] -- Added test 'uncrustify' to check C / C++ code style
+[3.109s] -- Configured uncrustify additional arguments: 
+[3.109s] -- Added test 'xmllint' to check XML markup files
+[3.112s] -- Configuring done (3.1s)
+[3.306s] -- Generating done (0.1s)
+[3.338s] -- Build files have been written to: /workspaces/build/opennav_docking
+[3.358s] Invoked command in '/workspaces/build/opennav_docking' returned '0': AMENT_PREFIX_PATH=/workspaces/install/opennav_docking_core:/workspaces/install/opennav_docking_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspaces/install/opennav_docking_core:/workspaces/install/opennav_docking_msgs:/robot_ws/install/orbbec_description:/robot_ws/install/orbbec_camera:/robot_ws/install/orbbec_camera_msgs:/robot_ws/install/oradar_lidar:/robot_ws/install/kros_car:/robot_ws/install/kros_car_description:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/robot_ws/install/lidar_pkg:/opt/ros/jazzy LD_LIBRARY_PATH=/workspaces/install/opennav_docking_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake /workspaces/src/opennav_docking -DCMAKE_INSTALL_PREFIX=/workspaces/install/opennav_docking
+[3.360s] Invoking command in '/workspaces/build/opennav_docking': AMENT_PREFIX_PATH=/workspaces/install/opennav_docking_core:/workspaces/install/opennav_docking_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspaces/install/opennav_docking_core:/workspaces/install/opennav_docking_msgs:/robot_ws/install/orbbec_description:/robot_ws/install/orbbec_camera:/robot_ws/install/orbbec_camera_msgs:/robot_ws/install/oradar_lidar:/robot_ws/install/kros_car:/robot_ws/install/kros_car_description:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/robot_ws/install/lidar_pkg:/opt/ros/jazzy LD_LIBRARY_PATH=/workspaces/install/opennav_docking_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /workspaces/build/opennav_docking -- -j22 -l22
+[3.442s] [  3%] [32mBuilding CXX object test/CMakeFiles/test_dock.dir/testing_dock.cpp.o[0m
+[3.446s] [  6%] [32mBuilding CXX object gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o[0m
+[3.447s] [  9%] [32mBuilding CXX object CMakeFiles/opennav_docking_core.dir/src/navigator.cpp.o[0m
+[3.448s] [ 12%] [32mBuilding CXX object CMakeFiles/opennav_docking_core.dir/src/docking_server.cpp.o[0m
+[3.449s] [ 15%] [32mBuilding CXX object CMakeFiles/opennav_docking_core.dir/src/dock_database.cpp.o[0m
+[3.450s] [ 18%] [32mBuilding CXX object CMakeFiles/nav_type_selector.dir/src/nav_type_selector.cpp.o[0m
+[3.451s] [ 21%] [32mBuilding CXX object CMakeFiles/opennav_docking_core.dir/src/controller.cpp.o[0m
+[3.456s] [ 24%] [32mBuilding CXX object gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o[0m
+[3.467s] [ 27%] [32mBuilding CXX object CMakeFiles/pose_filter.dir/src/pose_filter.cpp.o[0m
+[4.790s] [ 30%] [32m[1mLinking CXX static library libgtest_main.a[0m
+[4.831s] [ 30%] Built target gtest_main
+[7.014s] [ 33%] [32m[1mLinking CXX shared library libpose_filter.so[0m
+[7.196s] [ 33%] Built target pose_filter
+[7.596s] [ 36%] [32m[1mLinking CXX static library libgtest.a[0m
+[7.623s] [ 39%] [32m[1mLinking CXX shared library libtest_dock.so[0m
+[7.647s] [ 39%] Built target gtest
+[7.814s] [ 39%] Built target test_dock
+[10.120s] [ 42%] [32m[1mLinking CXX shared library libnav_type_selector.so[0m
+[10.459s] [ 42%] Built target nav_type_selector
+[10.491s] [ 45%] [32mBuilding CXX object CMakeFiles/simple_charging_dock.dir/src/simple_charging_dock.cpp.o[0m
+[21.945s] [ 48%] [32m[1mLinking CXX shared library libopennav_docking_core.so[0m
+[23.338s] [ 48%] Built target opennav_docking_core
+[23.368s] [ 51%] [32mBuilding CXX object CMakeFiles/opennav_docking.dir/src/main.cpp.o[0m
+[23.372s] [ 54%] [32mBuilding CXX object test/CMakeFiles/test_pose_filter.dir/test_pose_filter.cpp.o[0m
+[23.376s] [ 57%] [32mBuilding CXX object test/CMakeFiles/test_utils.dir/test_utils.cpp.o[0m
+[23.379s] [ 63%] [32mBuilding CXX object test/CMakeFiles/test_docking_server_unit.dir/test_docking_server_unit.cpp.o[0m
+[23.379s] [ 63%] [32mBuilding CXX object test/CMakeFiles/test_navigator.dir/test_navigator.cpp.o[0m
+[23.379s] [ 66%] [32mBuilding CXX object test/CMakeFiles/test_dock_database.dir/test_dock_database.cpp.o[0m
+[23.388s] [ 69%] [32mBuilding CXX object test/CMakeFiles/test_controller.dir/test_controller.cpp.o[0m
+[26.785s] [ 72%] [32m[1mLinking CXX shared library libsimple_charging_dock.so[0m
+[27.204s] [ 75%] [32m[1mLinking CXX executable test_pose_filter[0m
+[27.538s] [ 75%] Built target test_pose_filter
+[27.737s] [ 75%] Built target simple_charging_dock
+[27.758s] [ 78%] [32mBuilding CXX object test/CMakeFiles/test_simple_charging_dock.dir/test_simple_charging_dock.cpp.o[0m
+[28.423s] [ 81%] [32m[1mLinking CXX executable test_controller[0m
+[29.315s] [ 84%] [32m[1mLinking CXX executable opennav_docking[0m
+[29.385s] [ 84%] Built target test_controller
+[29.406s] [ 87%] [32m[1mLinking CXX executable test_utils[0m
+[29.816s] [ 87%] Built target test_utils
+[30.048s] [ 87%] Built target opennav_docking
+[31.010s] [ 90%] [32m[1mLinking CXX executable test_dock_database[0m
+[31.070s] [ 93%] [32m[1mLinking CXX executable test_navigator[0m
+[32.078s] [ 93%] Built target test_dock_database
+[32.167s] [ 93%] Built target test_navigator
+[33.245s] [ 96%] [32m[1mLinking CXX executable test_docking_server_unit[0m
+[34.409s] [ 96%] Built target test_docking_server_unit
+[36.799s] [100%] [32m[1mLinking CXX executable test_simple_charging_dock[0m
+[37.628s] [100%] Built target test_simple_charging_dock
+[37.644s] Invoked command in '/workspaces/build/opennav_docking' returned '0': AMENT_PREFIX_PATH=/workspaces/install/opennav_docking_core:/workspaces/install/opennav_docking_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspaces/install/opennav_docking_core:/workspaces/install/opennav_docking_msgs:/robot_ws/install/orbbec_description:/robot_ws/install/orbbec_camera:/robot_ws/install/orbbec_camera_msgs:/robot_ws/install/oradar_lidar:/robot_ws/install/kros_car:/robot_ws/install/kros_car_description:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/robot_ws/install/lidar_pkg:/opt/ros/jazzy LD_LIBRARY_PATH=/workspaces/install/opennav_docking_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /workspaces/build/opennav_docking -- -j22 -l22
+[37.646s] Invoking command in '/workspaces/build/opennav_docking': AMENT_PREFIX_PATH=/workspaces/install/opennav_docking_core:/workspaces/install/opennav_docking_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspaces/install/opennav_docking_core:/workspaces/install/opennav_docking_msgs:/robot_ws/install/orbbec_description:/robot_ws/install/orbbec_camera:/robot_ws/install/orbbec_camera_msgs:/robot_ws/install/oradar_lidar:/robot_ws/install/kros_car:/robot_ws/install/kros_car_description:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/robot_ws/install/lidar_pkg:/opt/ros/jazzy LD_LIBRARY_PATH=/workspaces/install/opennav_docking_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --install /workspaces/build/opennav_docking
+[37.659s] -- Install configuration: ""
+[37.659s] -- Installing: /workspaces/install/opennav_docking/share/opennav_docking/plugins.xml
+[37.659s] -- Installing: /workspaces/install/opennav_docking/lib/libopennav_docking_core.so
+[37.674s] -- Set non-toolchain portion of runtime path of "/workspaces/install/opennav_docking/lib/libopennav_docking_core.so" to ""
+[37.674s] -- Installing: /workspaces/install/opennav_docking/lib/libnav_type_selector.so
+[37.675s] -- Set non-toolchain portion of runtime path of "/workspaces/install/opennav_docking/lib/libnav_type_selector.so" to ""
+[37.675s] -- Installing: /workspaces/install/opennav_docking/lib/libpose_filter.so
+[37.675s] -- Set non-toolchain portion of runtime path of "/workspaces/install/opennav_docking/lib/libpose_filter.so" to ""
+[37.675s] -- Installing: /workspaces/install/opennav_docking/lib/libsimple_charging_dock.so
+[37.683s] -- Set non-toolchain portion of runtime path of "/workspaces/install/opennav_docking/lib/libsimple_charging_dock.so" to ""
+[37.683s] -- Installing: /workspaces/install/opennav_docking/lib/opennav_docking/opennav_docking
+[37.683s] -- Set non-toolchain portion of runtime path of "/workspaces/install/opennav_docking/lib/opennav_docking/opennav_docking" to ""
+[37.683s] -- Installing: /workspaces/install/opennav_docking/include/
+[37.683s] -- Installing: /workspaces/install/opennav_docking/include//opennav_docking
+[37.684s] -- Installing: /workspaces/install/opennav_docking/include//opennav_docking/navigator.hpp
+[37.684s] -- Installing: /workspaces/install/opennav_docking/include//opennav_docking/docking_server.hpp
+[37.684s] -- Installing: /workspaces/install/opennav_docking/include//opennav_docking/nav_type_selector.hpp
+[37.684s] -- Installing: /workspaces/install/opennav_docking/include//opennav_docking/utils.hpp
+[37.684s] -- Installing: /workspaces/install/opennav_docking/include//opennav_docking/controller.hpp
+[37.684s] -- Installing: /workspaces/install/opennav_docking/include//opennav_docking/types.hpp
+[37.684s] -- Installing: /workspaces/install/opennav_docking/include//opennav_docking/pose_filter.hpp
+[37.684s] -- Installing: /workspaces/install/opennav_docking/include//opennav_docking/simple_charging_dock.hpp
+[37.684s] -- Installing: /workspaces/install/opennav_docking/include//opennav_docking/dock_database.hpp
+[37.684s] -- Installing: /workspaces/install/opennav_docking/share/opennav_docking/test_dock_file.yaml
+[37.684s] -- Installing: /workspaces/install/opennav_docking/share/opennav_docking/environment/library_path.sh
+[37.685s] -- Installing: /workspaces/install/opennav_docking/share/opennav_docking/environment/library_path.dsv
+[37.685s] -- Installing: /workspaces/install/opennav_docking/share/ament_index/resource_index/package_run_dependencies/opennav_docking
+[37.685s] -- Installing: /workspaces/install/opennav_docking/share/ament_index/resource_index/parent_prefix_path/opennav_docking
+[37.685s] -- Installing: /workspaces/install/opennav_docking/share/opennav_docking/environment/ament_prefix_path.sh
+[37.685s] -- Installing: /workspaces/install/opennav_docking/share/opennav_docking/environment/ament_prefix_path.dsv
+[37.685s] -- Installing: /workspaces/install/opennav_docking/share/opennav_docking/environment/path.sh
+[37.685s] -- Installing: /workspaces/install/opennav_docking/share/opennav_docking/environment/path.dsv
+[37.685s] -- Installing: /workspaces/install/opennav_docking/share/opennav_docking/local_setup.bash
+[37.685s] -- Installing: /workspaces/install/opennav_docking/share/opennav_docking/local_setup.sh
+[37.685s] -- Installing: /workspaces/install/opennav_docking/share/opennav_docking/local_setup.zsh
+[37.686s] -- Installing: /workspaces/install/opennav_docking/share/opennav_docking/local_setup.dsv
+[37.686s] -- Installing: /workspaces/install/opennav_docking/share/opennav_docking/package.dsv
+[37.686s] -- Installing: /workspaces/install/opennav_docking/share/ament_index/resource_index/packages/opennav_docking
+[37.686s] -- Installing: /workspaces/install/opennav_docking/share/ament_index/resource_index/opennav_docking_core__pluginlib__plugin/opennav_docking
+[37.686s] -- Installing: /workspaces/install/opennav_docking/share/ament_index/resource_index/rclcpp_components/opennav_docking
+[37.686s] -- Installing: /workspaces/install/opennav_docking/share/opennav_docking/cmake/ament_cmake_export_include_directories-extras.cmake
+[37.686s] -- Installing: /workspaces/install/opennav_docking/share/opennav_docking/cmake/ament_cmake_export_libraries-extras.cmake
+[37.686s] -- Installing: /workspaces/install/opennav_docking/share/opennav_docking/cmake/ament_cmake_export_dependencies-extras.cmake
+[37.686s] -- Installing: /workspaces/install/opennav_docking/share/opennav_docking/cmake/opennav_dockingConfig.cmake
+[37.686s] -- Installing: /workspaces/install/opennav_docking/share/opennav_docking/cmake/opennav_dockingConfig-version.cmake
+[37.686s] -- Installing: /workspaces/install/opennav_docking/share/opennav_docking/package.xml
+[37.687s] -- Installing: /workspaces/install/opennav_docking/lib/libtest_dock.so
+[37.687s] -- Set non-toolchain portion of runtime path of "/workspaces/install/opennav_docking/lib/libtest_dock.so" to ""
+[37.687s] -- Up-to-date: /workspaces/install/opennav_docking/share/opennav_docking/environment/library_path.sh
+[37.688s] -- Up-to-date: /workspaces/install/opennav_docking/share/opennav_docking/environment/library_path.dsv
+[37.689s] Invoked command in '/workspaces/build/opennav_docking' returned '0': AMENT_PREFIX_PATH=/workspaces/install/opennav_docking_core:/workspaces/install/opennav_docking_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspaces/install/opennav_docking_core:/workspaces/install/opennav_docking_msgs:/robot_ws/install/orbbec_description:/robot_ws/install/orbbec_camera:/robot_ws/install/orbbec_camera_msgs:/robot_ws/install/oradar_lidar:/robot_ws/install/kros_car:/robot_ws/install/kros_car_description:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/robot_ws/install/lidar_pkg:/opt/ros/jazzy LD_LIBRARY_PATH=/workspaces/install/opennav_docking_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --install /workspaces/build/opennav_docking

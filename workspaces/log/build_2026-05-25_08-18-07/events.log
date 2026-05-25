@@ -1,0 +1,1226 @@
+[0.000000] (-) TimerEvent: {}
+[0.000191] (opennav_docking_msgs) JobQueued: {'identifier': 'opennav_docking_msgs', 'dependencies': OrderedDict()}
+[0.000238] (wildbot_navigation) JobQueued: {'identifier': 'wildbot_navigation', 'dependencies': OrderedDict()}
+[0.000267] (opennav_docking_core) JobQueued: {'identifier': 'opennav_docking_core', 'dependencies': OrderedDict({'opennav_docking_msgs': '/workspaces/install/opennav_docking_msgs'})}
+[0.000294] (wildbot_strategy) JobQueued: {'identifier': 'wildbot_strategy', 'dependencies': OrderedDict({'opennav_docking_msgs': '/workspaces/install/opennav_docking_msgs'})}
+[0.000313] (opennav_docking) JobQueued: {'identifier': 'opennav_docking', 'dependencies': OrderedDict({'opennav_docking_msgs': '/workspaces/install/opennav_docking_msgs', 'opennav_docking_core': '/workspaces/install/opennav_docking_core'})}
+[0.000336] (opennav_docking_msgs) JobStarted: {'identifier': 'opennav_docking_msgs'}
+[0.007585] (wildbot_navigation) JobStarted: {'identifier': 'wildbot_navigation'}
+[0.013648] (opennav_docking_msgs) JobProgress: {'identifier': 'opennav_docking_msgs', 'progress': 'cmake'}
+[0.014497] (opennav_docking_msgs) Command: {'cmd': ['/usr/bin/cmake', '/workspaces/src/opennav_docking_msgs', '-DCMAKE_INSTALL_PREFIX=/workspaces/install/opennav_docking_msgs'], 'cwd': '/workspaces/build/opennav_docking_msgs', 'env': OrderedDict({'HISTFILESIZE': '2147450879', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/sdformat_vendor/share/gz', 'HOSTNAME': '5acb1b49cd3d', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/robot_ws/install/orbbec_camera/lib:/robot_ws/install/orbbec_camera_msgs/lib:/robot_ws/install/kros_car/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'LESS': '-R', 'HOME': '/root', 'LSCOLORS': 'Gxfxcxdxdxegedabagacad', 'ROS_PYTHON_VERSION': '3', 'PAGER': 'less', 'COLCON_PREFIX_PATH': '/robot_ws/install', 'ROS_DISTRO': 'jazzy', 'OSH': '/root/.oh-my-bash', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm', 'DRIVER_WS': '/robot_ws', 'PATH': '/usr/lib/ccache:/robot_ws/install/oradar_lidar/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'HISTSIZE': '2147450879', 'LANG': 'C.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'ROS_DOMAIN_ID': '0', 'AMENT_PREFIX_PATH': '/robot_ws/install/orbbec_description:/robot_ws/install/orbbec_camera:/robot_ws/install/orbbec_camera_msgs:/robot_ws/install/oradar_lidar:/robot_ws/install/lidar_pkg:/robot_ws/install/kros_car:/robot_ws/install/kros_car_description:/opt/ros/jazzy', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/workspaces/build/opennav_docking_msgs', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/robot_ws/install/orbbec_camera_msgs/lib/python3.12/site-packages:/robot_ws/build/lidar_pkg:/robot_ws/install/lidar_pkg/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/robot_ws/install/orbbec_description:/robot_ws/install/orbbec_camera:/robot_ws/install/orbbec_camera_msgs:/robot_ws/install/oradar_lidar:/robot_ws/install/kros_car:/robot_ws/install/kros_car_description:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/robot_ws/install/lidar_pkg:/opt/ros/jazzy', 'ROS2_WS': '/workspaces'}), 'shell': False}
+[0.023541] (wildbot_navigation) JobProgress: {'identifier': 'wildbot_navigation', 'progress': 'cmake'}
+[0.025168] (wildbot_navigation) Command: {'cmd': ['/usr/bin/cmake', '/workspaces/src/wildbot_navigation', '-DCMAKE_INSTALL_PREFIX=/workspaces/install/wildbot_navigation'], 'cwd': '/workspaces/build/wildbot_navigation', 'env': OrderedDict({'HISTFILESIZE': '2147450879', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/sdformat_vendor/share/gz', 'HOSTNAME': '5acb1b49cd3d', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/robot_ws/install/orbbec_camera/lib:/robot_ws/install/orbbec_camera_msgs/lib:/robot_ws/install/kros_car/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'LESS': '-R', 'HOME': '/root', 'LSCOLORS': 'Gxfxcxdxdxegedabagacad', 'ROS_PYTHON_VERSION': '3', 'PAGER': 'less', 'COLCON_PREFIX_PATH': '/robot_ws/install', 'ROS_DISTRO': 'jazzy', 'OSH': '/root/.oh-my-bash', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm', 'DRIVER_WS': '/robot_ws', 'PATH': '/usr/lib/ccache:/robot_ws/install/oradar_lidar/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'HISTSIZE': '2147450879', 'LANG': 'C.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'ROS_DOMAIN_ID': '0', 'AMENT_PREFIX_PATH': '/robot_ws/install/orbbec_description:/robot_ws/install/orbbec_camera:/robot_ws/install/orbbec_camera_msgs:/robot_ws/install/oradar_lidar:/robot_ws/install/lidar_pkg:/robot_ws/install/kros_car:/robot_ws/install/kros_car_description:/opt/ros/jazzy', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/workspaces/build/wildbot_navigation', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/robot_ws/install/orbbec_camera_msgs/lib/python3.12/site-packages:/robot_ws/build/lidar_pkg:/robot_ws/install/lidar_pkg/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/robot_ws/install/orbbec_description:/robot_ws/install/orbbec_camera:/robot_ws/install/orbbec_camera_msgs:/robot_ws/install/oradar_lidar:/robot_ws/install/kros_car:/robot_ws/install/kros_car_description:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/robot_ws/install/lidar_pkg:/opt/ros/jazzy', 'ROS2_WS': '/workspaces'}), 'shell': False}
+[0.098387] (-) TimerEvent: {}
+[0.101141] (wildbot_navigation) StdoutLine: {'line': b'-- The C compiler identification is GNU 13.3.0\n'}
+[0.104550] (opennav_docking_msgs) StdoutLine: {'line': b'-- The C compiler identification is GNU 13.3.0\n'}
+[0.196889] (wildbot_navigation) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 13.3.0\n'}
+[0.198584] (-) TimerEvent: {}
+[0.209064] (opennav_docking_msgs) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 13.3.0\n'}
+[0.237732] (wildbot_navigation) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.241967] (opennav_docking_msgs) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.298761] (-) TimerEvent: {}
+[0.399242] (-) TimerEvent: {}
+[0.422264] (opennav_docking_msgs) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.422780] (wildbot_navigation) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.446492] (opennav_docking_msgs) StdoutLine: {'line': b'-- Check for working C compiler: /usr/lib/ccache/cc - skipped\n'}
+[0.446930] (wildbot_navigation) StdoutLine: {'line': b'-- Check for working C compiler: /usr/lib/ccache/cc - skipped\n'}
+[0.447137] (opennav_docking_msgs) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.447306] (wildbot_navigation) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.447687] (opennav_docking_msgs) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.447897] (wildbot_navigation) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.465216] (wildbot_navigation) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.467162] (opennav_docking_msgs) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.499412] (-) TimerEvent: {}
+[0.599979] (-) TimerEvent: {}
+[0.626024] (opennav_docking_msgs) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.629802] (wildbot_navigation) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.642890] (opennav_docking_msgs) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/lib/ccache/c++ - skipped\n'}
+[0.643375] (opennav_docking_msgs) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.643851] (wildbot_navigation) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/lib/ccache/c++ - skipped\n'}
+[0.644417] (wildbot_navigation) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.644756] (wildbot_navigation) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.644844] (opennav_docking_msgs) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.648106] (opennav_docking_msgs) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[0.648255] (wildbot_navigation) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[0.700190] (-) TimerEvent: {}
+[0.800621] (-) TimerEvent: {}
+[0.804939] (wildbot_navigation) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[0.846408] (opennav_docking_msgs) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[0.900809] (-) TimerEvent: {}
+[0.943395] (wildbot_navigation) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.17.4 (/opt/ros/jazzy/share/ament_lint_auto/cmake)\n'}
+[0.993382] (opennav_docking_msgs) StdoutLine: {'line': b'-- Found builtin_interfaces: 2.0.3 (/opt/ros/jazzy/share/builtin_interfaces/cmake)\n'}
+[1.000976] (-) TimerEvent: {}
+[1.056092] (opennav_docking_msgs) StdoutLine: {'line': b'-- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)\n'}
+[1.071731] (opennav_docking_msgs) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)\n'}
+[1.076140] (wildbot_navigation) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[1.077690] (wildbot_navigation) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[1.079197] (wildbot_navigation) StdoutLine: {'line': b'-- Configuring done (1.0s)\n'}
+[1.081945] (wildbot_navigation) StdoutLine: {'line': b'-- Generating done (0.0s)\n'}
+[1.083357] (wildbot_navigation) StdoutLine: {'line': b'-- Build files have been written to: /workspaces/build/wildbot_navigation\n'}
+[1.089948] (opennav_docking_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.090532] (wildbot_navigation) CommandEnded: {'returncode': 0}
+[1.091763] (wildbot_navigation) JobProgress: {'identifier': 'wildbot_navigation', 'progress': 'build'}
+[1.091797] (wildbot_navigation) Command: {'cmd': ['/usr/bin/cmake', '--build', '/workspaces/build/wildbot_navigation', '--', '-j22', '-l22'], 'cwd': '/workspaces/build/wildbot_navigation', 'env': OrderedDict({'HISTFILESIZE': '2147450879', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/sdformat_vendor/share/gz', 'HOSTNAME': '5acb1b49cd3d', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/robot_ws/install/orbbec_camera/lib:/robot_ws/install/orbbec_camera_msgs/lib:/robot_ws/install/kros_car/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'LESS': '-R', 'HOME': '/root', 'LSCOLORS': 'Gxfxcxdxdxegedabagacad', 'ROS_PYTHON_VERSION': '3', 'PAGER': 'less', 'COLCON_PREFIX_PATH': '/robot_ws/install', 'ROS_DISTRO': 'jazzy', 'OSH': '/root/.oh-my-bash', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm', 'DRIVER_WS': '/robot_ws', 'PATH': '/usr/lib/ccache:/robot_ws/install/oradar_lidar/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'HISTSIZE': '2147450879', 'LANG': 'C.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'ROS_DOMAIN_ID': '0', 'AMENT_PREFIX_PATH': '/robot_ws/install/orbbec_description:/robot_ws/install/orbbec_camera:/robot_ws/install/orbbec_camera_msgs:/robot_ws/install/oradar_lidar:/robot_ws/install/lidar_pkg:/robot_ws/install/kros_car:/robot_ws/install/kros_car_description:/opt/ros/jazzy', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/workspaces/build/wildbot_navigation', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/robot_ws/install/orbbec_camera_msgs/lib/python3.12/site-packages:/robot_ws/build/lidar_pkg:/robot_ws/install/lidar_pkg/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/robot_ws/install/orbbec_description:/robot_ws/install/orbbec_camera:/robot_ws/install/orbbec_camera_msgs:/robot_ws/install/oradar_lidar:/robot_ws/install/kros_car:/robot_ws/install/kros_car_description:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/robot_ws/install/lidar_pkg:/opt/ros/jazzy', 'ROS2_WS': '/workspaces'}), 'shell': False}
+[1.101084] (-) TimerEvent: {}
+[1.109216] (opennav_docking_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.131718] (opennav_docking_msgs) StdoutLine: {'line': b'-- Found nav_msgs: 5.3.6 (/opt/ros/jazzy/share/nav_msgs/cmake)\n'}
+[1.161601] (wildbot_navigation) CommandEnded: {'returncode': 0}
+[1.162292] (wildbot_navigation) JobProgress: {'identifier': 'wildbot_navigation', 'progress': 'install'}
+[1.170687] (wildbot_navigation) Command: {'cmd': ['/usr/bin/cmake', '--install', '/workspaces/build/wildbot_navigation'], 'cwd': '/workspaces/build/wildbot_navigation', 'env': OrderedDict({'HISTFILESIZE': '2147450879', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/sdformat_vendor/share/gz', 'HOSTNAME': '5acb1b49cd3d', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/robot_ws/install/orbbec_camera/lib:/robot_ws/install/orbbec_camera_msgs/lib:/robot_ws/install/kros_car/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'LESS': '-R', 'HOME': '/root', 'LSCOLORS': 'Gxfxcxdxdxegedabagacad', 'ROS_PYTHON_VERSION': '3', 'PAGER': 'less', 'COLCON_PREFIX_PATH': '/robot_ws/install', 'ROS_DISTRO': 'jazzy', 'OSH': '/root/.oh-my-bash', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm', 'DRIVER_WS': '/robot_ws', 'PATH': '/usr/lib/ccache:/robot_ws/install/oradar_lidar/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'HISTSIZE': '2147450879', 'LANG': 'C.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'ROS_DOMAIN_ID': '0', 'AMENT_PREFIX_PATH': '/robot_ws/install/orbbec_description:/robot_ws/install/orbbec_camera:/robot_ws/install/orbbec_camera_msgs:/robot_ws/install/oradar_lidar:/robot_ws/install/lidar_pkg:/robot_ws/install/kros_car:/robot_ws/install/kros_car_description:/opt/ros/jazzy', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/workspaces/build/wildbot_navigation', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/robot_ws/install/orbbec_camera_msgs/lib/python3.12/site-packages:/robot_ws/build/lidar_pkg:/robot_ws/install/lidar_pkg/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/robot_ws/install/orbbec_description:/robot_ws/install/orbbec_camera:/robot_ws/install/orbbec_camera_msgs:/robot_ws/install/oradar_lidar:/robot_ws/install/kros_car:/robot_ws/install/kros_car_description:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/robot_ws/install/lidar_pkg:/opt/ros/jazzy', 'ROS2_WS': '/workspaces'}), 'shell': False}
+[1.178367] (wildbot_navigation) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[1.178596] (wildbot_navigation) StdoutLine: {'line': b'-- Installing: /workspaces/install/wildbot_navigation/share/wildbot_navigation/launch\n'}
+[1.178657] (wildbot_navigation) StdoutLine: {'line': b'-- Installing: /workspaces/install/wildbot_navigation/share/wildbot_navigation/launch/navigation.xml\n'}
+[1.178709] (wildbot_navigation) StdoutLine: {'line': b'-- Installing: /workspaces/install/wildbot_navigation/share/wildbot_navigation/config\n'}
+[1.178793] (wildbot_navigation) StdoutLine: {'line': b'-- Installing: /workspaces/install/wildbot_navigation/share/wildbot_navigation/config/mapper_params.yaml\n'}
+[1.179224] (wildbot_navigation) StdoutLine: {'line': b'-- Installing: /workspaces/install/wildbot_navigation/share/wildbot_navigation/map\n'}
+[1.179540] (wildbot_navigation) StdoutLine: {'line': b'-- Installing: /workspaces/install/wildbot_navigation/share/wildbot_navigation/map/map01\n'}
+[1.179709] (wildbot_navigation) StdoutLine: {'line': b'-- Installing: /workspaces/install/wildbot_navigation/share/wildbot_navigation/map/map01/map01.yaml\n'}
+[1.179854] (wildbot_navigation) StdoutLine: {'line': b'-- Installing: /workspaces/install/wildbot_navigation/share/ament_index/resource_index/package_run_dependencies/wildbot_navigation\n'}
+[1.179983] (wildbot_navigation) StdoutLine: {'line': b'-- Installing: /workspaces/install/wildbot_navigation/share/ament_index/resource_index/parent_prefix_path/wildbot_navigation\n'}
+[1.180094] (wildbot_navigation) StdoutLine: {'line': b'-- Installing: /workspaces/install/wildbot_navigation/share/wildbot_navigation/environment/ament_prefix_path.sh\n'}
+[1.180219] (wildbot_navigation) StdoutLine: {'line': b'-- Installing: /workspaces/install/wildbot_navigation/share/wildbot_navigation/environment/ament_prefix_path.dsv\n'}
+[1.180351] (wildbot_navigation) StdoutLine: {'line': b'-- Installing: /workspaces/install/wildbot_navigation/share/wildbot_navigation/environment/path.sh\n'}
+[1.180474] (wildbot_navigation) StdoutLine: {'line': b'-- Installing: /workspaces/install/wildbot_navigation/share/wildbot_navigation/environment/path.dsv\n'}
+[1.180607] (wildbot_navigation) StdoutLine: {'line': b'-- Installing: /workspaces/install/wildbot_navigation/share/wildbot_navigation/local_setup.bash\n'}
+[1.180732] (wildbot_navigation) StdoutLine: {'line': b'-- Installing: /workspaces/install/wildbot_navigation/share/wildbot_navigation/local_setup.sh\n'}
+[1.180860] (wildbot_navigation) StdoutLine: {'line': b'-- Installing: /workspaces/install/wildbot_navigation/share/wildbot_navigation/local_setup.zsh\n'}
+[1.181023] (wildbot_navigation) StdoutLine: {'line': b'-- Installing: /workspaces/install/wildbot_navigation/share/wildbot_navigation/local_setup.dsv\n'}
+[1.181137] (wildbot_navigation) StdoutLine: {'line': b'-- Installing: /workspaces/install/wildbot_navigation/share/wildbot_navigation/package.dsv\n'}
+[1.181240] (wildbot_navigation) StdoutLine: {'line': b'-- Installing: /workspaces/install/wildbot_navigation/share/ament_index/resource_index/packages/wildbot_navigation\n'}
+[1.181346] (wildbot_navigation) StdoutLine: {'line': b'-- Installing: /workspaces/install/wildbot_navigation/share/wildbot_navigation/cmake/wildbot_navigationConfig.cmake\n'}
+[1.181457] (wildbot_navigation) StdoutLine: {'line': b'-- Installing: /workspaces/install/wildbot_navigation/share/wildbot_navigation/cmake/wildbot_navigationConfig-version.cmake\n'}
+[1.181576] (wildbot_navigation) StdoutLine: {'line': b'-- Installing: /workspaces/install/wildbot_navigation/share/wildbot_navigation/package.xml\n'}
+[1.182962] (wildbot_navigation) CommandEnded: {'returncode': 0}
+[1.201247] (-) TimerEvent: {}
+[1.203663] (wildbot_navigation) JobEnded: {'identifier': 'wildbot_navigation', 'rc': 0}
+[1.249987] (opennav_docking_msgs) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)\n'}
+[1.270075] (opennav_docking_msgs) StdoutLine: {'line': b'-- Found rosidl_adapter: 4.6.7 (/opt/ros/jazzy/share/rosidl_adapter/cmake)\n'}
+[1.274089] (opennav_docking_msgs) StdoutLine: {'line': b'-- Found action_msgs: 2.0.3 (/opt/ros/jazzy/share/action_msgs/cmake)\n'}
+[1.301383] (-) TimerEvent: {}
+[1.401859] (-) TimerEvent: {}
+[1.502467] (-) TimerEvent: {}
+[1.603058] (-) TimerEvent: {}
+[1.703648] (-) TimerEvent: {}
+[1.804357] (-) TimerEvent: {}
+[1.904767] (-) TimerEvent: {}
+[2.005482] (-) TimerEvent: {}
+[2.106063] (-) TimerEvent: {}
+[2.192222] (opennav_docking_msgs) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.12.0 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)\n'}
+[2.206200] (-) TimerEvent: {}
+[2.306693] (-) TimerEvent: {}
+[2.407312] (-) TimerEvent: {}
+[2.507894] (-) TimerEvent: {}
+[2.608518] (-) TimerEvent: {}
+[2.709124] (-) TimerEvent: {}
+[2.809770] (-) TimerEvent: {}
+[2.910421] (-) TimerEvent: {}
+[3.011027] (-) TimerEvent: {}
+[3.111607] (-) TimerEvent: {}
+[3.212189] (-) TimerEvent: {}
+[3.231276] (opennav_docking_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[3.312366] (-) TimerEvent: {}
+[3.413042] (-) TimerEvent: {}
+[3.513624] (-) TimerEvent: {}
+[3.614222] (-) TimerEvent: {}
+[3.642070] (opennav_docking_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[3.654567] (opennav_docking_msgs) StdoutLine: {'line': b'-- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)\n'}
+[3.714354] (-) TimerEvent: {}
+[3.814723] (-) TimerEvent: {}
+[3.835010] (opennav_docking_msgs) StdoutLine: {'line': b'-- Found PythonExtra: /usr/bin/python3  \n'}
+[3.914954] (-) TimerEvent: {}
+[4.015584] (-) TimerEvent: {}
+[4.116192] (-) TimerEvent: {}
+[4.216760] (-) TimerEvent: {}
+[4.317488] (-) TimerEvent: {}
+[4.415054] (opennav_docking_msgs) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed \n'}
+[4.417574] (-) TimerEvent: {}
+[4.517969] (-) TimerEvent: {}
+[4.526964] (opennav_docking_msgs) StdoutLine: {'line': b'-- Configuring done (4.5s)\n'}
+[4.592333] (opennav_docking_msgs) StdoutLine: {'line': b'-- Generating done (0.0s)\n'}
+[4.604033] (opennav_docking_msgs) StdoutLine: {'line': b'-- Build files have been written to: /workspaces/build/opennav_docking_msgs\n'}
+[4.613985] (opennav_docking_msgs) CommandEnded: {'returncode': 0}
+[4.614665] (opennav_docking_msgs) JobProgress: {'identifier': 'opennav_docking_msgs', 'progress': 'build'}
+[4.614779] (opennav_docking_msgs) Command: {'cmd': ['/usr/bin/cmake', '--build', '/workspaces/build/opennav_docking_msgs', '--', '-j22', '-l22'], 'cwd': '/workspaces/build/opennav_docking_msgs', 'env': OrderedDict({'HISTFILESIZE': '2147450879', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/sdformat_vendor/share/gz', 'HOSTNAME': '5acb1b49cd3d', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/robot_ws/install/orbbec_camera/lib:/robot_ws/install/orbbec_camera_msgs/lib:/robot_ws/install/kros_car/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'LESS': '-R', 'HOME': '/root', 'LSCOLORS': 'Gxfxcxdxdxegedabagacad', 'ROS_PYTHON_VERSION': '3', 'PAGER': 'less', 'COLCON_PREFIX_PATH': '/robot_ws/install', 'ROS_DISTRO': 'jazzy', 'OSH': '/root/.oh-my-bash', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm', 'DRIVER_WS': '/robot_ws', 'PATH': '/usr/lib/ccache:/robot_ws/install/oradar_lidar/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'HISTSIZE': '2147450879', 'LANG': 'C.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'ROS_DOMAIN_ID': '0', 'AMENT_PREFIX_PATH': '/robot_ws/install/orbbec_description:/robot_ws/install/orbbec_camera:/robot_ws/install/orbbec_camera_msgs:/robot_ws/install/oradar_lidar:/robot_ws/install/lidar_pkg:/robot_ws/install/kros_car:/robot_ws/install/kros_car_description:/opt/ros/jazzy', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/workspaces/build/opennav_docking_msgs', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/robot_ws/install/orbbec_camera_msgs/lib/python3.12/site-packages:/robot_ws/build/lidar_pkg:/robot_ws/install/lidar_pkg/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/robot_ws/install/orbbec_description:/robot_ws/install/orbbec_camera:/robot_ws/install/orbbec_camera_msgs:/robot_ws/install/oradar_lidar:/robot_ws/install/kros_car:/robot_ws/install/kros_car_description:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/robot_ws/install/lidar_pkg:/opt/ros/jazzy', 'ROS2_WS': '/workspaces'}), 'shell': False}
+[4.618020] (-) TimerEvent: {}
+[4.703558] (opennav_docking_msgs) StdoutLine: {'line': b'[  1%] \x1b[34m\x1b[1mGenerating type hashes for ROS interfaces\x1b[0m\n'}
+[4.718188] (-) TimerEvent: {}
+[4.719786] (opennav_docking_msgs) StdoutLine: {'line': b'[  1%] Built target ament_cmake_python_copy_opennav_docking_msgs\n'}
+[4.818346] (-) TimerEvent: {}
+[4.918889] (-) TimerEvent: {}
+[4.972017] (opennav_docking_msgs) StdoutLine: {'line': b'running egg_info\n'}
+[4.972870] (opennav_docking_msgs) StdoutLine: {'line': b'creating opennav_docking_msgs.egg-info\n'}
+[4.985749] (opennav_docking_msgs) StdoutLine: {'line': b'writing opennav_docking_msgs.egg-info/PKG-INFO\n'}
+[4.986032] (opennav_docking_msgs) StdoutLine: {'line': b'writing dependency_links to opennav_docking_msgs.egg-info/dependency_links.txt\n'}
+[4.986410] (opennav_docking_msgs) StdoutLine: {'line': b'writing top-level names to opennav_docking_msgs.egg-info/top_level.txt\n'}
+[4.986534] (opennav_docking_msgs) StdoutLine: {'line': b"writing manifest file 'opennav_docking_msgs.egg-info/SOURCES.txt'\n"}
+[5.018988] (-) TimerEvent: {}
+[5.032728] (opennav_docking_msgs) StdoutLine: {'line': b"reading manifest file 'opennav_docking_msgs.egg-info/SOURCES.txt'\n"}
+[5.033367] (opennav_docking_msgs) StdoutLine: {'line': b"writing manifest file 'opennav_docking_msgs.egg-info/SOURCES.txt'\n"}
+[5.098198] (opennav_docking_msgs) StdoutLine: {'line': b'[  1%] Built target ament_cmake_python_build_opennav_docking_msgs_egg\n'}
+[5.119109] (-) TimerEvent: {}
+[5.219478] (-) TimerEvent: {}
+[5.319885] (-) TimerEvent: {}
+[5.371397] (opennav_docking_msgs) StdoutLine: {'line': b'[  1%] Built target opennav_docking_msgs__rosidl_generator_type_description\n'}
+[5.385995] (opennav_docking_msgs) StdoutLine: {'line': b'[  3%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[5.396596] (opennav_docking_msgs) StdoutLine: {'line': b'[  5%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[5.420041] (-) TimerEvent: {}
+[5.520611] (-) TimerEvent: {}
+[5.621238] (-) TimerEvent: {}
+[5.721834] (-) TimerEvent: {}
+[5.822457] (-) TimerEvent: {}
+[5.923104] (-) TimerEvent: {}
+[6.023663] (-) TimerEvent: {}
+[6.124230] (-) TimerEvent: {}
+[6.224830] (-) TimerEvent: {}
+[6.325419] (-) TimerEvent: {}
+[6.425970] (-) TimerEvent: {}
+[6.498848] (opennav_docking_msgs) StdoutLine: {'line': b'[  5%] Built target opennav_docking_msgs__cpp\n'}
+[6.526069] (-) TimerEvent: {}
+[6.602711] (opennav_docking_msgs) StdoutLine: {'line': b'[ 11%] \x1b[32mBuilding C object CMakeFiles/opennav_docking_msgs__rosidl_generator_c.dir/rosidl_generator_c/opennav_docking_msgs/srv/detail/reload_database__description.c.o\x1b[0m\n'}
+[6.603085] (opennav_docking_msgs) StdoutLine: {'line': b'[ 11%] \x1b[32mBuilding C object CMakeFiles/opennav_docking_msgs__rosidl_generator_c.dir/rosidl_generator_c/opennav_docking_msgs/srv/detail/reload_database__functions.c.o\x1b[0m\n'}
+[6.603188] (opennav_docking_msgs) StdoutLine: {'line': b'[ 11%] \x1b[32mBuilding C object CMakeFiles/opennav_docking_msgs__rosidl_generator_c.dir/rosidl_generator_c/opennav_docking_msgs/action/detail/undock_robot__type_support.c.o\x1b[0m\n'}
+[6.603271] (opennav_docking_msgs) StdoutLine: {'line': b'[ 12%] \x1b[32mBuilding C object CMakeFiles/opennav_docking_msgs__rosidl_generator_c.dir/rosidl_generator_c/opennav_docking_msgs/action/detail/dock_robot__type_support.c.o\x1b[0m\n'}
+[6.603400] (opennav_docking_msgs) StdoutLine: {'line': b'[ 14%] \x1b[32mBuilding C object CMakeFiles/opennav_docking_msgs__rosidl_generator_c.dir/rosidl_generator_c/opennav_docking_msgs/action/detail/undock_robot__description.c.o\x1b[0m\n'}
+[6.608046] (opennav_docking_msgs) StdoutLine: {'line': b'[ 18%] \x1b[32mBuilding C object CMakeFiles/opennav_docking_msgs__rosidl_generator_c.dir/rosidl_generator_c/opennav_docking_msgs/action/detail/dock_robot__description.c.o\x1b[0m\n'}
+[6.608535] (opennav_docking_msgs) StdoutLine: {'line': b'[ 18%] \x1b[32mBuilding C object CMakeFiles/opennav_docking_msgs__rosidl_generator_c.dir/rosidl_generator_c/opennav_docking_msgs/action/detail/dock_robot__functions.c.o\x1b[0m\n'}
+[6.608818] (opennav_docking_msgs) StdoutLine: {'line': b'[ 20%] \x1b[32mBuilding C object CMakeFiles/opennav_docking_msgs__rosidl_generator_c.dir/rosidl_generator_c/opennav_docking_msgs/action/detail/undock_robot__functions.c.o\x1b[0m\n'}
+[6.609011] (opennav_docking_msgs) StdoutLine: {'line': b'[ 22%] \x1b[32mBuilding C object CMakeFiles/opennav_docking_msgs__rosidl_generator_c.dir/rosidl_generator_c/opennav_docking_msgs/srv/detail/reload_database__type_support.c.o\x1b[0m\n'}
+[6.626366] (-) TimerEvent: {}
+[6.726992] (-) TimerEvent: {}
+[6.827618] (-) TimerEvent: {}
+[6.837257] (opennav_docking_msgs) StdoutLine: {'line': b'[ 24%] \x1b[32m\x1b[1mLinking C shared library libopennav_docking_msgs__rosidl_generator_c.so\x1b[0m\n'}
+[6.893251] (opennav_docking_msgs) StdoutLine: {'line': b'[ 24%] Built target opennav_docking_msgs__rosidl_generator_c\n'}
+[6.905668] (opennav_docking_msgs) StdoutLine: {'line': b'[ 25%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[6.907895] (opennav_docking_msgs) StdoutLine: {'line': b'[ 27%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[6.909766] (opennav_docking_msgs) StdoutLine: {'line': b'[ 29%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[6.917956] (opennav_docking_msgs) StdoutLine: {'line': b'[ 31%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[6.918725] (opennav_docking_msgs) StdoutLine: {'line': b'[ 35%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[6.918895] (opennav_docking_msgs) StdoutLine: {'line': b'[ 35%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[6.927820] (-) TimerEvent: {}
+[7.028372] (-) TimerEvent: {}
+[7.129045] (-) TimerEvent: {}
+[7.229602] (-) TimerEvent: {}
+[7.330136] (-) TimerEvent: {}
+[7.430632] (-) TimerEvent: {}
+[7.531039] (-) TimerEvent: {}
+[7.576816] (opennav_docking_msgs) StdoutLine: {'line': b'[ 38%] \x1b[32mBuilding CXX object CMakeFiles/opennav_docking_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/opennav_docking_msgs/srv/reload_database__type_support.cpp.o\x1b[0m\n'}
+[7.577271] (opennav_docking_msgs) StdoutLine: {'line': b'[ 38%] \x1b[32mBuilding CXX object CMakeFiles/opennav_docking_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/opennav_docking_msgs/action/dock_robot__type_support.cpp.o\x1b[0m\n'}
+[7.577419] (opennav_docking_msgs) StdoutLine: {'line': b'[ 40%] \x1b[32mBuilding CXX object CMakeFiles/opennav_docking_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/opennav_docking_msgs/action/undock_robot__type_support.cpp.o\x1b[0m\n'}
+[7.631282] (-) TimerEvent: {}
+[7.632663] (opennav_docking_msgs) StdoutLine: {'line': b'[ 42%] \x1b[32mBuilding CXX object CMakeFiles/opennav_docking_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/opennav_docking_msgs/action/undock_robot__type_support.cpp.o\x1b[0m\n'}
+[7.635176] (opennav_docking_msgs) StdoutLine: {'line': b'[ 44%] \x1b[32mBuilding CXX object CMakeFiles/opennav_docking_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/opennav_docking_msgs/action/dock_robot__type_support.cpp.o\x1b[0m\n'}
+[7.636147] (opennav_docking_msgs) StdoutLine: {'line': b'[ 46%] \x1b[32mBuilding CXX object CMakeFiles/opennav_docking_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/opennav_docking_msgs/srv/reload_database__type_support.cpp.o\x1b[0m\n'}
+[7.694685] (opennav_docking_msgs) StdoutLine: {'line': b'[ 48%] \x1b[32m\x1b[1mLinking CXX shared library libopennav_docking_msgs__rosidl_typesupport_c.so\x1b[0m\n'}
+[7.731416] (-) TimerEvent: {}
+[7.744484] (opennav_docking_msgs) StdoutLine: {'line': b'[ 48%] Built target opennav_docking_msgs__rosidl_typesupport_c\n'}
+[7.819306] (opennav_docking_msgs) StdoutLine: {'line': b'[ 53%] \x1b[32mBuilding CXX object CMakeFiles/opennav_docking_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/opennav_docking_msgs/action/detail/dock_robot__type_support.cpp.o\x1b[0m\n'}
+[7.819708] (opennav_docking_msgs) StdoutLine: {'line': b'[ 53%] \x1b[32mBuilding CXX object CMakeFiles/opennav_docking_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/opennav_docking_msgs/action/detail/undock_robot__type_support.cpp.o\x1b[0m\n'}
+[7.819871] (opennav_docking_msgs) StdoutLine: {'line': b'[ 53%] \x1b[32mBuilding CXX object CMakeFiles/opennav_docking_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/opennav_docking_msgs/srv/detail/reload_database__type_support.cpp.o\x1b[0m\n'}
+[7.831547] (-) TimerEvent: {}
+[7.855814] (opennav_docking_msgs) StdoutLine: {'line': b'[ 57%] \x1b[32mBuilding C object CMakeFiles/opennav_docking_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/opennav_docking_msgs/action/detail/dock_robot__type_support.c.o\x1b[0m\n'}
+[7.856602] (opennav_docking_msgs) StdoutLine: {'line': b'[ 57%] \x1b[32mBuilding C object CMakeFiles/opennav_docking_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/opennav_docking_msgs/srv/detail/reload_database__type_support.c.o\x1b[0m\n'}
+[7.857029] (opennav_docking_msgs) StdoutLine: {'line': b'[ 59%] \x1b[32mBuilding C object CMakeFiles/opennav_docking_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/opennav_docking_msgs/action/detail/undock_robot__type_support.c.o\x1b[0m\n'}
+[7.931792] (-) TimerEvent: {}
+[7.980122] (opennav_docking_msgs) StdoutLine: {'line': b'[ 61%] \x1b[32m\x1b[1mLinking C shared library libopennav_docking_msgs__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[7.994545] (opennav_docking_msgs) StdoutLine: {'line': b'[ 62%] \x1b[32mBuilding CXX object CMakeFiles/opennav_docking_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/opennav_docking_msgs/srv/detail/dds_fastrtps/reload_database__type_support.cpp.o\x1b[0m\n'}
+[7.996482] (opennav_docking_msgs) StdoutLine: {'line': b'[ 64%] \x1b[32mBuilding CXX object CMakeFiles/opennav_docking_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/opennav_docking_msgs/action/detail/dds_fastrtps/dock_robot__type_support.cpp.o\x1b[0m\n'}
+[7.996951] (opennav_docking_msgs) StdoutLine: {'line': b'[ 66%] \x1b[32mBuilding CXX object CMakeFiles/opennav_docking_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/opennav_docking_msgs/action/detail/dds_fastrtps/undock_robot__type_support.cpp.o\x1b[0m\n'}
+[8.018577] (opennav_docking_msgs) StdoutLine: {'line': b'[ 66%] Built target opennav_docking_msgs__rosidl_typesupport_introspection_c\n'}
+[8.031891] (-) TimerEvent: {}
+[8.116220] (opennav_docking_msgs) StdoutLine: {'line': b'[ 68%] \x1b[32mBuilding CXX object CMakeFiles/opennav_docking_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/opennav_docking_msgs/action/detail/undock_robot__type_support_c.cpp.o\x1b[0m\n'}
+[8.116546] (opennav_docking_msgs) StdoutLine: {'line': b'[ 70%] \x1b[32mBuilding CXX object CMakeFiles/opennav_docking_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/opennav_docking_msgs/action/detail/dock_robot__type_support_c.cpp.o\x1b[0m\n'}
+[8.119329] (opennav_docking_msgs) StdoutLine: {'line': b'[ 72%] \x1b[32mBuilding CXX object CMakeFiles/opennav_docking_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/opennav_docking_msgs/srv/detail/reload_database__type_support_c.cpp.o\x1b[0m\n'}
+[8.132071] (-) TimerEvent: {}
+[8.232481] (-) TimerEvent: {}
+[8.332959] (-) TimerEvent: {}
+[8.433483] (-) TimerEvent: {}
+[8.533955] (-) TimerEvent: {}
+[8.634377] (-) TimerEvent: {}
+[8.695180] (opennav_docking_msgs) StdoutLine: {'line': b'[ 74%] \x1b[32m\x1b[1mLinking CXX shared library libopennav_docking_msgs__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[8.734638] (-) TimerEvent: {}
+[8.788662] (opennav_docking_msgs) StdoutLine: {'line': b'[ 74%] Built target opennav_docking_msgs__rosidl_typesupport_cpp\n'}
+[8.834853] (-) TimerEvent: {}
+[8.889886] (opennav_docking_msgs) StdoutLine: {'line': b'[ 75%] \x1b[32m\x1b[1mLinking CXX shared library libopennav_docking_msgs__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[8.890497] (opennav_docking_msgs) StdoutLine: {'line': b'[ 77%] \x1b[32m\x1b[1mLinking CXX shared library libopennav_docking_msgs__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[8.934960] (-) TimerEvent: {}
+[8.980129] (opennav_docking_msgs) StdoutLine: {'line': b'[ 77%] Built target opennav_docking_msgs__rosidl_typesupport_fastrtps_c\n'}
+[8.988812] (opennav_docking_msgs) StdoutLine: {'line': b'[ 77%] Built target opennav_docking_msgs__rosidl_typesupport_introspection_cpp\n'}
+[9.035152] (-) TimerEvent: {}
+[9.135624] (-) TimerEvent: {}
+[9.236047] (-) TimerEvent: {}
+[9.326443] (opennav_docking_msgs) StdoutLine: {'line': b'[ 79%] \x1b[32m\x1b[1mLinking CXX shared library libopennav_docking_msgs__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[9.336246] (-) TimerEvent: {}
+[9.436635] (-) TimerEvent: {}
+[9.454651] (opennav_docking_msgs) StdoutLine: {'line': b'[ 79%] Built target opennav_docking_msgs__rosidl_typesupport_fastrtps_cpp\n'}
+[9.486000] (opennav_docking_msgs) StdoutLine: {'line': b'[ 79%] Built target opennav_docking_msgs\n'}
+[9.521509] (opennav_docking_msgs) StdoutLine: {'line': b'[ 81%] \x1b[34m\x1b[1mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[9.536756] (-) TimerEvent: {}
+[9.637109] (-) TimerEvent: {}
+[9.737546] (-) TimerEvent: {}
+[9.837998] (-) TimerEvent: {}
+[9.938430] (-) TimerEvent: {}
+[10.038844] (-) TimerEvent: {}
+[10.139274] (-) TimerEvent: {}
+[10.239692] (-) TimerEvent: {}
+[10.340129] (-) TimerEvent: {}
+[10.440526] (-) TimerEvent: {}
+[10.540888] (-) TimerEvent: {}
+[10.641267] (-) TimerEvent: {}
+[10.741670] (-) TimerEvent: {}
+[10.842098] (-) TimerEvent: {}
+[10.942478] (-) TimerEvent: {}
+[11.002225] (opennav_docking_msgs) StdoutLine: {'line': b'[ 81%] Built target opennav_docking_msgs__py\n'}
+[11.029439] (opennav_docking_msgs) StdoutLine: {'line': b'[ 83%] \x1b[32mBuilding C object CMakeFiles/opennav_docking_msgs__rosidl_generator_py.dir/rosidl_generator_py/opennav_docking_msgs/action/_dock_robot_s.c.o\x1b[0m\n'}
+[11.031975] (opennav_docking_msgs) StdoutLine: {'line': b'[ 85%] \x1b[32mBuilding C object CMakeFiles/opennav_docking_msgs__rosidl_generator_py.dir/rosidl_generator_py/opennav_docking_msgs/srv/_reload_database_s.c.o\x1b[0m\n'}
+[11.033611] (opennav_docking_msgs) StdoutLine: {'line': b'[ 87%] \x1b[32mBuilding C object CMakeFiles/opennav_docking_msgs__rosidl_generator_py.dir/rosidl_generator_py/opennav_docking_msgs/action/_undock_robot_s.c.o\x1b[0m\n'}
+[11.042727] (-) TimerEvent: {}
+[11.143358] (-) TimerEvent: {}
+[11.243989] (-) TimerEvent: {}
+[11.344585] (-) TimerEvent: {}
+[11.438604] (opennav_docking_msgs) StdoutLine: {'line': b'[ 88%] \x1b[32m\x1b[1mLinking C shared library libopennav_docking_msgs__rosidl_generator_py.so\x1b[0m\n'}
+[11.444746] (-) TimerEvent: {}
+[11.536426] (opennav_docking_msgs) StdoutLine: {'line': b'[ 88%] Built target opennav_docking_msgs__rosidl_generator_py\n'}
+[11.544834] (-) TimerEvent: {}
+[11.571030] (opennav_docking_msgs) StdoutLine: {'line': b'[ 90%] \x1b[32mBuilding C object CMakeFiles/opennav_docking_msgs_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/opennav_docking_msgs/_opennav_docking_msgs_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[11.572994] (opennav_docking_msgs) StdoutLine: {'line': b'[ 92%] \x1b[32mBuilding C object CMakeFiles/opennav_docking_msgs_s__rosidl_typesupport_c.dir/rosidl_generator_py/opennav_docking_msgs/_opennav_docking_msgs_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[11.577340] (opennav_docking_msgs) StdoutLine: {'line': b'[ 94%] \x1b[32mBuilding C object CMakeFiles/opennav_docking_msgs_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/opennav_docking_msgs/_opennav_docking_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[11.645141] (-) TimerEvent: {}
+[11.745862] (-) TimerEvent: {}
+[11.846645] (-) TimerEvent: {}
+[11.861749] (opennav_docking_msgs) StdoutLine: {'line': b'[ 96%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/opennav_docking_msgs/opennav_docking_msgs_s__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[11.883287] (opennav_docking_msgs) StdoutLine: {'line': b'[ 98%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/opennav_docking_msgs/opennav_docking_msgs_s__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[11.886868] (opennav_docking_msgs) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/opennav_docking_msgs/opennav_docking_msgs_s__rosidl_typesupport_c.so\x1b[0m\n'}
+[11.908903] (opennav_docking_msgs) StdoutLine: {'line': b'[100%] Built target opennav_docking_msgs_s__rosidl_typesupport_introspection_c\n'}
+[11.942932] (opennav_docking_msgs) StdoutLine: {'line': b'[100%] Built target opennav_docking_msgs_s__rosidl_typesupport_c\n'}
+[11.943476] (opennav_docking_msgs) StdoutLine: {'line': b'[100%] Built target opennav_docking_msgs_s__rosidl_typesupport_fastrtps_c\n'}
+[11.946729] (-) TimerEvent: {}
+[11.965941] (opennav_docking_msgs) CommandEnded: {'returncode': 0}
+[11.967439] (opennav_docking_msgs) JobProgress: {'identifier': 'opennav_docking_msgs', 'progress': 'install'}
+[11.968498] (opennav_docking_msgs) Command: {'cmd': ['/usr/bin/cmake', '--install', '/workspaces/build/opennav_docking_msgs'], 'cwd': '/workspaces/build/opennav_docking_msgs', 'env': OrderedDict({'HISTFILESIZE': '2147450879', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/sdformat_vendor/share/gz', 'HOSTNAME': '5acb1b49cd3d', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/robot_ws/install/orbbec_camera/lib:/robot_ws/install/orbbec_camera_msgs/lib:/robot_ws/install/kros_car/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'LESS': '-R', 'HOME': '/root', 'LSCOLORS': 'Gxfxcxdxdxegedabagacad', 'ROS_PYTHON_VERSION': '3', 'PAGER': 'less', 'COLCON_PREFIX_PATH': '/robot_ws/install', 'ROS_DISTRO': 'jazzy', 'OSH': '/root/.oh-my-bash', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm', 'DRIVER_WS': '/robot_ws', 'PATH': '/usr/lib/ccache:/robot_ws/install/oradar_lidar/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'HISTSIZE': '2147450879', 'LANG': 'C.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'ROS_DOMAIN_ID': '0', 'AMENT_PREFIX_PATH': '/robot_ws/install/orbbec_description:/robot_ws/install/orbbec_camera:/robot_ws/install/orbbec_camera_msgs:/robot_ws/install/oradar_lidar:/robot_ws/install/lidar_pkg:/robot_ws/install/kros_car:/robot_ws/install/kros_car_description:/opt/ros/jazzy', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/workspaces/build/opennav_docking_msgs', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/robot_ws/install/orbbec_camera_msgs/lib/python3.12/site-packages:/robot_ws/build/lidar_pkg:/robot_ws/install/lidar_pkg/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/robot_ws/install/orbbec_description:/robot_ws/install/orbbec_camera:/robot_ws/install/orbbec_camera_msgs:/robot_ws/install/oradar_lidar:/robot_ws/install/kros_car:/robot_ws/install/kros_car_description:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/robot_ws/install/lidar_pkg:/opt/ros/jazzy', 'ROS2_WS': '/workspaces'}), 'shell': False}
+[11.982679] (opennav_docking_msgs) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[11.983305] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/share/ament_index/resource_index/rosidl_interfaces/opennav_docking_msgs\n'}
+[11.983570] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/action/DockRobot.json\n'}
+[11.983707] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/action/UndockRobot.json\n'}
+[11.983813] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/srv/ReloadDatabase.json\n'}
+[11.983952] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs\n'}
+[11.984117] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/srv\n'}
+[11.984364] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/srv/detail\n'}
+[11.984503] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/srv/detail/reload_database__functions.h\n'}
+[11.984600] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/srv/detail/reload_database__type_support.h\n'}
+[11.984659] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/srv/detail/reload_database__type_support.c\n'}
+[11.984876] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/srv/detail/reload_database__functions.c\n'}
+[11.985029] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/srv/detail/reload_database__struct.h\n'}
+[11.985128] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/srv/detail/reload_database__description.c\n'}
+[11.985195] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/srv/reload_database.h\n'}
+[11.985294] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/action\n'}
+[11.985382] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/action/dock_robot.h\n'}
+[11.985457] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/action/detail\n'}
+[11.985534] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/action/detail/undock_robot__type_support.c\n'}
+[11.985750] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/action/detail/dock_robot__struct.h\n'}
+[11.985923] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/action/detail/undock_robot__functions.h\n'}
+[11.986020] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/action/detail/dock_robot__functions.c\n'}
+[11.986307] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/action/detail/dock_robot__type_support.h\n'}
+[11.986481] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/action/detail/undock_robot__type_support.h\n'}
+[11.986750] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/action/detail/dock_robot__description.c\n'}
+[11.986905] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/action/detail/dock_robot__functions.h\n'}
+[11.986997] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/action/detail/dock_robot__type_support.c\n'}
+[11.987272] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/action/detail/undock_robot__description.c\n'}
+[11.987420] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/action/detail/undock_robot__struct.h\n'}
+[11.987500] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/action/detail/undock_robot__functions.c\n'}
+[11.987594] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/action/undock_robot.h\n'}
+[11.987695] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/msg\n'}
+[11.987759] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/msg/rosidl_generator_c__visibility_control.h\n'}
+[11.987897] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/environment/library_path.sh\n'}
+[11.988187] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/environment/library_path.dsv\n'}
+[11.988352] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/lib/libopennav_docking_msgs__rosidl_generator_c.so\n'}
+[11.989137] (opennav_docking_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/workspaces/install/opennav_docking_msgs/lib/libopennav_docking_msgs__rosidl_generator_c.so" to ""\n'}
+[11.989282] (opennav_docking_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs\n'}
+[11.989356] (opennav_docking_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/srv\n'}
+[11.989468] (opennav_docking_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/srv/detail\n'}
+[11.989575] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/srv/detail/reload_database__rosidl_typesupport_fastrtps_c.h\n'}
+[11.989638] (opennav_docking_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/action\n'}
+[11.989696] (opennav_docking_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/action/detail\n'}
+[11.989755] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/action/detail/undock_robot__rosidl_typesupport_fastrtps_c.h\n'}
+[11.989844] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/action/detail/dock_robot__rosidl_typesupport_fastrtps_c.h\n'}
+[11.989908] (opennav_docking_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/msg\n'}
+[11.989994] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[11.990050] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/lib/libopennav_docking_msgs__rosidl_typesupport_fastrtps_c.so\n'}
+[11.990658] (opennav_docking_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/workspaces/install/opennav_docking_msgs/lib/libopennav_docking_msgs__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[11.990807] (opennav_docking_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs\n'}
+[11.990879] (opennav_docking_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/srv\n'}
+[11.990979] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/srv/reload_database.hpp\n'}
+[11.991044] (opennav_docking_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/srv/detail\n'}
+[11.991103] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/srv/detail/reload_database__builder.hpp\n'}
+[11.991203] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/srv/detail/reload_database__traits.hpp\n'}
+[11.991284] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/srv/detail/reload_database__struct.hpp\n'}
+[11.991369] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/srv/detail/reload_database__type_support.hpp\n'}
+[11.991433] (opennav_docking_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/action\n'}
+[11.991518] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/action/dock_robot.hpp\n'}
+[11.991577] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/action/undock_robot.hpp\n'}
+[11.991659] (opennav_docking_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/action/detail\n'}
+[11.991719] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/action/detail/undock_robot__type_support.hpp\n'}
+[11.991789] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/action/detail/undock_robot__struct.hpp\n'}
+[11.991900] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/action/detail/undock_robot__builder.hpp\n'}
+[11.992040] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/action/detail/dock_robot__struct.hpp\n'}
+[11.992189] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/action/detail/dock_robot__builder.hpp\n'}
+[11.992307] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/action/detail/undock_robot__traits.hpp\n'}
+[11.992444] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/action/detail/dock_robot__traits.hpp\n'}
+[11.992579] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/action/detail/dock_robot__type_support.hpp\n'}
+[11.992689] (opennav_docking_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/msg\n'}
+[11.992775] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[11.992883] (opennav_docking_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs\n'}
+[11.992970] (opennav_docking_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/srv\n'}
+[11.993113] (opennav_docking_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/srv/detail\n'}
+[11.993305] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/srv/detail/reload_database__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[11.993593] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/srv/detail/dds_fastrtps\n'}
+[11.993688] (opennav_docking_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/action\n'}
+[11.993771] (opennav_docking_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/action/detail\n'}
+[11.993852] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/action/detail/dock_robot__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[11.993944] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/action/detail/undock_robot__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[11.994058] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/action/detail/dds_fastrtps\n'}
+[11.994138] (opennav_docking_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/msg\n'}
+[11.994212] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[11.994287] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/lib/libopennav_docking_msgs__rosidl_typesupport_fastrtps_cpp.so\n'}
+[11.994874] (opennav_docking_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/workspaces/install/opennav_docking_msgs/lib/libopennav_docking_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[11.994999] (opennav_docking_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs\n'}
+[11.995116] (opennav_docking_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/srv\n'}
+[11.995237] (opennav_docking_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/srv/detail\n'}
+[11.995313] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/srv/detail/reload_database__type_support.c\n'}
+[11.995387] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/srv/detail/reload_database__rosidl_typesupport_introspection_c.h\n'}
+[11.995497] (opennav_docking_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/action\n'}
+[11.995572] (opennav_docking_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/action/detail\n'}
+[11.995664] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/action/detail/undock_robot__type_support.c\n'}
+[11.995739] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/action/detail/dock_robot__rosidl_typesupport_introspection_c.h\n'}
+[11.995838] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/action/detail/undock_robot__rosidl_typesupport_introspection_c.h\n'}
+[11.995907] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/action/detail/dock_robot__type_support.c\n'}
+[11.996020] (opennav_docking_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/msg\n'}
+[11.996112] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[11.996209] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/lib/libopennav_docking_msgs__rosidl_typesupport_introspection_c.so\n'}
+[11.996615] (opennav_docking_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/workspaces/install/opennav_docking_msgs/lib/libopennav_docking_msgs__rosidl_typesupport_introspection_c.so" to ""\n'}
+[11.996719] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/lib/libopennav_docking_msgs__rosidl_typesupport_c.so\n'}
+[11.997036] (opennav_docking_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/workspaces/install/opennav_docking_msgs/lib/libopennav_docking_msgs__rosidl_typesupport_c.so" to ""\n'}
+[11.997139] (opennav_docking_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs\n'}
+[11.997211] (opennav_docking_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/srv\n'}
+[11.997300] (opennav_docking_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/srv/detail\n'}
+[11.997385] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/srv/detail/reload_database__rosidl_typesupport_introspection_cpp.hpp\n'}
+[11.997457] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/srv/detail/reload_database__type_support.cpp\n'}
+[11.997558] (opennav_docking_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/action\n'}
+[11.997631] (opennav_docking_msgs) StdoutLine: {'line': b'-- Up-to-date: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/action/detail\n'}
+[11.997703] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/action/detail/dock_robot__type_support.cpp\n'}
+[11.997834] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/action/detail/undock_robot__type_support.cpp\n'}
+[11.997905] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/action/detail/undock_robot__rosidl_typesupport_introspection_cpp.hpp\n'}
+[11.998013] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/include/opennav_docking_msgs/opennav_docking_msgs/action/detail/dock_robot__rosidl_typesupport_introspection_cpp.hpp\n'}
+[11.998109] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/lib/libopennav_docking_msgs__rosidl_typesupport_introspection_cpp.so\n'}
+[11.998830] (opennav_docking_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/workspaces/install/opennav_docking_msgs/lib/libopennav_docking_msgs__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[11.998950] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/lib/libopennav_docking_msgs__rosidl_typesupport_cpp.so\n'}
+[11.999516] (opennav_docking_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/workspaces/install/opennav_docking_msgs/lib/libopennav_docking_msgs__rosidl_typesupport_cpp.so" to ""\n'}
+[11.999650] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/environment/pythonpath.sh\n'}
+[11.999738] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/environment/pythonpath.dsv\n'}
+[11.999838] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages/opennav_docking_msgs-0.0.2-py3.12.egg-info\n'}
+[12.000155] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages/opennav_docking_msgs-0.0.2-py3.12.egg-info/PKG-INFO\n'}
+[12.000233] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages/opennav_docking_msgs-0.0.2-py3.12.egg-info/dependency_links.txt\n'}
+[12.000328] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages/opennav_docking_msgs-0.0.2-py3.12.egg-info/top_level.txt\n'}
+[12.000404] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages/opennav_docking_msgs-0.0.2-py3.12.egg-info/SOURCES.txt\n'}
+[12.000495] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages/opennav_docking_msgs\n'}
+[12.000591] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages/opennav_docking_msgs/srv\n'}
+[12.000683] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages/opennav_docking_msgs/srv/_reload_database_s.c\n'}
+[12.000755] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages/opennav_docking_msgs/srv/__init__.py\n'}
+[12.000835] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages/opennav_docking_msgs/srv/_reload_database.py\n'}
+[12.000934] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages/opennav_docking_msgs/_opennav_docking_msgs_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[12.001036] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages/opennav_docking_msgs/action\n'}
+[12.001129] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages/opennav_docking_msgs/action/_dock_robot.py\n'}
+[12.001243] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages/opennav_docking_msgs/action/__init__.py\n'}
+[12.001333] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages/opennav_docking_msgs/action/_undock_robot_s.c\n'}
+[12.001437] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages/opennav_docking_msgs/action/_dock_robot_s.c\n'}
+[12.001547] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages/opennav_docking_msgs/action/_undock_robot.py\n'}
+[12.001670] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages/opennav_docking_msgs/__init__.py\n'}
+[12.001769] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages/opennav_docking_msgs/_opennav_docking_msgs_s.ep.rosidl_typesupport_c.c\n'}
+[12.001916] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages/opennav_docking_msgs/opennav_docking_msgs_s__rosidl_typesupport_fastrtps_c.so\n'}
+[12.002067] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages/opennav_docking_msgs/_opennav_docking_msgs_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[12.002231] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages/opennav_docking_msgs/opennav_docking_msgs_s__rosidl_typesupport_introspection_c.so\n'}
+[12.002382] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages/opennav_docking_msgs/opennav_docking_msgs_s__rosidl_typesupport_c.so\n'}
+[12.046823] (-) TimerEvent: {}
+[12.063157] (opennav_docking_msgs) StdoutLine: {'line': b"Listing '/workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages/opennav_docking_msgs'...\n"}
+[12.063501] (opennav_docking_msgs) StdoutLine: {'line': b"Compiling '/workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages/opennav_docking_msgs/__init__.py'...\n"}
+[12.063612] (opennav_docking_msgs) StdoutLine: {'line': b"Listing '/workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages/opennav_docking_msgs/action'...\n"}
+[12.063709] (opennav_docking_msgs) StdoutLine: {'line': b"Compiling '/workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages/opennav_docking_msgs/action/__init__.py'...\n"}
+[12.063806] (opennav_docking_msgs) StdoutLine: {'line': b"Compiling '/workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages/opennav_docking_msgs/action/_dock_robot.py'...\n"}
+[12.063900] (opennav_docking_msgs) StdoutLine: {'line': b"Compiling '/workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages/opennav_docking_msgs/action/_undock_robot.py'...\n"}
+[12.064006] (opennav_docking_msgs) StdoutLine: {'line': b"Listing '/workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages/opennav_docking_msgs/srv'...\n"}
+[12.064099] (opennav_docking_msgs) StdoutLine: {'line': b"Compiling '/workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages/opennav_docking_msgs/srv/__init__.py'...\n"}
+[12.064187] (opennav_docking_msgs) StdoutLine: {'line': b"Compiling '/workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages/opennav_docking_msgs/srv/_reload_database.py'...\n"}
+[12.072637] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages/opennav_docking_msgs/opennav_docking_msgs_s__rosidl_typesupport_fastrtps_c.so\n'}
+[12.073271] (opennav_docking_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages/opennav_docking_msgs/opennav_docking_msgs_s__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[12.073507] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages/opennav_docking_msgs/opennav_docking_msgs_s__rosidl_typesupport_introspection_c.so\n'}
+[12.074599] (opennav_docking_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages/opennav_docking_msgs/opennav_docking_msgs_s__rosidl_typesupport_introspection_c.so" to ""\n'}
+[12.075188] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages/opennav_docking_msgs/opennav_docking_msgs_s__rosidl_typesupport_c.so\n'}
+[12.076219] (opennav_docking_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages/opennav_docking_msgs/opennav_docking_msgs_s__rosidl_typesupport_c.so" to ""\n'}
+[12.076398] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/lib/libopennav_docking_msgs__rosidl_generator_py.so\n'}
+[12.077441] (opennav_docking_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/workspaces/install/opennav_docking_msgs/lib/libopennav_docking_msgs__rosidl_generator_py.so" to ""\n'}
+[12.077600] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/action/DockRobot.idl\n'}
+[12.077979] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/action/UndockRobot.idl\n'}
+[12.078439] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/srv/ReloadDatabase.idl\n'}
+[12.078851] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/action/DockRobot.action\n'}
+[12.079145] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/action/UndockRobot.action\n'}
+[12.079392] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/srv/ReloadDatabase.srv\n'}
+[12.080063] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/share/ament_index/resource_index/package_run_dependencies/opennav_docking_msgs\n'}
+[12.080458] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/share/ament_index/resource_index/parent_prefix_path/opennav_docking_msgs\n'}
+[12.080743] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/environment/ament_prefix_path.sh\n'}
+[12.081229] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/environment/ament_prefix_path.dsv\n'}
+[12.081603] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/environment/path.sh\n'}
+[12.081849] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/environment/path.dsv\n'}
+[12.082306] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/local_setup.bash\n'}
+[12.082698] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/local_setup.sh\n'}
+[12.083012] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/local_setup.zsh\n'}
+[12.083262] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/local_setup.dsv\n'}
+[12.083503] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/package.dsv\n'}
+[12.083884] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/share/ament_index/resource_index/packages/opennav_docking_msgs\n'}
+[12.084487] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/cmake/export_opennav_docking_msgs__rosidl_generator_cExport.cmake\n'}
+[12.084957] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/cmake/export_opennav_docking_msgs__rosidl_generator_cExport-noconfig.cmake\n'}
+[12.085351] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/cmake/export_opennav_docking_msgs__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[12.085773] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/cmake/export_opennav_docking_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[12.086183] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/cmake/export_opennav_docking_msgs__rosidl_generator_cppExport.cmake\n'}
+[12.086572] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/cmake/export_opennav_docking_msgs__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[12.086943] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/cmake/export_opennav_docking_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[12.087332] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/cmake/opennav_docking_msgs__rosidl_typesupport_introspection_cExport.cmake\n'}
+[12.087683] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/cmake/opennav_docking_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[12.088085] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/cmake/opennav_docking_msgs__rosidl_typesupport_cExport.cmake\n'}
+[12.088438] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/cmake/opennav_docking_msgs__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[12.089134] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/cmake/opennav_docking_msgs__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[12.089570] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/cmake/opennav_docking_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[12.090086] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/cmake/opennav_docking_msgs__rosidl_typesupport_cppExport.cmake\n'}
+[12.090469] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/cmake/opennav_docking_msgs__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[12.090859] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/cmake/export_opennav_docking_msgs__rosidl_generator_pyExport.cmake\n'}
+[12.091272] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/cmake/export_opennav_docking_msgs__rosidl_generator_pyExport-noconfig.cmake\n'}
+[12.091481] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/cmake/rosidl_cmake-extras.cmake\n'}
+[12.091803] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[12.092223] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[12.092568] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[12.092771] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[12.093270] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[12.093644] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[12.093926] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/cmake/opennav_docking_msgsConfig.cmake\n'}
+[12.094334] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/cmake/opennav_docking_msgsConfig-version.cmake\n'}
+[12.094566] (opennav_docking_msgs) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/package.xml\n'}
+[12.099889] (opennav_docking_msgs) CommandEnded: {'returncode': 0}
+[12.122346] (opennav_docking_msgs) JobEnded: {'identifier': 'opennav_docking_msgs', 'rc': 0}
+[12.123034] (opennav_docking_core) JobStarted: {'identifier': 'opennav_docking_core'}
+[12.127310] (wildbot_strategy) JobStarted: {'identifier': 'wildbot_strategy'}
+[12.138369] (opennav_docking_core) JobProgress: {'identifier': 'opennav_docking_core', 'progress': 'cmake'}
+[12.139073] (opennav_docking_core) Command: {'cmd': ['/usr/bin/cmake', '/workspaces/src/opennav_docking_core', '-DCMAKE_INSTALL_PREFIX=/workspaces/install/opennav_docking_core'], 'cwd': '/workspaces/build/opennav_docking_core', 'env': OrderedDict({'HISTFILESIZE': '2147450879', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/sdformat_vendor/share/gz', 'HOSTNAME': '5acb1b49cd3d', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/workspaces/install/opennav_docking_msgs/lib:/robot_ws/install/orbbec_camera/lib:/robot_ws/install/orbbec_camera_msgs/lib:/robot_ws/install/kros_car/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'LESS': '-R', 'HOME': '/root', 'LSCOLORS': 'Gxfxcxdxdxegedabagacad', 'ROS_PYTHON_VERSION': '3', 'PAGER': 'less', 'COLCON_PREFIX_PATH': '/robot_ws/install', 'ROS_DISTRO': 'jazzy', 'OSH': '/root/.oh-my-bash', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm', 'DRIVER_WS': '/robot_ws', 'PATH': '/usr/lib/ccache:/robot_ws/install/oradar_lidar/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'HISTSIZE': '2147450879', 'LANG': 'C.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'ROS_DOMAIN_ID': '0', 'AMENT_PREFIX_PATH': '/workspaces/install/opennav_docking_msgs:/robot_ws/install/orbbec_description:/robot_ws/install/orbbec_camera:/robot_ws/install/orbbec_camera_msgs:/robot_ws/install/oradar_lidar:/robot_ws/install/lidar_pkg:/robot_ws/install/kros_car:/robot_ws/install/kros_car_description:/opt/ros/jazzy', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/workspaces/build/opennav_docking_core', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages:/robot_ws/install/orbbec_camera_msgs/lib/python3.12/site-packages:/robot_ws/build/lidar_pkg:/robot_ws/install/lidar_pkg/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/workspaces/install/opennav_docking_msgs:/robot_ws/install/orbbec_description:/robot_ws/install/orbbec_camera:/robot_ws/install/orbbec_camera_msgs:/robot_ws/install/oradar_lidar:/robot_ws/install/kros_car:/robot_ws/install/kros_car_description:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/robot_ws/install/lidar_pkg:/opt/ros/jazzy', 'ROS2_WS': '/workspaces'}), 'shell': False}
+[12.140934] (wildbot_strategy) JobProgress: {'identifier': 'wildbot_strategy', 'progress': 'cmake'}
+[12.141426] (wildbot_strategy) Command: {'cmd': ['/usr/bin/cmake', '/workspaces/src/wildbot_strategy', '-DCMAKE_INSTALL_PREFIX=/workspaces/install/wildbot_strategy'], 'cwd': '/workspaces/build/wildbot_strategy', 'env': OrderedDict({'HISTFILESIZE': '2147450879', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/sdformat_vendor/share/gz', 'HOSTNAME': '5acb1b49cd3d', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/workspaces/install/opennav_docking_msgs/lib:/robot_ws/install/orbbec_camera/lib:/robot_ws/install/orbbec_camera_msgs/lib:/robot_ws/install/kros_car/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'LESS': '-R', 'HOME': '/root', 'LSCOLORS': 'Gxfxcxdxdxegedabagacad', 'ROS_PYTHON_VERSION': '3', 'PAGER': 'less', 'COLCON_PREFIX_PATH': '/robot_ws/install', 'ROS_DISTRO': 'jazzy', 'OSH': '/root/.oh-my-bash', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm', 'DRIVER_WS': '/robot_ws', 'PATH': '/usr/lib/ccache:/robot_ws/install/oradar_lidar/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'HISTSIZE': '2147450879', 'LANG': 'C.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'ROS_DOMAIN_ID': '0', 'AMENT_PREFIX_PATH': '/workspaces/install/opennav_docking_msgs:/robot_ws/install/orbbec_description:/robot_ws/install/orbbec_camera:/robot_ws/install/orbbec_camera_msgs:/robot_ws/install/oradar_lidar:/robot_ws/install/lidar_pkg:/robot_ws/install/kros_car:/robot_ws/install/kros_car_description:/opt/ros/jazzy', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/workspaces/build/wildbot_strategy', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages:/robot_ws/install/orbbec_camera_msgs/lib/python3.12/site-packages:/robot_ws/build/lidar_pkg:/robot_ws/install/lidar_pkg/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/workspaces/install/opennav_docking_msgs:/robot_ws/install/orbbec_description:/robot_ws/install/orbbec_camera:/robot_ws/install/orbbec_camera_msgs:/robot_ws/install/oradar_lidar:/robot_ws/install/kros_car:/robot_ws/install/kros_car_description:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/robot_ws/install/lidar_pkg:/opt/ros/jazzy', 'ROS2_WS': '/workspaces'}), 'shell': False}
+[12.146899] (-) TimerEvent: {}
+[12.233319] (wildbot_strategy) StdoutLine: {'line': b'-- The C compiler identification is GNU 13.3.0\n'}
+[12.233600] (opennav_docking_core) StdoutLine: {'line': b'-- The C compiler identification is GNU 13.3.0\n'}
+[12.247034] (-) TimerEvent: {}
+[12.313014] (wildbot_strategy) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 13.3.0\n'}
+[12.320847] (opennav_docking_core) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 13.3.0\n'}
+[12.347147] (-) TimerEvent: {}
+[12.351128] (wildbot_strategy) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[12.354530] (opennav_docking_core) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[12.447343] (-) TimerEvent: {}
+[12.476620] (wildbot_strategy) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[12.489032] (opennav_docking_core) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[12.492382] (wildbot_strategy) StdoutLine: {'line': b'-- Check for working C compiler: /usr/lib/ccache/cc - skipped\n'}
+[12.492726] (wildbot_strategy) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[12.493419] (wildbot_strategy) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[12.499023] (opennav_docking_core) StdoutLine: {'line': b'-- Check for working C compiler: /usr/lib/ccache/cc - skipped\n'}
+[12.499276] (opennav_docking_core) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[12.499539] (opennav_docking_core) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[12.510173] (wildbot_strategy) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[12.515887] (opennav_docking_core) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[12.547493] (-) TimerEvent: {}
+[12.617679] (wildbot_strategy) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[12.625758] (wildbot_strategy) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/lib/ccache/c++ - skipped\n'}
+[12.626250] (wildbot_strategy) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[12.626514] (wildbot_strategy) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[12.630077] (wildbot_strategy) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[12.641780] (opennav_docking_core) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[12.647615] (-) TimerEvent: {}
+[12.655348] (opennav_docking_core) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/lib/ccache/c++ - skipped\n'}
+[12.655660] (opennav_docking_core) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[12.656283] (opennav_docking_core) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[12.662005] (opennav_docking_core) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[12.747890] (-) TimerEvent: {}
+[12.811577] (wildbot_strategy) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[12.826646] (opennav_docking_core) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[12.847994] (-) TimerEvent: {}
+[12.948349] (-) TimerEvent: {}
+[12.987144] (opennav_docking_core) StdoutLine: {'line': b'-- Found nav2_common: 1.3.11 (/opt/ros/jazzy/share/nav2_common/cmake)\n'}
+[12.990486] (opennav_docking_core) StdoutLine: {'line': b'-- Found rclcpp: 28.1.16 (/opt/ros/jazzy/share/rclcpp/cmake)\n'}
+[12.991017] (wildbot_strategy) StdoutLine: {'line': b'-- Found rclcpp: 28.1.16 (/opt/ros/jazzy/share/rclcpp/cmake)\n'}
+[13.037716] (opennav_docking_core) StdoutLine: {'line': b'-- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)\n'}
+[13.044336] (wildbot_strategy) StdoutLine: {'line': b'-- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)\n'}
+[13.048435] (-) TimerEvent: {}
+[13.052106] (opennav_docking_core) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)\n'}
+[13.058670] (wildbot_strategy) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)\n'}
+[13.072476] (opennav_docking_core) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[13.080162] (wildbot_strategy) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[13.095475] (opennav_docking_core) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[13.101741] (wildbot_strategy) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[13.148633] (-) TimerEvent: {}
+[13.176838] (opennav_docking_core) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)\n'}
+[13.181229] (opennav_docking_core) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)\n'}
+[13.182244] (wildbot_strategy) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)\n'}
+[13.187870] (wildbot_strategy) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)\n'}
+[13.248795] (-) TimerEvent: {}
+[13.317770] (opennav_docking_core) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  \n'}
+[13.323163] (wildbot_strategy) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  \n'}
+[13.340640] (opennav_docking_core) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") \n'}
+[13.346115] (wildbot_strategy) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") \n'}
+[13.348934] (-) TimerEvent: {}
+[13.380721] (opennav_docking_core) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[13.396521] (wildbot_strategy) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[13.449127] (-) TimerEvent: {}
+[13.467018] (opennav_docking_core) StdoutLine: {'line': b'-- Found rclcpp_lifecycle: 28.1.16 (/opt/ros/jazzy/share/rclcpp_lifecycle/cmake)\n'}
+[13.488226] (wildbot_strategy) StdoutLine: {'line': b'-- Found rclcpp_action: 28.1.16 (/opt/ros/jazzy/share/rclcpp_action/cmake)\n'}
+[13.517810] (opennav_docking_core) StdoutLine: {'line': b'-- Found opennav_docking_msgs: 0.0.2 (/workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/cmake)\n'}
+[13.534575] (wildbot_strategy) StdoutLine: {'line': b'-- Found nav2_msgs: 1.3.11 (/opt/ros/jazzy/share/nav2_msgs/cmake)\n'}
+[13.549283] (-) TimerEvent: {}
+[13.649885] (-) TimerEvent: {}
+[13.666427] (opennav_docking_core) StdoutLine: {'line': b'-- Found nav2_util: 1.3.11 (/opt/ros/jazzy/share/nav2_util/cmake)\n'}
+[13.697718] (wildbot_strategy) StdoutLine: {'line': b'-- Found opennav_docking_msgs: 0.0.2 (/workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/cmake)\n'}
+[13.733970] (wildbot_strategy) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.17.4 (/opt/ros/jazzy/share/ament_lint_auto/cmake)\n'}
+[13.749971] (-) TimerEvent: {}
+[13.850363] (-) TimerEvent: {}
+[13.865815] (wildbot_strategy) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[13.866150] (wildbot_strategy) StdoutLine: {'line': b'-- Configured cppcheck include dirs: \n'}
+[13.866226] (wildbot_strategy) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[13.866720] (wildbot_strategy) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[13.867726] (wildbot_strategy) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[13.867802] (wildbot_strategy) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[13.868422] (wildbot_strategy) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[13.869985] (wildbot_strategy) StdoutLine: {'line': b'-- Configuring done (1.7s)\n'}
+[13.886778] (wildbot_strategy) StdoutLine: {'line': b'-- Generating done (0.0s)\n'}
+[13.891730] (wildbot_strategy) StdoutLine: {'line': b'-- Build files have been written to: /workspaces/build/wildbot_strategy\n'}
+[13.899486] (opennav_docking_core) StdoutLine: {'line': b'-- Found eigen3_cmake_module: 0.3.0 (/opt/ros/jazzy/share/eigen3_cmake_module/cmake)\n'}
+[13.900845] (opennav_docking_core) StdoutLine: {'line': b'-- Found Eigen3: TRUE (found version "3.4.0") \n'}
+[13.900968] (opennav_docking_core) StdoutLine: {'line': b'-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target\n'}
+[13.907732] (wildbot_strategy) CommandEnded: {'returncode': 0}
+[13.908343] (wildbot_strategy) JobProgress: {'identifier': 'wildbot_strategy', 'progress': 'build'}
+[13.908880] (wildbot_strategy) Command: {'cmd': ['/usr/bin/cmake', '--build', '/workspaces/build/wildbot_strategy', '--', '-j22', '-l22'], 'cwd': '/workspaces/build/wildbot_strategy', 'env': OrderedDict({'HISTFILESIZE': '2147450879', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/sdformat_vendor/share/gz', 'HOSTNAME': '5acb1b49cd3d', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/workspaces/install/opennav_docking_msgs/lib:/robot_ws/install/orbbec_camera/lib:/robot_ws/install/orbbec_camera_msgs/lib:/robot_ws/install/kros_car/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'LESS': '-R', 'HOME': '/root', 'LSCOLORS': 'Gxfxcxdxdxegedabagacad', 'ROS_PYTHON_VERSION': '3', 'PAGER': 'less', 'COLCON_PREFIX_PATH': '/robot_ws/install', 'ROS_DISTRO': 'jazzy', 'OSH': '/root/.oh-my-bash', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm', 'DRIVER_WS': '/robot_ws', 'PATH': '/usr/lib/ccache:/robot_ws/install/oradar_lidar/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'HISTSIZE': '2147450879', 'LANG': 'C.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'ROS_DOMAIN_ID': '0', 'AMENT_PREFIX_PATH': '/workspaces/install/opennav_docking_msgs:/robot_ws/install/orbbec_description:/robot_ws/install/orbbec_camera:/robot_ws/install/orbbec_camera_msgs:/robot_ws/install/oradar_lidar:/robot_ws/install/lidar_pkg:/robot_ws/install/kros_car:/robot_ws/install/kros_car_description:/opt/ros/jazzy', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/workspaces/build/wildbot_strategy', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages:/robot_ws/install/orbbec_camera_msgs/lib/python3.12/site-packages:/robot_ws/build/lidar_pkg:/robot_ws/install/lidar_pkg/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/workspaces/install/opennav_docking_msgs:/robot_ws/install/orbbec_description:/robot_ws/install/orbbec_camera:/robot_ws/install/orbbec_camera_msgs:/robot_ws/install/oradar_lidar:/robot_ws/install/kros_car:/robot_ws/install/kros_car_description:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/robot_ws/install/lidar_pkg:/opt/ros/jazzy', 'ROS2_WS': '/workspaces'}), 'shell': False}
+[13.950511] (-) TimerEvent: {}
+[13.992482] (wildbot_strategy) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/main_strategy.dir/src/main_strategy.cpp.o\x1b[0m\n'}
+[14.014438] (opennav_docking_core) StdoutLine: {'line': b'-- Setting build type to Release as none was specified.\n'}
+[14.018418] (opennav_docking_core) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.17.4 (/opt/ros/jazzy/share/ament_lint_auto/cmake)\n'}
+[14.050698] (-) TimerEvent: {}
+[14.151047] (-) TimerEvent: {}
+[14.186270] (opennav_docking_core) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[14.186808] (opennav_docking_core) StdoutLine: {'line': b'-- Configured cppcheck include dirs: \n'}
+[14.187056] (opennav_docking_core) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[14.187612] (opennav_docking_core) StdoutLine: {'line': b"-- Added test 'cpplint' to check C / C++ code against the Google style\n"}
+[14.187835] (opennav_docking_core) StdoutLine: {'line': b'-- Configured cpplint exclude dirs and/or files: \n'}
+[14.188301] (opennav_docking_core) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[14.190177] (opennav_docking_core) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[14.190405] (opennav_docking_core) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[14.192391] (opennav_docking_core) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[14.195996] (opennav_docking_core) StdoutLine: {'line': b'-- Configuring done (2.0s)\n'}
+[14.204093] (opennav_docking_core) StdoutLine: {'line': b'-- Generating done (0.0s)\n'}
+[14.206666] (opennav_docking_core) StdoutLine: {'line': b'-- Build files have been written to: /workspaces/build/opennav_docking_core\n'}
+[14.218015] (opennav_docking_core) CommandEnded: {'returncode': 0}
+[14.219671] (opennav_docking_core) JobProgress: {'identifier': 'opennav_docking_core', 'progress': 'build'}
+[14.219821] (opennav_docking_core) Command: {'cmd': ['/usr/bin/cmake', '--build', '/workspaces/build/opennav_docking_core', '--', '-j22', '-l22'], 'cwd': '/workspaces/build/opennav_docking_core', 'env': OrderedDict({'HISTFILESIZE': '2147450879', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/sdformat_vendor/share/gz', 'HOSTNAME': '5acb1b49cd3d', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/workspaces/install/opennav_docking_msgs/lib:/robot_ws/install/orbbec_camera/lib:/robot_ws/install/orbbec_camera_msgs/lib:/robot_ws/install/kros_car/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'LESS': '-R', 'HOME': '/root', 'LSCOLORS': 'Gxfxcxdxdxegedabagacad', 'ROS_PYTHON_VERSION': '3', 'PAGER': 'less', 'COLCON_PREFIX_PATH': '/robot_ws/install', 'ROS_DISTRO': 'jazzy', 'OSH': '/root/.oh-my-bash', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm', 'DRIVER_WS': '/robot_ws', 'PATH': '/usr/lib/ccache:/robot_ws/install/oradar_lidar/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'HISTSIZE': '2147450879', 'LANG': 'C.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'ROS_DOMAIN_ID': '0', 'AMENT_PREFIX_PATH': '/workspaces/install/opennav_docking_msgs:/robot_ws/install/orbbec_description:/robot_ws/install/orbbec_camera:/robot_ws/install/orbbec_camera_msgs:/robot_ws/install/oradar_lidar:/robot_ws/install/lidar_pkg:/robot_ws/install/kros_car:/robot_ws/install/kros_car_description:/opt/ros/jazzy', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/workspaces/build/opennav_docking_core', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages:/robot_ws/install/orbbec_camera_msgs/lib/python3.12/site-packages:/robot_ws/build/lidar_pkg:/robot_ws/install/lidar_pkg/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/workspaces/install/opennav_docking_msgs:/robot_ws/install/orbbec_description:/robot_ws/install/orbbec_camera:/robot_ws/install/orbbec_camera_msgs:/robot_ws/install/oradar_lidar:/robot_ws/install/kros_car:/robot_ws/install/kros_car_description:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/robot_ws/install/lidar_pkg:/opt/ros/jazzy', 'ROS2_WS': '/workspaces'}), 'shell': False}
+[14.251253] (-) TimerEvent: {}
+[14.293477] (opennav_docking_core) CommandEnded: {'returncode': 0}
+[14.294177] (opennav_docking_core) JobProgress: {'identifier': 'opennav_docking_core', 'progress': 'install'}
+[14.294644] (opennav_docking_core) Command: {'cmd': ['/usr/bin/cmake', '--install', '/workspaces/build/opennav_docking_core'], 'cwd': '/workspaces/build/opennav_docking_core', 'env': OrderedDict({'HISTFILESIZE': '2147450879', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/sdformat_vendor/share/gz', 'HOSTNAME': '5acb1b49cd3d', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/workspaces/install/opennav_docking_msgs/lib:/robot_ws/install/orbbec_camera/lib:/robot_ws/install/orbbec_camera_msgs/lib:/robot_ws/install/kros_car/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'LESS': '-R', 'HOME': '/root', 'LSCOLORS': 'Gxfxcxdxdxegedabagacad', 'ROS_PYTHON_VERSION': '3', 'PAGER': 'less', 'COLCON_PREFIX_PATH': '/robot_ws/install', 'ROS_DISTRO': 'jazzy', 'OSH': '/root/.oh-my-bash', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm', 'DRIVER_WS': '/robot_ws', 'PATH': '/usr/lib/ccache:/robot_ws/install/oradar_lidar/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'HISTSIZE': '2147450879', 'LANG': 'C.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'ROS_DOMAIN_ID': '0', 'AMENT_PREFIX_PATH': '/workspaces/install/opennav_docking_msgs:/robot_ws/install/orbbec_description:/robot_ws/install/orbbec_camera:/robot_ws/install/orbbec_camera_msgs:/robot_ws/install/oradar_lidar:/robot_ws/install/lidar_pkg:/robot_ws/install/kros_car:/robot_ws/install/kros_car_description:/opt/ros/jazzy', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/workspaces/build/opennav_docking_core', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages:/robot_ws/install/orbbec_camera_msgs/lib/python3.12/site-packages:/robot_ws/build/lidar_pkg:/robot_ws/install/lidar_pkg/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/workspaces/install/opennav_docking_msgs:/robot_ws/install/orbbec_description:/robot_ws/install/orbbec_camera:/robot_ws/install/orbbec_camera_msgs:/robot_ws/install/oradar_lidar:/robot_ws/install/kros_car:/robot_ws/install/kros_car_description:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/robot_ws/install/lidar_pkg:/opt/ros/jazzy', 'ROS2_WS': '/workspaces'}), 'shell': False}
+[14.303031] (opennav_docking_core) StdoutLine: {'line': b'-- Install configuration: "Release"\n'}
+[14.303559] (opennav_docking_core) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_core/include/\n'}
+[14.303853] (opennav_docking_core) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_core/include//opennav_docking_core\n'}
+[14.304333] (opennav_docking_core) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_core/include//opennav_docking_core/charging_dock.hpp\n'}
+[14.304733] (opennav_docking_core) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_core/include//opennav_docking_core/docking_exceptions.hpp\n'}
+[14.304826] (opennav_docking_core) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_core/share/ament_index/resource_index/package_run_dependencies/opennav_docking_core\n'}
+[14.304931] (opennav_docking_core) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_core/share/ament_index/resource_index/parent_prefix_path/opennav_docking_core\n'}
+[14.305432] (opennav_docking_core) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_core/share/opennav_docking_core/environment/ament_prefix_path.sh\n'}
+[14.305730] (opennav_docking_core) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_core/share/opennav_docking_core/environment/ament_prefix_path.dsv\n'}
+[14.305954] (opennav_docking_core) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_core/share/opennav_docking_core/environment/path.sh\n'}
+[14.306156] (opennav_docking_core) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_core/share/opennav_docking_core/environment/path.dsv\n'}
+[14.306597] (opennav_docking_core) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_core/share/opennav_docking_core/local_setup.bash\n'}
+[14.306895] (opennav_docking_core) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_core/share/opennav_docking_core/local_setup.sh\n'}
+[14.307230] (opennav_docking_core) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_core/share/opennav_docking_core/local_setup.zsh\n'}
+[14.307630] (opennav_docking_core) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_core/share/opennav_docking_core/local_setup.dsv\n'}
+[14.307701] (opennav_docking_core) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_core/share/opennav_docking_core/package.dsv\n'}
+[14.307775] (opennav_docking_core) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_core/share/ament_index/resource_index/packages/opennav_docking_core\n'}
+[14.307848] (opennav_docking_core) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_core/share/opennav_docking_core/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[14.307926] (opennav_docking_core) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_core/share/opennav_docking_core/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[14.308003] (opennav_docking_core) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_core/share/opennav_docking_core/cmake/opennav_docking_coreConfig.cmake\n'}
+[14.308077] (opennav_docking_core) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_core/share/opennav_docking_core/cmake/opennav_docking_coreConfig-version.cmake\n'}
+[14.308149] (opennav_docking_core) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking_core/share/opennav_docking_core/package.xml\n'}
+[14.308520] (opennav_docking_core) CommandEnded: {'returncode': 0}
+[14.320438] (opennav_docking_core) JobEnded: {'identifier': 'opennav_docking_core', 'rc': 0}
+[14.320838] (opennav_docking) JobStarted: {'identifier': 'opennav_docking'}
+[14.338176] (opennav_docking) JobProgress: {'identifier': 'opennav_docking', 'progress': 'cmake'}
+[14.340391] (opennav_docking) Command: {'cmd': ['/usr/bin/cmake', '/workspaces/src/opennav_docking', '-DCMAKE_INSTALL_PREFIX=/workspaces/install/opennav_docking'], 'cwd': '/workspaces/build/opennav_docking', 'env': OrderedDict({'HISTFILESIZE': '2147450879', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/sdformat_vendor/share/gz', 'HOSTNAME': '5acb1b49cd3d', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/workspaces/install/opennav_docking_msgs/lib:/robot_ws/install/orbbec_camera/lib:/robot_ws/install/orbbec_camera_msgs/lib:/robot_ws/install/kros_car/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'LESS': '-R', 'HOME': '/root', 'LSCOLORS': 'Gxfxcxdxdxegedabagacad', 'ROS_PYTHON_VERSION': '3', 'PAGER': 'less', 'COLCON_PREFIX_PATH': '/robot_ws/install', 'ROS_DISTRO': 'jazzy', 'OSH': '/root/.oh-my-bash', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm', 'DRIVER_WS': '/robot_ws', 'PATH': '/usr/lib/ccache:/robot_ws/install/oradar_lidar/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'HISTSIZE': '2147450879', 'LANG': 'C.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'ROS_DOMAIN_ID': '0', 'AMENT_PREFIX_PATH': '/workspaces/install/opennav_docking_core:/workspaces/install/opennav_docking_msgs:/robot_ws/install/orbbec_description:/robot_ws/install/orbbec_camera:/robot_ws/install/orbbec_camera_msgs:/robot_ws/install/oradar_lidar:/robot_ws/install/lidar_pkg:/robot_ws/install/kros_car:/robot_ws/install/kros_car_description:/opt/ros/jazzy', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/workspaces/build/opennav_docking', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages:/robot_ws/install/orbbec_camera_msgs/lib/python3.12/site-packages:/robot_ws/build/lidar_pkg:/robot_ws/install/lidar_pkg/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/workspaces/install/opennav_docking_core:/workspaces/install/opennav_docking_msgs:/robot_ws/install/orbbec_description:/robot_ws/install/orbbec_camera:/robot_ws/install/orbbec_camera_msgs:/robot_ws/install/oradar_lidar:/robot_ws/install/kros_car:/robot_ws/install/kros_car_description:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/robot_ws/install/lidar_pkg:/opt/ros/jazzy', 'ROS2_WS': '/workspaces'}), 'shell': False}
+[14.351416] (-) TimerEvent: {}
+[14.428605] (opennav_docking) StdoutLine: {'line': b'-- The C compiler identification is GNU 13.3.0\n'}
+[14.451600] (-) TimerEvent: {}
+[14.508704] (opennav_docking) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 13.3.0\n'}
+[14.539685] (opennav_docking) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[14.551762] (-) TimerEvent: {}
+[14.652366] (-) TimerEvent: {}
+[14.710864] (opennav_docking) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[14.723485] (opennav_docking) StdoutLine: {'line': b'-- Check for working C compiler: /usr/lib/ccache/cc - skipped\n'}
+[14.723746] (opennav_docking) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[14.724252] (opennav_docking) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[14.747499] (opennav_docking) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[14.752439] (-) TimerEvent: {}
+[14.852949] (-) TimerEvent: {}
+[14.892824] (opennav_docking) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[14.900985] (opennav_docking) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/lib/ccache/c++ - skipped\n'}
+[14.901392] (opennav_docking) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[14.901825] (opennav_docking) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[14.905601] (opennav_docking) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[14.953038] (-) TimerEvent: {}
+[15.053440] (-) TimerEvent: {}
+[15.118153] (opennav_docking) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[15.153637] (-) TimerEvent: {}
+[15.253994] (-) TimerEvent: {}
+[15.317223] (opennav_docking) StdoutLine: {'line': b'-- Found angles: 1.16.1 (/opt/ros/jazzy/share/angles/cmake)\n'}
+[15.322367] (opennav_docking) StdoutLine: {'line': b'-- Found rclcpp: 28.1.16 (/opt/ros/jazzy/share/rclcpp/cmake)\n'}
+[15.354148] (-) TimerEvent: {}
+[15.384169] (opennav_docking) StdoutLine: {'line': b'-- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)\n'}
+[15.406766] (opennav_docking) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)\n'}
+[15.424248] (opennav_docking) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[15.448373] (opennav_docking) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[15.454234] (-) TimerEvent: {}
+[15.554573] (-) TimerEvent: {}
+[15.572776] (opennav_docking) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)\n'}
+[15.583661] (opennav_docking) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)\n'}
+[15.654744] (-) TimerEvent: {}
+[15.722411] (opennav_docking) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  \n'}
+[15.749098] (opennav_docking) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") \n'}
+[15.754821] (-) TimerEvent: {}
+[15.797142] (opennav_docking) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[15.855063] (-) TimerEvent: {}
+[15.926842] (opennav_docking) StdoutLine: {'line': b'-- Found rclcpp_action: 28.1.16 (/opt/ros/jazzy/share/rclcpp_action/cmake)\n'}
+[15.955213] (-) TimerEvent: {}
+[15.988032] (opennav_docking) StdoutLine: {'line': b'-- Found rclcpp_lifecycle: 28.1.16 (/opt/ros/jazzy/share/rclcpp_lifecycle/cmake)\n'}
+[16.048289] (opennav_docking) StdoutLine: {'line': b'-- Found rclcpp_components: 28.1.16 (/opt/ros/jazzy/share/rclcpp_components/cmake)\n'}
+[16.055360] (-) TimerEvent: {}
+[16.088801] (opennav_docking) StdoutLine: {'line': b'-- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)\n'}
+[16.117206] (opennav_docking) StdoutLine: {'line': b'-- Found sensor_msgs: 5.3.6 (/opt/ros/jazzy/share/sensor_msgs/cmake)\n'}
+[16.155572] (-) TimerEvent: {}
+[16.168466] (opennav_docking) StdoutLine: {'line': b'-- Found visualization_msgs: 5.3.6 (/opt/ros/jazzy/share/visualization_msgs/cmake)\n'}
+[16.226525] (opennav_docking) StdoutLine: {'line': b'-- Found nav2_msgs: 1.3.11 (/opt/ros/jazzy/share/nav2_msgs/cmake)\n'}
+[16.255733] (-) TimerEvent: {}
+[16.353123] (opennav_docking) StdoutLine: {'line': b'-- Found nav2_util: 1.3.11 (/opt/ros/jazzy/share/nav2_util/cmake)\n'}
+[16.355847] (-) TimerEvent: {}
+[16.429952] (opennav_docking) StdoutLine: {'line': b'-- Found eigen3_cmake_module: 0.3.0 (/opt/ros/jazzy/share/eigen3_cmake_module/cmake)\n'}
+[16.431244] (opennav_docking) StdoutLine: {'line': b'-- Found Eigen3: TRUE (found version "3.4.0") \n'}
+[16.431473] (opennav_docking) StdoutLine: {'line': b'-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target\n'}
+[16.455974] (-) TimerEvent: {}
+[16.484677] (opennav_docking) StdoutLine: {'line': b'-- Found pluginlib: 5.4.4 (/opt/ros/jazzy/share/pluginlib/cmake)\n'}
+[16.492320] (opennav_docking) StdoutLine: {'line': b'-- Found yaml_cpp_vendor: 9.0.1 (/opt/ros/jazzy/share/yaml_cpp_vendor/cmake)\n'}
+[16.492989] (opennav_docking) StdoutLine: {'line': b"-- Setting yaml-cpp_DIR to: '/opt/ros/jazzy/share/yaml_cpp_vendor/cmake/../../../opt/yaml_cpp_vendor/share/cmake/yaml-cpp'\n"}
+[16.493313] (opennav_docking) StdoutLine: {'line': b'-- Found opennav_docking_msgs: 0.0.2 (/workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/cmake)\n'}
+[16.526101] (opennav_docking) StdoutLine: {'line': b'-- Found opennav_docking_core: 0.0.2 (/workspaces/install/opennav_docking_core/share/opennav_docking_core/cmake)\n'}
+[16.556175] (-) TimerEvent: {}
+[16.600754] (opennav_docking) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.17.4 (/opt/ros/jazzy/share/ament_lint_auto/cmake)\n'}
+[16.603676] (opennav_docking) StdoutLine: {'line': b'-- Found ament_cmake_gtest: 2.5.5 (/opt/ros/jazzy/share/ament_cmake_gtest/cmake)\n'}
+[16.606400] (opennav_docking) StdoutLine: {'line': b'-- Found ament_cmake_pytest: 2.5.5 (/opt/ros/jazzy/share/ament_cmake_pytest/cmake)\n'}
+[16.656301] (-) TimerEvent: {}
+[16.748572] (opennav_docking) StdoutLine: {'line': b"-- Found gtest sources under '/opt/ros/jazzy/src/gtest_vendor': C++ tests using 'Google Test' will be built\n"}
+[16.751258] (opennav_docking) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[16.756424] (-) TimerEvent: {}
+[16.856989] (-) TimerEvent: {}
+[16.911821] (opennav_docking) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[16.913138] (opennav_docking) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[16.957176] (-) TimerEvent: {}
+[17.057782] (-) TimerEvent: {}
+[17.158412] (-) TimerEvent: {}
+[17.259022] (-) TimerEvent: {}
+[17.359605] (-) TimerEvent: {}
+[17.420437] (opennav_docking) StdoutLine: {'line': b"-- Added test 'copyright' to check source files copyright and LICENSE\n"}
+[17.422589] (opennav_docking) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[17.423576] (opennav_docking) StdoutLine: {'line': b'-- Configured cppcheck include dirs: /workspaces/src/opennav_docking/include\n'}
+[17.423732] (opennav_docking) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[17.425290] (opennav_docking) StdoutLine: {'line': b"-- Added test 'cpplint' to check C / C++ code against the Google style\n"}
+[17.425450] (opennav_docking) StdoutLine: {'line': b'-- Configured cpplint exclude dirs and/or files: \n'}
+[17.426094] (opennav_docking) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[17.426253] (opennav_docking) StdoutLine: {'line': b"-- Configured 'flake8' exclude dirs and/or files: \n"}
+[17.427015] (opennav_docking) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[17.427664] (opennav_docking) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[17.429450] (opennav_docking) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[17.429621] (opennav_docking) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[17.430099] (opennav_docking) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[17.433184] (opennav_docking) StdoutLine: {'line': b'-- Configuring done (3.1s)\n'}
+[17.459732] (-) TimerEvent: {}
+[17.560127] (-) TimerEvent: {}
+[17.626818] (opennav_docking) StdoutLine: {'line': b'-- Generating done (0.1s)\n'}
+[17.658804] (opennav_docking) StdoutLine: {'line': b'-- Build files have been written to: /workspaces/build/opennav_docking\n'}
+[17.660270] (-) TimerEvent: {}
+[17.677986] (opennav_docking) CommandEnded: {'returncode': 0}
+[17.679938] (opennav_docking) JobProgress: {'identifier': 'opennav_docking', 'progress': 'build'}
+[17.680093] (opennav_docking) Command: {'cmd': ['/usr/bin/cmake', '--build', '/workspaces/build/opennav_docking', '--', '-j22', '-l22'], 'cwd': '/workspaces/build/opennav_docking', 'env': OrderedDict({'HISTFILESIZE': '2147450879', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/sdformat_vendor/share/gz', 'HOSTNAME': '5acb1b49cd3d', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/workspaces/install/opennav_docking_msgs/lib:/robot_ws/install/orbbec_camera/lib:/robot_ws/install/orbbec_camera_msgs/lib:/robot_ws/install/kros_car/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'LESS': '-R', 'HOME': '/root', 'LSCOLORS': 'Gxfxcxdxdxegedabagacad', 'ROS_PYTHON_VERSION': '3', 'PAGER': 'less', 'COLCON_PREFIX_PATH': '/robot_ws/install', 'ROS_DISTRO': 'jazzy', 'OSH': '/root/.oh-my-bash', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm', 'DRIVER_WS': '/robot_ws', 'PATH': '/usr/lib/ccache:/robot_ws/install/oradar_lidar/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'HISTSIZE': '2147450879', 'LANG': 'C.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'ROS_DOMAIN_ID': '0', 'AMENT_PREFIX_PATH': '/workspaces/install/opennav_docking_core:/workspaces/install/opennav_docking_msgs:/robot_ws/install/orbbec_description:/robot_ws/install/orbbec_camera:/robot_ws/install/orbbec_camera_msgs:/robot_ws/install/oradar_lidar:/robot_ws/install/lidar_pkg:/robot_ws/install/kros_car:/robot_ws/install/kros_car_description:/opt/ros/jazzy', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/workspaces/build/opennav_docking', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages:/robot_ws/install/orbbec_camera_msgs/lib/python3.12/site-packages:/robot_ws/build/lidar_pkg:/robot_ws/install/lidar_pkg/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/workspaces/install/opennav_docking_core:/workspaces/install/opennav_docking_msgs:/robot_ws/install/orbbec_description:/robot_ws/install/orbbec_camera:/robot_ws/install/orbbec_camera_msgs:/robot_ws/install/oradar_lidar:/robot_ws/install/kros_car:/robot_ws/install/kros_car_description:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/robot_ws/install/lidar_pkg:/opt/ros/jazzy', 'ROS2_WS': '/workspaces'}), 'shell': False}
+[17.760467] (-) TimerEvent: {}
+[17.763017] (opennav_docking) StdoutLine: {'line': b'[  3%] \x1b[32mBuilding CXX object test/CMakeFiles/test_dock.dir/testing_dock.cpp.o\x1b[0m\n'}
+[17.766158] (opennav_docking) StdoutLine: {'line': b'[  6%] \x1b[32mBuilding CXX object gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o\x1b[0m\n'}
+[17.767432] (opennav_docking) StdoutLine: {'line': b'[  9%] \x1b[32mBuilding CXX object CMakeFiles/opennav_docking_core.dir/src/navigator.cpp.o\x1b[0m\n'}
+[17.768325] (opennav_docking) StdoutLine: {'line': b'[ 12%] \x1b[32mBuilding CXX object CMakeFiles/opennav_docking_core.dir/src/docking_server.cpp.o\x1b[0m\n'}
+[17.769608] (opennav_docking) StdoutLine: {'line': b'[ 15%] \x1b[32mBuilding CXX object CMakeFiles/opennav_docking_core.dir/src/dock_database.cpp.o\x1b[0m\n'}
+[17.770244] (opennav_docking) StdoutLine: {'line': b'[ 18%] \x1b[32mBuilding CXX object CMakeFiles/nav_type_selector.dir/src/nav_type_selector.cpp.o\x1b[0m\n'}
+[17.771146] (opennav_docking) StdoutLine: {'line': b'[ 21%] \x1b[32mBuilding CXX object CMakeFiles/opennav_docking_core.dir/src/controller.cpp.o\x1b[0m\n'}
+[17.776247] (opennav_docking) StdoutLine: {'line': b'[ 24%] \x1b[32mBuilding CXX object gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o\x1b[0m\n'}
+[17.787899] (opennav_docking) StdoutLine: {'line': b'[ 27%] \x1b[32mBuilding CXX object CMakeFiles/pose_filter.dir/src/pose_filter.cpp.o\x1b[0m\n'}
+[17.860602] (-) TimerEvent: {}
+[17.961182] (-) TimerEvent: {}
+[18.061755] (-) TimerEvent: {}
+[18.162315] (-) TimerEvent: {}
+[18.262756] (-) TimerEvent: {}
+[18.363297] (-) TimerEvent: {}
+[18.463789] (-) TimerEvent: {}
+[18.564290] (-) TimerEvent: {}
+[18.664693] (-) TimerEvent: {}
+[18.765194] (-) TimerEvent: {}
+[18.865674] (-) TimerEvent: {}
+[18.966003] (-) TimerEvent: {}
+[19.066430] (-) TimerEvent: {}
+[19.110190] (opennav_docking) StdoutLine: {'line': b'[ 30%] \x1b[32m\x1b[1mLinking CXX static library libgtest_main.a\x1b[0m\n'}
+[19.151615] (opennav_docking) StdoutLine: {'line': b'[ 30%] Built target gtest_main\n'}
+[19.166570] (-) TimerEvent: {}
+[19.266962] (-) TimerEvent: {}
+[19.367382] (-) TimerEvent: {}
+[19.467849] (-) TimerEvent: {}
+[19.568402] (-) TimerEvent: {}
+[19.668859] (-) TimerEvent: {}
+[19.769275] (-) TimerEvent: {}
+[19.869794] (-) TimerEvent: {}
+[19.970317] (-) TimerEvent: {}
+[20.070805] (-) TimerEvent: {}
+[20.171311] (-) TimerEvent: {}
+[20.271767] (-) TimerEvent: {}
+[20.372173] (-) TimerEvent: {}
+[20.472694] (-) TimerEvent: {}
+[20.573066] (-) TimerEvent: {}
+[20.673413] (-) TimerEvent: {}
+[20.773801] (-) TimerEvent: {}
+[20.874182] (-) TimerEvent: {}
+[20.974672] (-) TimerEvent: {}
+[21.075171] (-) TimerEvent: {}
+[21.175626] (-) TimerEvent: {}
+[21.276007] (-) TimerEvent: {}
+[21.334553] (opennav_docking) StdoutLine: {'line': b'[ 33%] \x1b[32m\x1b[1mLinking CXX shared library libpose_filter.so\x1b[0m\n'}
+[21.376140] (-) TimerEvent: {}
+[21.476526] (-) TimerEvent: {}
+[21.516952] (opennav_docking) StdoutLine: {'line': b'[ 33%] Built target pose_filter\n'}
+[21.576705] (-) TimerEvent: {}
+[21.677184] (-) TimerEvent: {}
+[21.777571] (-) TimerEvent: {}
+[21.878029] (-) TimerEvent: {}
+[21.916827] (opennav_docking) StdoutLine: {'line': b'[ 36%] \x1b[32m\x1b[1mLinking CXX static library libgtest.a\x1b[0m\n'}
+[21.943749] (opennav_docking) StdoutLine: {'line': b'[ 39%] \x1b[32m\x1b[1mLinking CXX shared library libtest_dock.so\x1b[0m\n'}
+[21.967597] (opennav_docking) StdoutLine: {'line': b'[ 39%] Built target gtest\n'}
+[21.978261] (-) TimerEvent: {}
+[22.078560] (-) TimerEvent: {}
+[22.134838] (opennav_docking) StdoutLine: {'line': b'[ 39%] Built target test_dock\n'}
+[22.178673] (-) TimerEvent: {}
+[22.278988] (-) TimerEvent: {}
+[22.379426] (-) TimerEvent: {}
+[22.479953] (-) TimerEvent: {}
+[22.580447] (-) TimerEvent: {}
+[22.680961] (-) TimerEvent: {}
+[22.781458] (-) TimerEvent: {}
+[22.881992] (-) TimerEvent: {}
+[22.982519] (-) TimerEvent: {}
+[23.083139] (-) TimerEvent: {}
+[23.183616] (-) TimerEvent: {}
+[23.284138] (-) TimerEvent: {}
+[23.384592] (-) TimerEvent: {}
+[23.484996] (-) TimerEvent: {}
+[23.585498] (-) TimerEvent: {}
+[23.686041] (-) TimerEvent: {}
+[23.786651] (-) TimerEvent: {}
+[23.887187] (-) TimerEvent: {}
+[23.987691] (-) TimerEvent: {}
+[24.088200] (-) TimerEvent: {}
+[24.188744] (-) TimerEvent: {}
+[24.289356] (-) TimerEvent: {}
+[24.389854] (-) TimerEvent: {}
+[24.440513] (opennav_docking) StdoutLine: {'line': b'[ 42%] \x1b[32m\x1b[1mLinking CXX shared library libnav_type_selector.so\x1b[0m\n'}
+[24.489993] (-) TimerEvent: {}
+[24.590454] (-) TimerEvent: {}
+[24.690975] (-) TimerEvent: {}
+[24.779668] (opennav_docking) StdoutLine: {'line': b'[ 42%] Built target nav_type_selector\n'}
+[24.791093] (-) TimerEvent: {}
+[24.803198] (wildbot_strategy) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable main_strategy\x1b[0m\n'}
+[24.811230] (opennav_docking) StdoutLine: {'line': b'[ 45%] \x1b[32mBuilding CXX object CMakeFiles/simple_charging_dock.dir/src/simple_charging_dock.cpp.o\x1b[0m\n'}
+[24.891217] (-) TimerEvent: {}
+[24.991669] (-) TimerEvent: {}
+[25.092213] (-) TimerEvent: {}
+[25.192741] (-) TimerEvent: {}
+[25.221122] (wildbot_strategy) StdoutLine: {'line': b'[100%] Built target main_strategy\n'}
+[25.235228] (wildbot_strategy) CommandEnded: {'returncode': 0}
+[25.235979] (wildbot_strategy) JobProgress: {'identifier': 'wildbot_strategy', 'progress': 'install'}
+[25.236245] (wildbot_strategy) Command: {'cmd': ['/usr/bin/cmake', '--install', '/workspaces/build/wildbot_strategy'], 'cwd': '/workspaces/build/wildbot_strategy', 'env': OrderedDict({'HISTFILESIZE': '2147450879', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/sdformat_vendor/share/gz', 'HOSTNAME': '5acb1b49cd3d', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/workspaces/install/opennav_docking_msgs/lib:/robot_ws/install/orbbec_camera/lib:/robot_ws/install/orbbec_camera_msgs/lib:/robot_ws/install/kros_car/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'LESS': '-R', 'HOME': '/root', 'LSCOLORS': 'Gxfxcxdxdxegedabagacad', 'ROS_PYTHON_VERSION': '3', 'PAGER': 'less', 'COLCON_PREFIX_PATH': '/robot_ws/install', 'ROS_DISTRO': 'jazzy', 'OSH': '/root/.oh-my-bash', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm', 'DRIVER_WS': '/robot_ws', 'PATH': '/usr/lib/ccache:/robot_ws/install/oradar_lidar/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'HISTSIZE': '2147450879', 'LANG': 'C.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'ROS_DOMAIN_ID': '0', 'AMENT_PREFIX_PATH': '/workspaces/install/opennav_docking_msgs:/robot_ws/install/orbbec_description:/robot_ws/install/orbbec_camera:/robot_ws/install/orbbec_camera_msgs:/robot_ws/install/oradar_lidar:/robot_ws/install/lidar_pkg:/robot_ws/install/kros_car:/robot_ws/install/kros_car_description:/opt/ros/jazzy', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/workspaces/build/wildbot_strategy', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages:/robot_ws/install/orbbec_camera_msgs/lib/python3.12/site-packages:/robot_ws/build/lidar_pkg:/robot_ws/install/lidar_pkg/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/workspaces/install/opennav_docking_msgs:/robot_ws/install/orbbec_description:/robot_ws/install/orbbec_camera:/robot_ws/install/orbbec_camera_msgs:/robot_ws/install/oradar_lidar:/robot_ws/install/kros_car:/robot_ws/install/kros_car_description:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/robot_ws/install/lidar_pkg:/opt/ros/jazzy', 'ROS2_WS': '/workspaces'}), 'shell': False}
+[25.252392] (wildbot_strategy) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[25.252685] (wildbot_strategy) StdoutLine: {'line': b'-- Installing: /workspaces/install/wildbot_strategy/lib/wildbot_strategy/main_strategy\n'}
+[25.256277] (wildbot_strategy) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/workspaces/install/wildbot_strategy/lib/wildbot_strategy/main_strategy" to ""\n'}
+[25.256506] (wildbot_strategy) StdoutLine: {'line': b'-- Installing: /workspaces/install/wildbot_strategy/share/ament_index/resource_index/package_run_dependencies/wildbot_strategy\n'}
+[25.256610] (wildbot_strategy) StdoutLine: {'line': b'-- Installing: /workspaces/install/wildbot_strategy/share/ament_index/resource_index/parent_prefix_path/wildbot_strategy\n'}
+[25.256720] (wildbot_strategy) StdoutLine: {'line': b'-- Installing: /workspaces/install/wildbot_strategy/share/wildbot_strategy/environment/ament_prefix_path.sh\n'}
+[25.256860] (wildbot_strategy) StdoutLine: {'line': b'-- Installing: /workspaces/install/wildbot_strategy/share/wildbot_strategy/environment/ament_prefix_path.dsv\n'}
+[25.257018] (wildbot_strategy) StdoutLine: {'line': b'-- Installing: /workspaces/install/wildbot_strategy/share/wildbot_strategy/environment/path.sh\n'}
+[25.257159] (wildbot_strategy) StdoutLine: {'line': b'-- Installing: /workspaces/install/wildbot_strategy/share/wildbot_strategy/environment/path.dsv\n'}
+[25.257295] (wildbot_strategy) StdoutLine: {'line': b'-- Installing: /workspaces/install/wildbot_strategy/share/wildbot_strategy/local_setup.bash\n'}
+[25.257445] (wildbot_strategy) StdoutLine: {'line': b'-- Installing: /workspaces/install/wildbot_strategy/share/wildbot_strategy/local_setup.sh\n'}
+[25.257595] (wildbot_strategy) StdoutLine: {'line': b'-- Installing: /workspaces/install/wildbot_strategy/share/wildbot_strategy/local_setup.zsh\n'}
+[25.257735] (wildbot_strategy) StdoutLine: {'line': b'-- Installing: /workspaces/install/wildbot_strategy/share/wildbot_strategy/local_setup.dsv\n'}
+[25.257883] (wildbot_strategy) StdoutLine: {'line': b'-- Installing: /workspaces/install/wildbot_strategy/share/wildbot_strategy/package.dsv\n'}
+[25.258077] (wildbot_strategy) StdoutLine: {'line': b'-- Installing: /workspaces/install/wildbot_strategy/share/ament_index/resource_index/packages/wildbot_strategy\n'}
+[25.258239] (wildbot_strategy) StdoutLine: {'line': b'-- Installing: /workspaces/install/wildbot_strategy/share/wildbot_strategy/cmake/wildbot_strategyConfig.cmake\n'}
+[25.258465] (wildbot_strategy) StdoutLine: {'line': b'-- Installing: /workspaces/install/wildbot_strategy/share/wildbot_strategy/cmake/wildbot_strategyConfig-version.cmake\n'}
+[25.258589] (wildbot_strategy) StdoutLine: {'line': b'-- Installing: /workspaces/install/wildbot_strategy/share/wildbot_strategy/package.xml\n'}
+[25.260569] (wildbot_strategy) CommandEnded: {'returncode': 0}
+[25.270708] (wildbot_strategy) JobEnded: {'identifier': 'wildbot_strategy', 'rc': 0}
+[25.292897] (-) TimerEvent: {}
+[25.393370] (-) TimerEvent: {}
+[25.493834] (-) TimerEvent: {}
+[25.594311] (-) TimerEvent: {}
+[25.694776] (-) TimerEvent: {}
+[25.795254] (-) TimerEvent: {}
+[25.895672] (-) TimerEvent: {}
+[25.996120] (-) TimerEvent: {}
+[26.096443] (-) TimerEvent: {}
+[26.196756] (-) TimerEvent: {}
+[26.297080] (-) TimerEvent: {}
+[26.397413] (-) TimerEvent: {}
+[26.497768] (-) TimerEvent: {}
+[26.598110] (-) TimerEvent: {}
+[26.698493] (-) TimerEvent: {}
+[26.798903] (-) TimerEvent: {}
+[26.899249] (-) TimerEvent: {}
+[26.999570] (-) TimerEvent: {}
+[27.099898] (-) TimerEvent: {}
+[27.200288] (-) TimerEvent: {}
+[27.300693] (-) TimerEvent: {}
+[27.400989] (-) TimerEvent: {}
+[27.501304] (-) TimerEvent: {}
+[27.601622] (-) TimerEvent: {}
+[27.701950] (-) TimerEvent: {}
+[27.802270] (-) TimerEvent: {}
+[27.902629] (-) TimerEvent: {}
+[28.003063] (-) TimerEvent: {}
+[28.103413] (-) TimerEvent: {}
+[28.203738] (-) TimerEvent: {}
+[28.304078] (-) TimerEvent: {}
+[28.404401] (-) TimerEvent: {}
+[28.504729] (-) TimerEvent: {}
+[28.605052] (-) TimerEvent: {}
+[28.705510] (-) TimerEvent: {}
+[28.805897] (-) TimerEvent: {}
+[28.906237] (-) TimerEvent: {}
+[29.006598] (-) TimerEvent: {}
+[29.107058] (-) TimerEvent: {}
+[29.207527] (-) TimerEvent: {}
+[29.307839] (-) TimerEvent: {}
+[29.408231] (-) TimerEvent: {}
+[29.508620] (-) TimerEvent: {}
+[29.609058] (-) TimerEvent: {}
+[29.709510] (-) TimerEvent: {}
+[29.809989] (-) TimerEvent: {}
+[29.910509] (-) TimerEvent: {}
+[30.011007] (-) TimerEvent: {}
+[30.111447] (-) TimerEvent: {}
+[30.211907] (-) TimerEvent: {}
+[30.312349] (-) TimerEvent: {}
+[30.412812] (-) TimerEvent: {}
+[30.513270] (-) TimerEvent: {}
+[30.613793] (-) TimerEvent: {}
+[30.714254] (-) TimerEvent: {}
+[30.814645] (-) TimerEvent: {}
+[30.915029] (-) TimerEvent: {}
+[31.015441] (-) TimerEvent: {}
+[31.115824] (-) TimerEvent: {}
+[31.216468] (-) TimerEvent: {}
+[31.316837] (-) TimerEvent: {}
+[31.417235] (-) TimerEvent: {}
+[31.517594] (-) TimerEvent: {}
+[31.618039] (-) TimerEvent: {}
+[31.718455] (-) TimerEvent: {}
+[31.818870] (-) TimerEvent: {}
+[31.919269] (-) TimerEvent: {}
+[32.019744] (-) TimerEvent: {}
+[32.120190] (-) TimerEvent: {}
+[32.220651] (-) TimerEvent: {}
+[32.321111] (-) TimerEvent: {}
+[32.421632] (-) TimerEvent: {}
+[32.522273] (-) TimerEvent: {}
+[32.622662] (-) TimerEvent: {}
+[32.723034] (-) TimerEvent: {}
+[32.823434] (-) TimerEvent: {}
+[32.923815] (-) TimerEvent: {}
+[33.024241] (-) TimerEvent: {}
+[33.124648] (-) TimerEvent: {}
+[33.224977] (-) TimerEvent: {}
+[33.325293] (-) TimerEvent: {}
+[33.425648] (-) TimerEvent: {}
+[33.526234] (-) TimerEvent: {}
+[33.626614] (-) TimerEvent: {}
+[33.727081] (-) TimerEvent: {}
+[33.827475] (-) TimerEvent: {}
+[33.927935] (-) TimerEvent: {}
+[34.028372] (-) TimerEvent: {}
+[34.128969] (-) TimerEvent: {}
+[34.229450] (-) TimerEvent: {}
+[34.329854] (-) TimerEvent: {}
+[34.430199] (-) TimerEvent: {}
+[34.530599] (-) TimerEvent: {}
+[34.631049] (-) TimerEvent: {}
+[34.731487] (-) TimerEvent: {}
+[34.831941] (-) TimerEvent: {}
+[34.932359] (-) TimerEvent: {}
+[35.032812] (-) TimerEvent: {}
+[35.133266] (-) TimerEvent: {}
+[35.233682] (-) TimerEvent: {}
+[35.334099] (-) TimerEvent: {}
+[35.434514] (-) TimerEvent: {}
+[35.534981] (-) TimerEvent: {}
+[35.635428] (-) TimerEvent: {}
+[35.735832] (-) TimerEvent: {}
+[35.836220] (-) TimerEvent: {}
+[35.936664] (-) TimerEvent: {}
+[36.037098] (-) TimerEvent: {}
+[36.137423] (-) TimerEvent: {}
+[36.237786] (-) TimerEvent: {}
+[36.265125] (opennav_docking) StdoutLine: {'line': b'[ 48%] \x1b[32m\x1b[1mLinking CXX shared library libopennav_docking_core.so\x1b[0m\n'}
+[36.337964] (-) TimerEvent: {}
+[36.438406] (-) TimerEvent: {}
+[36.538814] (-) TimerEvent: {}
+[36.639220] (-) TimerEvent: {}
+[36.739682] (-) TimerEvent: {}
+[36.840018] (-) TimerEvent: {}
+[36.940389] (-) TimerEvent: {}
+[37.040798] (-) TimerEvent: {}
+[37.141229] (-) TimerEvent: {}
+[37.241564] (-) TimerEvent: {}
+[37.341965] (-) TimerEvent: {}
+[37.442358] (-) TimerEvent: {}
+[37.542745] (-) TimerEvent: {}
+[37.643263] (-) TimerEvent: {}
+[37.658164] (opennav_docking) StdoutLine: {'line': b'[ 48%] Built target opennav_docking_core\n'}
+[37.688703] (opennav_docking) StdoutLine: {'line': b'[ 51%] \x1b[32mBuilding CXX object CMakeFiles/opennav_docking.dir/src/main.cpp.o\x1b[0m\n'}
+[37.692334] (opennav_docking) StdoutLine: {'line': b'[ 54%] \x1b[32mBuilding CXX object test/CMakeFiles/test_pose_filter.dir/test_pose_filter.cpp.o\x1b[0m\n'}
+[37.696587] (opennav_docking) StdoutLine: {'line': b'[ 57%] \x1b[32mBuilding CXX object test/CMakeFiles/test_utils.dir/test_utils.cpp.o\x1b[0m\n'}
+[37.699531] (opennav_docking) StdoutLine: {'line': b'[ 63%] \x1b[32mBuilding CXX object test/CMakeFiles/test_docking_server_unit.dir/test_docking_server_unit.cpp.o\x1b[0m\n'}
+[37.699756] (opennav_docking) StdoutLine: {'line': b'[ 63%] \x1b[32mBuilding CXX object test/CMakeFiles/test_navigator.dir/test_navigator.cpp.o\x1b[0m\n'}
+[37.699894] (opennav_docking) StdoutLine: {'line': b'[ 66%] \x1b[32mBuilding CXX object test/CMakeFiles/test_dock_database.dir/test_dock_database.cpp.o\x1b[0m\n'}
+[37.708737] (opennav_docking) StdoutLine: {'line': b'[ 69%] \x1b[32mBuilding CXX object test/CMakeFiles/test_controller.dir/test_controller.cpp.o\x1b[0m\n'}
+[37.743502] (-) TimerEvent: {}
+[37.844025] (-) TimerEvent: {}
+[37.944551] (-) TimerEvent: {}
+[38.045050] (-) TimerEvent: {}
+[38.145613] (-) TimerEvent: {}
+[38.246131] (-) TimerEvent: {}
+[38.346637] (-) TimerEvent: {}
+[38.447195] (-) TimerEvent: {}
+[38.547673] (-) TimerEvent: {}
+[38.648220] (-) TimerEvent: {}
+[38.748716] (-) TimerEvent: {}
+[38.849134] (-) TimerEvent: {}
+[38.949445] (-) TimerEvent: {}
+[39.049823] (-) TimerEvent: {}
+[39.150491] (-) TimerEvent: {}
+[39.251121] (-) TimerEvent: {}
+[39.351563] (-) TimerEvent: {}
+[39.452106] (-) TimerEvent: {}
+[39.552561] (-) TimerEvent: {}
+[39.652896] (-) TimerEvent: {}
+[39.753299] (-) TimerEvent: {}
+[39.853729] (-) TimerEvent: {}
+[39.954107] (-) TimerEvent: {}
+[40.054586] (-) TimerEvent: {}
+[40.155080] (-) TimerEvent: {}
+[40.255632] (-) TimerEvent: {}
+[40.356164] (-) TimerEvent: {}
+[40.456608] (-) TimerEvent: {}
+[40.557060] (-) TimerEvent: {}
+[40.657522] (-) TimerEvent: {}
+[40.757924] (-) TimerEvent: {}
+[40.858280] (-) TimerEvent: {}
+[40.958627] (-) TimerEvent: {}
+[41.059000] (-) TimerEvent: {}
+[41.105483] (opennav_docking) StdoutLine: {'line': b'[ 72%] \x1b[32m\x1b[1mLinking CXX shared library libsimple_charging_dock.so\x1b[0m\n'}
+[41.159125] (-) TimerEvent: {}
+[41.259474] (-) TimerEvent: {}
+[41.359828] (-) TimerEvent: {}
+[41.460210] (-) TimerEvent: {}
+[41.524725] (opennav_docking) StdoutLine: {'line': b'[ 75%] \x1b[32m\x1b[1mLinking CXX executable test_pose_filter\x1b[0m\n'}
+[41.560436] (-) TimerEvent: {}
+[41.660828] (-) TimerEvent: {}
+[41.761333] (-) TimerEvent: {}
+[41.858041] (opennav_docking) StdoutLine: {'line': b'[ 75%] Built target test_pose_filter\n'}
+[41.861483] (-) TimerEvent: {}
+[41.961991] (-) TimerEvent: {}
+[42.057414] (opennav_docking) StdoutLine: {'line': b'[ 75%] Built target simple_charging_dock\n'}
+[42.062103] (-) TimerEvent: {}
+[42.078285] (opennav_docking) StdoutLine: {'line': b'[ 78%] \x1b[32mBuilding CXX object test/CMakeFiles/test_simple_charging_dock.dir/test_simple_charging_dock.cpp.o\x1b[0m\n'}
+[42.162252] (-) TimerEvent: {}
+[42.262709] (-) TimerEvent: {}
+[42.363019] (-) TimerEvent: {}
+[42.463459] (-) TimerEvent: {}
+[42.563893] (-) TimerEvent: {}
+[42.664383] (-) TimerEvent: {}
+[42.743255] (opennav_docking) StdoutLine: {'line': b'[ 81%] \x1b[32m\x1b[1mLinking CXX executable test_controller\x1b[0m\n'}
+[42.764514] (-) TimerEvent: {}
+[42.864909] (-) TimerEvent: {}
+[42.965442] (-) TimerEvent: {}
+[43.065961] (-) TimerEvent: {}
+[43.166438] (-) TimerEvent: {}
+[43.267013] (-) TimerEvent: {}
+[43.367564] (-) TimerEvent: {}
+[43.468013] (-) TimerEvent: {}
+[43.568490] (-) TimerEvent: {}
+[43.635624] (opennav_docking) StdoutLine: {'line': b'[ 84%] \x1b[32m\x1b[1mLinking CXX executable opennav_docking\x1b[0m\n'}
+[43.668624] (-) TimerEvent: {}
+[43.706010] (opennav_docking) StdoutLine: {'line': b'[ 84%] Built target test_controller\n'}
+[43.727000] (opennav_docking) StdoutLine: {'line': b'[ 87%] \x1b[32m\x1b[1mLinking CXX executable test_utils\x1b[0m\n'}
+[43.768750] (-) TimerEvent: {}
+[43.869263] (-) TimerEvent: {}
+[43.969694] (-) TimerEvent: {}
+[44.070195] (-) TimerEvent: {}
+[44.136268] (opennav_docking) StdoutLine: {'line': b'[ 87%] Built target test_utils\n'}
+[44.170358] (-) TimerEvent: {}
+[44.270839] (-) TimerEvent: {}
+[44.368469] (opennav_docking) StdoutLine: {'line': b'[ 87%] Built target opennav_docking\n'}
+[44.371107] (-) TimerEvent: {}
+[44.471457] (-) TimerEvent: {}
+[44.571878] (-) TimerEvent: {}
+[44.672267] (-) TimerEvent: {}
+[44.772635] (-) TimerEvent: {}
+[44.873019] (-) TimerEvent: {}
+[44.973525] (-) TimerEvent: {}
+[45.074054] (-) TimerEvent: {}
+[45.174570] (-) TimerEvent: {}
+[45.275227] (-) TimerEvent: {}
+[45.330153] (opennav_docking) StdoutLine: {'line': b'[ 90%] \x1b[32m\x1b[1mLinking CXX executable test_dock_database\x1b[0m\n'}
+[45.375383] (-) TimerEvent: {}
+[45.390780] (opennav_docking) StdoutLine: {'line': b'[ 93%] \x1b[32m\x1b[1mLinking CXX executable test_navigator\x1b[0m\n'}
+[45.475629] (-) TimerEvent: {}
+[45.576246] (-) TimerEvent: {}
+[45.676742] (-) TimerEvent: {}
+[45.777255] (-) TimerEvent: {}
+[45.877834] (-) TimerEvent: {}
+[45.978385] (-) TimerEvent: {}
+[46.078877] (-) TimerEvent: {}
+[46.179385] (-) TimerEvent: {}
+[46.279880] (-) TimerEvent: {}
+[46.380380] (-) TimerEvent: {}
+[46.398984] (opennav_docking) StdoutLine: {'line': b'[ 93%] Built target test_dock_database\n'}
+[46.480549] (-) TimerEvent: {}
+[46.487942] (opennav_docking) StdoutLine: {'line': b'[ 93%] Built target test_navigator\n'}
+[46.580736] (-) TimerEvent: {}
+[46.681291] (-) TimerEvent: {}
+[46.781845] (-) TimerEvent: {}
+[46.882411] (-) TimerEvent: {}
+[46.983049] (-) TimerEvent: {}
+[47.083692] (-) TimerEvent: {}
+[47.184307] (-) TimerEvent: {}
+[47.284837] (-) TimerEvent: {}
+[47.385660] (-) TimerEvent: {}
+[47.486279] (-) TimerEvent: {}
+[47.565255] (opennav_docking) StdoutLine: {'line': b'[ 96%] \x1b[32m\x1b[1mLinking CXX executable test_docking_server_unit\x1b[0m\n'}
+[47.586429] (-) TimerEvent: {}
+[47.686949] (-) TimerEvent: {}
+[47.787545] (-) TimerEvent: {}
+[47.888164] (-) TimerEvent: {}
+[47.988705] (-) TimerEvent: {}
+[48.089366] (-) TimerEvent: {}
+[48.190043] (-) TimerEvent: {}
+[48.290643] (-) TimerEvent: {}
+[48.391242] (-) TimerEvent: {}
+[48.491830] (-) TimerEvent: {}
+[48.592371] (-) TimerEvent: {}
+[48.692884] (-) TimerEvent: {}
+[48.730074] (opennav_docking) StdoutLine: {'line': b'[ 96%] Built target test_docking_server_unit\n'}
+[48.793012] (-) TimerEvent: {}
+[48.893383] (-) TimerEvent: {}
+[48.993838] (-) TimerEvent: {}
+[49.094307] (-) TimerEvent: {}
+[49.194762] (-) TimerEvent: {}
+[49.295344] (-) TimerEvent: {}
+[49.395803] (-) TimerEvent: {}
+[49.496266] (-) TimerEvent: {}
+[49.596722] (-) TimerEvent: {}
+[49.697191] (-) TimerEvent: {}
+[49.797640] (-) TimerEvent: {}
+[49.898219] (-) TimerEvent: {}
+[49.998715] (-) TimerEvent: {}
+[50.099185] (-) TimerEvent: {}
+[50.199640] (-) TimerEvent: {}
+[50.300063] (-) TimerEvent: {}
+[50.400529] (-) TimerEvent: {}
+[50.501000] (-) TimerEvent: {}
+[50.601440] (-) TimerEvent: {}
+[50.701881] (-) TimerEvent: {}
+[50.802375] (-) TimerEvent: {}
+[50.902849] (-) TimerEvent: {}
+[51.003296] (-) TimerEvent: {}
+[51.103674] (-) TimerEvent: {}
+[51.119183] (opennav_docking) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable test_simple_charging_dock\x1b[0m\n'}
+[51.203841] (-) TimerEvent: {}
+[51.304322] (-) TimerEvent: {}
+[51.404786] (-) TimerEvent: {}
+[51.505404] (-) TimerEvent: {}
+[51.605956] (-) TimerEvent: {}
+[51.706457] (-) TimerEvent: {}
+[51.806891] (-) TimerEvent: {}
+[51.907392] (-) TimerEvent: {}
+[51.948744] (opennav_docking) StdoutLine: {'line': b'[100%] Built target test_simple_charging_dock\n'}
+[51.964708] (opennav_docking) CommandEnded: {'returncode': 0}
+[51.965588] (opennav_docking) JobProgress: {'identifier': 'opennav_docking', 'progress': 'install'}
+[51.966347] (opennav_docking) Command: {'cmd': ['/usr/bin/cmake', '--install', '/workspaces/build/opennav_docking'], 'cwd': '/workspaces/build/opennav_docking', 'env': OrderedDict({'HISTFILESIZE': '2147450879', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/sdformat_vendor/share/gz', 'HOSTNAME': '5acb1b49cd3d', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/workspaces/install/opennav_docking_msgs/lib:/robot_ws/install/orbbec_camera/lib:/robot_ws/install/orbbec_camera_msgs/lib:/robot_ws/install/kros_car/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'LESS': '-R', 'HOME': '/root', 'LSCOLORS': 'Gxfxcxdxdxegedabagacad', 'ROS_PYTHON_VERSION': '3', 'PAGER': 'less', 'COLCON_PREFIX_PATH': '/robot_ws/install', 'ROS_DISTRO': 'jazzy', 'OSH': '/root/.oh-my-bash', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm', 'DRIVER_WS': '/robot_ws', 'PATH': '/usr/lib/ccache:/robot_ws/install/oradar_lidar/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'HISTSIZE': '2147450879', 'LANG': 'C.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'ROS_DOMAIN_ID': '0', 'AMENT_PREFIX_PATH': '/workspaces/install/opennav_docking_core:/workspaces/install/opennav_docking_msgs:/robot_ws/install/orbbec_description:/robot_ws/install/orbbec_camera:/robot_ws/install/orbbec_camera_msgs:/robot_ws/install/oradar_lidar:/robot_ws/install/lidar_pkg:/robot_ws/install/kros_car:/robot_ws/install/kros_car_description:/opt/ros/jazzy', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/workspaces/build/opennav_docking', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages:/robot_ws/install/orbbec_camera_msgs/lib/python3.12/site-packages:/robot_ws/build/lidar_pkg:/robot_ws/install/lidar_pkg/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/workspaces/install/opennav_docking_core:/workspaces/install/opennav_docking_msgs:/robot_ws/install/orbbec_description:/robot_ws/install/orbbec_camera:/robot_ws/install/orbbec_camera_msgs:/robot_ws/install/oradar_lidar:/robot_ws/install/kros_car:/robot_ws/install/kros_car_description:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/robot_ws/install/lidar_pkg:/opt/ros/jazzy', 'ROS2_WS': '/workspaces'}), 'shell': False}
+[51.979289] (opennav_docking) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[51.979462] (opennav_docking) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking/share/opennav_docking/plugins.xml\n'}
+[51.979726] (opennav_docking) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking/lib/libopennav_docking_core.so\n'}
+[51.994412] (opennav_docking) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/workspaces/install/opennav_docking/lib/libopennav_docking_core.so" to ""\n'}
+[51.994596] (opennav_docking) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking/lib/libnav_type_selector.so\n'}
+[51.995526] (opennav_docking) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/workspaces/install/opennav_docking/lib/libnav_type_selector.so" to ""\n'}
+[51.995685] (opennav_docking) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking/lib/libpose_filter.so\n'}
+[51.995795] (opennav_docking) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/workspaces/install/opennav_docking/lib/libpose_filter.so" to ""\n'}
+[51.995869] (opennav_docking) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking/lib/libsimple_charging_dock.so\n'}
+[52.003623] (opennav_docking) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/workspaces/install/opennav_docking/lib/libsimple_charging_dock.so" to ""\n'}
+[52.003800] (opennav_docking) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking/lib/opennav_docking/opennav_docking\n'}
+[52.004012] (opennav_docking) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/workspaces/install/opennav_docking/lib/opennav_docking/opennav_docking" to ""\n'}
+[52.004097] (opennav_docking) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking/include/\n'}
+[52.004218] (opennav_docking) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking/include//opennav_docking\n'}
+[52.004299] (opennav_docking) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking/include//opennav_docking/navigator.hpp\n'}
+[52.004379] (opennav_docking) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking/include//opennav_docking/docking_server.hpp\n'}
+[52.004486] (opennav_docking) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking/include//opennav_docking/nav_type_selector.hpp\n'}
+[52.004568] (opennav_docking) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking/include//opennav_docking/utils.hpp\n'}
+[52.004688] (opennav_docking) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking/include//opennav_docking/controller.hpp\n'}
+[52.004768] (opennav_docking) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking/include//opennav_docking/types.hpp\n'}
+[52.004855] (opennav_docking) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking/include//opennav_docking/pose_filter.hpp\n'}
+[52.004949] (opennav_docking) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking/include//opennav_docking/simple_charging_dock.hpp\n'}
+[52.005054] (opennav_docking) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking/include//opennav_docking/dock_database.hpp\n'}
+[52.005134] (opennav_docking) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking/share/opennav_docking/test_dock_file.yaml\n'}
+[52.005232] (opennav_docking) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking/share/opennav_docking/environment/library_path.sh\n'}
+[52.005307] (opennav_docking) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking/share/opennav_docking/environment/library_path.dsv\n'}
+[52.005478] (opennav_docking) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking/share/ament_index/resource_index/package_run_dependencies/opennav_docking\n'}
+[52.005556] (opennav_docking) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking/share/ament_index/resource_index/parent_prefix_path/opennav_docking\n'}
+[52.005650] (opennav_docking) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking/share/opennav_docking/environment/ament_prefix_path.sh\n'}
+[52.005751] (opennav_docking) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking/share/opennav_docking/environment/ament_prefix_path.dsv\n'}
+[52.005854] (opennav_docking) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking/share/opennav_docking/environment/path.sh\n'}
+[52.005948] (opennav_docking) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking/share/opennav_docking/environment/path.dsv\n'}
+[52.006067] (opennav_docking) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking/share/opennav_docking/local_setup.bash\n'}
+[52.006142] (opennav_docking) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking/share/opennav_docking/local_setup.sh\n'}
+[52.006244] (opennav_docking) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking/share/opennav_docking/local_setup.zsh\n'}
+[52.006319] (opennav_docking) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking/share/opennav_docking/local_setup.dsv\n'}
+[52.006420] (opennav_docking) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking/share/opennav_docking/package.dsv\n'}
+[52.006494] (opennav_docking) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking/share/ament_index/resource_index/packages/opennav_docking\n'}
+[52.006589] (opennav_docking) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking/share/ament_index/resource_index/opennav_docking_core__pluginlib__plugin/opennav_docking\n'}
+[52.006693] (opennav_docking) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking/share/ament_index/resource_index/rclcpp_components/opennav_docking\n'}
+[52.006786] (opennav_docking) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking/share/opennav_docking/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[52.006886] (opennav_docking) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking/share/opennav_docking/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[52.006973] (opennav_docking) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking/share/opennav_docking/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[52.007106] (opennav_docking) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking/share/opennav_docking/cmake/opennav_dockingConfig.cmake\n'}
+[52.007179] (opennav_docking) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking/share/opennav_docking/cmake/opennav_dockingConfig-version.cmake\n'}
+[52.007276] (opennav_docking) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking/share/opennav_docking/package.xml\n'}
+[52.007443] (-) TimerEvent: {}
+[52.007583] (opennav_docking) StdoutLine: {'line': b'-- Installing: /workspaces/install/opennav_docking/lib/libtest_dock.so\n'}
+[52.008029] (opennav_docking) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/workspaces/install/opennav_docking/lib/libtest_dock.so" to ""\n'}
+[52.008112] (opennav_docking) StdoutLine: {'line': b'-- Up-to-date: /workspaces/install/opennav_docking/share/opennav_docking/environment/library_path.sh\n'}
+[52.008312] (opennav_docking) StdoutLine: {'line': b'-- Up-to-date: /workspaces/install/opennav_docking/share/opennav_docking/environment/library_path.dsv\n'}
+[52.009971] (opennav_docking) CommandEnded: {'returncode': 0}
+[52.024727] (opennav_docking) JobEnded: {'identifier': 'opennav_docking', 'rc': 0}
+[52.025819] (-) EventReactorShutdown: {}

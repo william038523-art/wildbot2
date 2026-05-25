@@ -1,0 +1,21 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/opennav_docking_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/opennav_docking_msgs/action/detail/dds_fastrtps/dock_robot__type_support.cpp.o"
+  "CMakeFiles/opennav_docking_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/opennav_docking_msgs/action/detail/dds_fastrtps/dock_robot__type_support.cpp.o.d"
+  "CMakeFiles/opennav_docking_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/opennav_docking_msgs/action/detail/dds_fastrtps/undock_robot__type_support.cpp.o"
+  "CMakeFiles/opennav_docking_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/opennav_docking_msgs/action/detail/dds_fastrtps/undock_robot__type_support.cpp.o.d"
+  "CMakeFiles/opennav_docking_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/opennav_docking_msgs/srv/detail/dds_fastrtps/reload_database__type_support.cpp.o"
+  "CMakeFiles/opennav_docking_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/opennav_docking_msgs/srv/detail/dds_fastrtps/reload_database__type_support.cpp.o.d"
+  "libopennav_docking_msgs__rosidl_typesupport_fastrtps_cpp.pdb"
+  "libopennav_docking_msgs__rosidl_typesupport_fastrtps_cpp.so"
+  "rosidl_typesupport_fastrtps_cpp/opennav_docking_msgs/action/detail/dds_fastrtps/dock_robot__type_support.cpp"
+  "rosidl_typesupport_fastrtps_cpp/opennav_docking_msgs/action/detail/dds_fastrtps/undock_robot__type_support.cpp"
+  "rosidl_typesupport_fastrtps_cpp/opennav_docking_msgs/action/detail/dock_robot__rosidl_typesupport_fastrtps_cpp.hpp"
+  "rosidl_typesupport_fastrtps_cpp/opennav_docking_msgs/action/detail/undock_robot__rosidl_typesupport_fastrtps_cpp.hpp"
+  "rosidl_typesupport_fastrtps_cpp/opennav_docking_msgs/srv/detail/dds_fastrtps/reload_database__type_support.cpp"
+  "rosidl_typesupport_fastrtps_cpp/opennav_docking_msgs/srv/detail/reload_database__rosidl_typesupport_fastrtps_cpp.hpp"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/opennav_docking_msgs__rosidl_typesupport_fastrtps_cpp.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

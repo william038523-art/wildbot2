@@ -1,0 +1,4 @@
+source;share/wildbot_strategy/local_setup.bash
+source;share/wildbot_strategy/local_setup.dsv
+source;share/wildbot_strategy/local_setup.sh
+source;share/wildbot_strategy/local_setup.zsh

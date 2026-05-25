@@ -1,0 +1,16 @@
+/workspaces/install/wildbot_strategy/lib/wildbot_strategy/main_strategy
+/workspaces/install/wildbot_strategy/share/ament_index/resource_index/package_run_dependencies/wildbot_strategy
+/workspaces/install/wildbot_strategy/share/ament_index/resource_index/parent_prefix_path/wildbot_strategy
+/workspaces/install/wildbot_strategy/share/wildbot_strategy/environment/ament_prefix_path.sh
+/workspaces/install/wildbot_strategy/share/wildbot_strategy/environment/ament_prefix_path.dsv
+/workspaces/install/wildbot_strategy/share/wildbot_strategy/environment/path.sh
+/workspaces/install/wildbot_strategy/share/wildbot_strategy/environment/path.dsv
+/workspaces/install/wildbot_strategy/share/wildbot_strategy/local_setup.bash
+/workspaces/install/wildbot_strategy/share/wildbot_strategy/local_setup.sh
+/workspaces/install/wildbot_strategy/share/wildbot_strategy/local_setup.zsh
+/workspaces/install/wildbot_strategy/share/wildbot_strategy/local_setup.dsv
+/workspaces/install/wildbot_strategy/share/wildbot_strategy/package.dsv
+/workspaces/install/wildbot_strategy/share/ament_index/resource_index/packages/wildbot_strategy
+/workspaces/install/wildbot_strategy/share/wildbot_strategy/cmake/wildbot_strategyConfig.cmake
+/workspaces/install/wildbot_strategy/share/wildbot_strategy/cmake/wildbot_strategyConfig-version.cmake
+/workspaces/install/wildbot_strategy/share/wildbot_strategy/package.xml

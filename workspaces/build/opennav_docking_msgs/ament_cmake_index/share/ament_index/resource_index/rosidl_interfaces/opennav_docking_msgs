@@ -1,0 +1,6 @@
+action/DockRobot.action
+action/DockRobot.idl
+action/UndockRobot.action
+action/UndockRobot.idl
+srv/ReloadDatabase.idl
+srv/ReloadDatabase.srv

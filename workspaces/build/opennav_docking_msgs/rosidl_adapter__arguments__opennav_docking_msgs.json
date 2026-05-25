@@ -1,0 +1,8 @@
+{
+  "package_name": "opennav_docking_msgs",
+  "non_idl_tuples": [
+    "/workspaces/src/opennav_docking_msgs:action/DockRobot.action",
+    "/workspaces/src/opennav_docking_msgs:action/UndockRobot.action",
+    "/workspaces/src/opennav_docking_msgs:srv/ReloadDatabase.srv"
+  ]
+}

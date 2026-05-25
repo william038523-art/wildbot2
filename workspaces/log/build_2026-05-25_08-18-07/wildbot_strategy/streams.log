@@ -1,0 +1,65 @@
+[0.014s] Invoking command in '/workspaces/build/wildbot_strategy': AMENT_PREFIX_PATH=/workspaces/install/opennav_docking_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspaces/install/opennav_docking_msgs:/robot_ws/install/orbbec_description:/robot_ws/install/orbbec_camera:/robot_ws/install/orbbec_camera_msgs:/robot_ws/install/oradar_lidar:/robot_ws/install/kros_car:/robot_ws/install/kros_car_description:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/robot_ws/install/lidar_pkg:/opt/ros/jazzy LD_LIBRARY_PATH=/workspaces/install/opennav_docking_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake /workspaces/src/wildbot_strategy -DCMAKE_INSTALL_PREFIX=/workspaces/install/wildbot_strategy
+[0.106s] -- The C compiler identification is GNU 13.3.0
+[0.186s] -- The CXX compiler identification is GNU 13.3.0
+[0.224s] -- Detecting C compiler ABI info
+[0.349s] -- Detecting C compiler ABI info - done
+[0.365s] -- Check for working C compiler: /usr/lib/ccache/cc - skipped
+[0.365s] -- Detecting C compile features
+[0.366s] -- Detecting C compile features - done
+[0.383s] -- Detecting CXX compiler ABI info
+[0.490s] -- Detecting CXX compiler ABI info - done
+[0.498s] -- Check for working CXX compiler: /usr/lib/ccache/c++ - skipped
+[0.499s] -- Detecting CXX compile features
+[0.499s] -- Detecting CXX compile features - done
+[0.503s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.684s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.864s] -- Found rclcpp: 28.1.16 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.917s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.931s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.953s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.974s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.055s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[1.060s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[1.196s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[1.219s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[1.269s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.361s] -- Found rclcpp_action: 28.1.16 (/opt/ros/jazzy/share/rclcpp_action/cmake)
+[1.407s] -- Found nav2_msgs: 1.3.11 (/opt/ros/jazzy/share/nav2_msgs/cmake)
+[1.570s] -- Found opennav_docking_msgs: 0.0.2 (/workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/cmake)
+[1.607s] -- Found ament_lint_auto: 0.17.4 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[1.738s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.739s] -- Configured cppcheck include dirs: 
+[1.739s] -- Configured cppcheck exclude dirs and/or files: 
+[1.739s] -- Added test 'lint_cmake' to check CMake code style
+[1.740s] -- Added test 'uncrustify' to check C / C++ code style
+[1.740s] -- Configured uncrustify additional arguments: 
+[1.741s] -- Added test 'xmllint' to check XML markup files
+[1.742s] -- Configuring done (1.7s)
+[1.759s] -- Generating done (0.0s)
+[1.764s] -- Build files have been written to: /workspaces/build/wildbot_strategy
+[1.780s] Invoked command in '/workspaces/build/wildbot_strategy' returned '0': AMENT_PREFIX_PATH=/workspaces/install/opennav_docking_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspaces/install/opennav_docking_msgs:/robot_ws/install/orbbec_description:/robot_ws/install/orbbec_camera:/robot_ws/install/orbbec_camera_msgs:/robot_ws/install/oradar_lidar:/robot_ws/install/kros_car:/robot_ws/install/kros_car_description:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/robot_ws/install/lidar_pkg:/opt/ros/jazzy LD_LIBRARY_PATH=/workspaces/install/opennav_docking_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake /workspaces/src/wildbot_strategy -DCMAKE_INSTALL_PREFIX=/workspaces/install/wildbot_strategy
+[1.781s] Invoking command in '/workspaces/build/wildbot_strategy': AMENT_PREFIX_PATH=/workspaces/install/opennav_docking_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspaces/install/opennav_docking_msgs:/robot_ws/install/orbbec_description:/robot_ws/install/orbbec_camera:/robot_ws/install/orbbec_camera_msgs:/robot_ws/install/oradar_lidar:/robot_ws/install/kros_car:/robot_ws/install/kros_car_description:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/robot_ws/install/lidar_pkg:/opt/ros/jazzy LD_LIBRARY_PATH=/workspaces/install/opennav_docking_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /workspaces/build/wildbot_strategy -- -j22 -l22
+[1.865s] [ 50%] [32mBuilding CXX object CMakeFiles/main_strategy.dir/src/main_strategy.cpp.o[0m
+[12.676s] [100%] [32m[1mLinking CXX executable main_strategy[0m
+[13.094s] [100%] Built target main_strategy
+[13.108s] Invoked command in '/workspaces/build/wildbot_strategy' returned '0': AMENT_PREFIX_PATH=/workspaces/install/opennav_docking_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspaces/install/opennav_docking_msgs:/robot_ws/install/orbbec_description:/robot_ws/install/orbbec_camera:/robot_ws/install/orbbec_camera_msgs:/robot_ws/install/oradar_lidar:/robot_ws/install/kros_car:/robot_ws/install/kros_car_description:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/robot_ws/install/lidar_pkg:/opt/ros/jazzy LD_LIBRARY_PATH=/workspaces/install/opennav_docking_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /workspaces/build/wildbot_strategy -- -j22 -l22
+[13.109s] Invoking command in '/workspaces/build/wildbot_strategy': AMENT_PREFIX_PATH=/workspaces/install/opennav_docking_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspaces/install/opennav_docking_msgs:/robot_ws/install/orbbec_description:/robot_ws/install/orbbec_camera:/robot_ws/install/orbbec_camera_msgs:/robot_ws/install/oradar_lidar:/robot_ws/install/kros_car:/robot_ws/install/kros_car_description:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/robot_ws/install/lidar_pkg:/opt/ros/jazzy LD_LIBRARY_PATH=/workspaces/install/opennav_docking_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --install /workspaces/build/wildbot_strategy
+[13.125s] -- Install configuration: ""
+[13.125s] -- Installing: /workspaces/install/wildbot_strategy/lib/wildbot_strategy/main_strategy
+[13.129s] -- Set non-toolchain portion of runtime path of "/workspaces/install/wildbot_strategy/lib/wildbot_strategy/main_strategy" to ""
+[13.129s] -- Installing: /workspaces/install/wildbot_strategy/share/ament_index/resource_index/package_run_dependencies/wildbot_strategy
+[13.129s] -- Installing: /workspaces/install/wildbot_strategy/share/ament_index/resource_index/parent_prefix_path/wildbot_strategy
+[13.129s] -- Installing: /workspaces/install/wildbot_strategy/share/wildbot_strategy/environment/ament_prefix_path.sh
+[13.129s] -- Installing: /workspaces/install/wildbot_strategy/share/wildbot_strategy/environment/ament_prefix_path.dsv
+[13.129s] -- Installing: /workspaces/install/wildbot_strategy/share/wildbot_strategy/environment/path.sh
+[13.130s] -- Installing: /workspaces/install/wildbot_strategy/share/wildbot_strategy/environment/path.dsv
+[13.130s] -- Installing: /workspaces/install/wildbot_strategy/share/wildbot_strategy/local_setup.bash
+[13.130s] -- Installing: /workspaces/install/wildbot_strategy/share/wildbot_strategy/local_setup.sh
+[13.130s] -- Installing: /workspaces/install/wildbot_strategy/share/wildbot_strategy/local_setup.zsh
+[13.130s] -- Installing: /workspaces/install/wildbot_strategy/share/wildbot_strategy/local_setup.dsv
+[13.130s] -- Installing: /workspaces/install/wildbot_strategy/share/wildbot_strategy/package.dsv
+[13.131s] -- Installing: /workspaces/install/wildbot_strategy/share/ament_index/resource_index/packages/wildbot_strategy
+[13.131s] -- Installing: /workspaces/install/wildbot_strategy/share/wildbot_strategy/cmake/wildbot_strategyConfig.cmake
+[13.131s] -- Installing: /workspaces/install/wildbot_strategy/share/wildbot_strategy/cmake/wildbot_strategyConfig-version.cmake
+[13.131s] -- Installing: /workspaces/install/wildbot_strategy/share/wildbot_strategy/package.xml
+[13.133s] Invoked command in '/workspaces/build/wildbot_strategy' returned '0': AMENT_PREFIX_PATH=/workspaces/install/opennav_docking_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspaces/install/opennav_docking_msgs:/robot_ws/install/orbbec_description:/robot_ws/install/orbbec_camera:/robot_ws/install/orbbec_camera_msgs:/robot_ws/install/oradar_lidar:/robot_ws/install/kros_car:/robot_ws/install/kros_car_description:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/robot_ws/install/lidar_pkg:/opt/ros/jazzy LD_LIBRARY_PATH=/workspaces/install/opennav_docking_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --install /workspaces/build/wildbot_strategy

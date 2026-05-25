@@ -1,0 +1,76 @@
+{
+  "type_description_msg": {
+    "type_description": {
+      "type_name": "opennav_docking_msgs/action/DockRobot_GetResult_Response",
+      "fields": [
+        {
+          "name": "status",
+          "type": {
+            "type_id": 2,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        },
+        {
+          "name": "result",
+          "type": {
+            "type_id": 1,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": "opennav_docking_msgs/action/DockRobot_Result"
+          },
+          "default_value": ""
+        }
+      ]
+    },
+    "referenced_type_descriptions": [
+      {
+        "type_name": "opennav_docking_msgs/action/DockRobot_Result",
+        "fields": [
+          {
+            "name": "success",
+            "type": {
+              "type_id": 15,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": ""
+            },
+            "default_value": "True"
+          },
+          {
+            "name": "error_code",
+            "type": {
+              "type_id": 5,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": ""
+            },
+            "default_value": "0"
+          },
+          {
+            "name": "num_retries",
+            "type": {
+              "type_id": 5,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": ""
+            },
+            "default_value": "0"
+          }
+        ]
+      }
+    ]
+  },
+  "type_hashes": [
+    {
+      "type_name": "opennav_docking_msgs/action/DockRobot_GetResult_Response",
+      "hash_string": "RIHS01_b7d1973458f075dac40d1900b0646801cc4f180c5b2f166ede77cba9a5d6c29f"
+    },
+    {
+      "type_name": "opennav_docking_msgs/action/DockRobot_Result",
+      "hash_string": "RIHS01_5d27e48fbedc044c16eb0a9b89880bc3d3f032ad8a3bff0a0ac96da0d6b0c6c6"
+    }
+  ]
+}

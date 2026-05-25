@@ -1,0 +1,21 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/opennav_docking_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/opennav_docking_msgs/action/detail/dock_robot__type_support_c.cpp.o"
+  "CMakeFiles/opennav_docking_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/opennav_docking_msgs/action/detail/dock_robot__type_support_c.cpp.o.d"
+  "CMakeFiles/opennav_docking_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/opennav_docking_msgs/action/detail/undock_robot__type_support_c.cpp.o"
+  "CMakeFiles/opennav_docking_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/opennav_docking_msgs/action/detail/undock_robot__type_support_c.cpp.o.d"
+  "CMakeFiles/opennav_docking_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/opennav_docking_msgs/srv/detail/reload_database__type_support_c.cpp.o"
+  "CMakeFiles/opennav_docking_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/opennav_docking_msgs/srv/detail/reload_database__type_support_c.cpp.o.d"
+  "libopennav_docking_msgs__rosidl_typesupport_fastrtps_c.pdb"
+  "libopennav_docking_msgs__rosidl_typesupport_fastrtps_c.so"
+  "rosidl_typesupport_fastrtps_c/opennav_docking_msgs/action/detail/dock_robot__rosidl_typesupport_fastrtps_c.h"
+  "rosidl_typesupport_fastrtps_c/opennav_docking_msgs/action/detail/dock_robot__type_support_c.cpp"
+  "rosidl_typesupport_fastrtps_c/opennav_docking_msgs/action/detail/undock_robot__rosidl_typesupport_fastrtps_c.h"
+  "rosidl_typesupport_fastrtps_c/opennav_docking_msgs/action/detail/undock_robot__type_support_c.cpp"
+  "rosidl_typesupport_fastrtps_c/opennav_docking_msgs/srv/detail/reload_database__rosidl_typesupport_fastrtps_c.h"
+  "rosidl_typesupport_fastrtps_c/opennav_docking_msgs/srv/detail/reload_database__type_support_c.cpp"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/opennav_docking_msgs__rosidl_typesupport_fastrtps_c.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

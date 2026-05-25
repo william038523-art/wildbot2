@@ -1,0 +1,14 @@
+from opennav_docking_msgs.action._dock_robot import DockRobot  # noqa: F401
+from opennav_docking_msgs.action._dock_robot import DockRobot_GetResult_Event  # noqa: F401
+from opennav_docking_msgs.action._dock_robot import DockRobot_GetResult_Request  # noqa: F401
+from opennav_docking_msgs.action._dock_robot import DockRobot_GetResult_Response  # noqa: F401
+from opennav_docking_msgs.action._dock_robot import DockRobot_SendGoal_Event  # noqa: F401
+from opennav_docking_msgs.action._dock_robot import DockRobot_SendGoal_Request  # noqa: F401
+from opennav_docking_msgs.action._dock_robot import DockRobot_SendGoal_Response  # noqa: F401
+from opennav_docking_msgs.action._undock_robot import UndockRobot  # noqa: F401
+from opennav_docking_msgs.action._undock_robot import UndockRobot_GetResult_Event  # noqa: F401
+from opennav_docking_msgs.action._undock_robot import UndockRobot_GetResult_Request  # noqa: F401
+from opennav_docking_msgs.action._undock_robot import UndockRobot_GetResult_Response  # noqa: F401
+from opennav_docking_msgs.action._undock_robot import UndockRobot_SendGoal_Event  # noqa: F401
+from opennav_docking_msgs.action._undock_robot import UndockRobot_SendGoal_Request  # noqa: F401
+from opennav_docking_msgs.action._undock_robot import UndockRobot_SendGoal_Response  # noqa: F401

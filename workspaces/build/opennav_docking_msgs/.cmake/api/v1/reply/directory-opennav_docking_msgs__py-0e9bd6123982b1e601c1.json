@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "opennav_docking_msgs__py",
+		"source" : "/workspaces/build/opennav_docking_msgs/opennav_docking_msgs__py"
+	}
+}

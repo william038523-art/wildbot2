@@ -1,0 +1,17 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from opennav_docking_msgs/srv/ReloadDatabase.srv
+// generated code does not contain a copyright notice
+
+
+module opennav_docking_msgs {
+  module srv {
+    @verbatim (language="comment", text=
+      "Reloads the dock's database with a new filepath")
+    struct ReloadDatabase_Request {
+      string filepath;
+    };
+    struct ReloadDatabase_Response {
+      boolean success;
+    };
+  };
+};

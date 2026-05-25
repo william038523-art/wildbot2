@@ -1,0 +1,427 @@
+[0.107s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.108s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=22, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x726e962146b0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x726e962142f0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x726e962142f0>>, mixin_verb=('build',))
+[0.146s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.147s] INFO:colcon.colcon_metadata.package_discovery.colcon_meta:Using configuration from '/root/.colcon/metadata/default/Gazebo.meta'
+[0.147s] INFO:colcon.colcon_metadata.package_discovery.colcon_meta:Using configuration from '/root/.colcon/metadata/default/fastdds.meta'
+[0.147s] INFO:colcon.colcon_metadata.package_discovery.colcon_meta:Using configuration from '/root/.colcon/metadata/default/fastrtps.meta'
+[0.147s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.147s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.147s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.147s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.147s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.147s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/workspaces'
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking) by extensions ['ignore', 'ignore_ament_install']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking) by extension 'ignore'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking) by extension 'ignore_ament_install'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking) by extensions ['colcon_pkg']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking) by extension 'colcon_pkg'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking) by extensions ['colcon_meta']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking) by extension 'colcon_meta'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking) by extensions ['ros']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking) by extension 'ros'
+[0.178s] DEBUG:colcon.colcon_core.package_identification:Package 'src/opennav_docking' with type 'ros.ament_cmake' and name 'opennav_docking'
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking_core) by extensions ['ignore', 'ignore_ament_install']
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking_core) by extension 'ignore'
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking_core) by extension 'ignore_ament_install'
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking_core) by extensions ['colcon_pkg']
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking_core) by extension 'colcon_pkg'
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking_core) by extensions ['colcon_meta']
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking_core) by extension 'colcon_meta'
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking_core) by extensions ['ros']
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking_core) by extension 'ros'
+[0.180s] DEBUG:colcon.colcon_core.package_identification:Package 'src/opennav_docking_core' with type 'ros.ament_cmake' and name 'opennav_docking_core'
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking_msgs) by extension 'ignore'
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking_msgs) by extension 'ignore_ament_install'
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking_msgs) by extensions ['colcon_pkg']
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking_msgs) by extension 'colcon_pkg'
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking_msgs) by extensions ['colcon_meta']
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking_msgs) by extension 'colcon_meta'
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking_msgs) by extensions ['ros']
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking_msgs) by extension 'ros'
+[0.182s] DEBUG:colcon.colcon_core.package_identification:Package 'src/opennav_docking_msgs' with type 'ros.ament_cmake' and name 'opennav_docking_msgs'
+[0.182s] Level 1:colcon.colcon_core.package_identification:_identify(src/wildbot_navigation) by extensions ['ignore', 'ignore_ament_install']
+[0.182s] Level 1:colcon.colcon_core.package_identification:_identify(src/wildbot_navigation) by extension 'ignore'
+[0.182s] Level 1:colcon.colcon_core.package_identification:_identify(src/wildbot_navigation) by extension 'ignore_ament_install'
+[0.182s] Level 1:colcon.colcon_core.package_identification:_identify(src/wildbot_navigation) by extensions ['colcon_pkg']
+[0.183s] Level 1:colcon.colcon_core.package_identification:_identify(src/wildbot_navigation) by extension 'colcon_pkg'
+[0.183s] Level 1:colcon.colcon_core.package_identification:_identify(src/wildbot_navigation) by extensions ['colcon_meta']
+[0.183s] Level 1:colcon.colcon_core.package_identification:_identify(src/wildbot_navigation) by extension 'colcon_meta'
+[0.183s] Level 1:colcon.colcon_core.package_identification:_identify(src/wildbot_navigation) by extensions ['ros']
+[0.183s] Level 1:colcon.colcon_core.package_identification:_identify(src/wildbot_navigation) by extension 'ros'
+[0.183s] DEBUG:colcon.colcon_core.package_identification:Package 'src/wildbot_navigation' with type 'ros.ament_cmake' and name 'wildbot_navigation'
+[0.184s] Level 1:colcon.colcon_core.package_identification:_identify(src/wildbot_strategy) by extensions ['ignore', 'ignore_ament_install']
+[0.184s] Level 1:colcon.colcon_core.package_identification:_identify(src/wildbot_strategy) by extension 'ignore'
+[0.184s] Level 1:colcon.colcon_core.package_identification:_identify(src/wildbot_strategy) by extension 'ignore_ament_install'
+[0.184s] Level 1:colcon.colcon_core.package_identification:_identify(src/wildbot_strategy) by extensions ['colcon_pkg']
+[0.184s] Level 1:colcon.colcon_core.package_identification:_identify(src/wildbot_strategy) by extension 'colcon_pkg'
+[0.184s] Level 1:colcon.colcon_core.package_identification:_identify(src/wildbot_strategy) by extensions ['colcon_meta']
+[0.184s] Level 1:colcon.colcon_core.package_identification:_identify(src/wildbot_strategy) by extension 'colcon_meta'
+[0.184s] Level 1:colcon.colcon_core.package_identification:_identify(src/wildbot_strategy) by extensions ['ros']
+[0.184s] Level 1:colcon.colcon_core.package_identification:_identify(src/wildbot_strategy) by extension 'ros'
+[0.185s] DEBUG:colcon.colcon_core.package_identification:Package 'src/wildbot_strategy' with type 'ros.ament_cmake' and name 'wildbot_strategy'
+[0.185s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.185s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.185s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.185s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.185s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'opennav_docking_msgs' build argument 'cmake_args' from command line to 'None'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'opennav_docking_msgs' build argument 'cmake_target' from command line to 'None'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'opennav_docking_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'opennav_docking_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'opennav_docking_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'opennav_docking_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'opennav_docking_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'opennav_docking_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'opennav_docking_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.215s] DEBUG:colcon.colcon_core.verb:Building package 'opennav_docking_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/workspaces/build/opennav_docking_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/workspaces/install/opennav_docking_msgs', 'merge_install': False, 'path': '/workspaces/src/opennav_docking_msgs', 'symlink_install': False, 'test_result_base': None}
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'wildbot_navigation' build argument 'cmake_args' from command line to 'None'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'wildbot_navigation' build argument 'cmake_target' from command line to 'None'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'wildbot_navigation' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'wildbot_navigation' build argument 'cmake_clean_cache' from command line to 'False'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'wildbot_navigation' build argument 'cmake_clean_first' from command line to 'False'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'wildbot_navigation' build argument 'cmake_force_configure' from command line to 'False'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'wildbot_navigation' build argument 'ament_cmake_args' from command line to 'None'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'wildbot_navigation' build argument 'catkin_cmake_args' from command line to 'None'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'wildbot_navigation' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.216s] DEBUG:colcon.colcon_core.verb:Building package 'wildbot_navigation' with the following arguments: {'ament_cmake_args': None, 'build_base': '/workspaces/build/wildbot_navigation', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/workspaces/install/wildbot_navigation', 'merge_install': False, 'path': '/workspaces/src/wildbot_navigation', 'symlink_install': False, 'test_result_base': None}
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'opennav_docking_core' build argument 'cmake_args' from command line to 'None'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'opennav_docking_core' build argument 'cmake_target' from command line to 'None'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'opennav_docking_core' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'opennav_docking_core' build argument 'cmake_clean_cache' from command line to 'False'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'opennav_docking_core' build argument 'cmake_clean_first' from command line to 'False'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'opennav_docking_core' build argument 'cmake_force_configure' from command line to 'False'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'opennav_docking_core' build argument 'ament_cmake_args' from command line to 'None'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'opennav_docking_core' build argument 'catkin_cmake_args' from command line to 'None'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'opennav_docking_core' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.216s] DEBUG:colcon.colcon_core.verb:Building package 'opennav_docking_core' with the following arguments: {'ament_cmake_args': None, 'build_base': '/workspaces/build/opennav_docking_core', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/workspaces/install/opennav_docking_core', 'merge_install': False, 'path': '/workspaces/src/opennav_docking_core', 'symlink_install': False, 'test_result_base': None}
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'wildbot_strategy' build argument 'cmake_args' from command line to 'None'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'wildbot_strategy' build argument 'cmake_target' from command line to 'None'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'wildbot_strategy' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'wildbot_strategy' build argument 'cmake_clean_cache' from command line to 'False'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'wildbot_strategy' build argument 'cmake_clean_first' from command line to 'False'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'wildbot_strategy' build argument 'cmake_force_configure' from command line to 'False'
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'wildbot_strategy' build argument 'ament_cmake_args' from command line to 'None'
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'wildbot_strategy' build argument 'catkin_cmake_args' from command line to 'None'
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'wildbot_strategy' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.217s] DEBUG:colcon.colcon_core.verb:Building package 'wildbot_strategy' with the following arguments: {'ament_cmake_args': None, 'build_base': '/workspaces/build/wildbot_strategy', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/workspaces/install/wildbot_strategy', 'merge_install': False, 'path': '/workspaces/src/wildbot_strategy', 'symlink_install': False, 'test_result_base': None}
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'opennav_docking' build argument 'cmake_args' from command line to 'None'
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'opennav_docking' build argument 'cmake_target' from command line to 'None'
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'opennav_docking' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'opennav_docking' build argument 'cmake_clean_cache' from command line to 'False'
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'opennav_docking' build argument 'cmake_clean_first' from command line to 'False'
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'opennav_docking' build argument 'cmake_force_configure' from command line to 'False'
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'opennav_docking' build argument 'ament_cmake_args' from command line to 'None'
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'opennav_docking' build argument 'catkin_cmake_args' from command line to 'None'
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'opennav_docking' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.217s] DEBUG:colcon.colcon_core.verb:Building package 'opennav_docking' with the following arguments: {'ament_cmake_args': None, 'build_base': '/workspaces/build/opennav_docking', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/workspaces/install/opennav_docking', 'merge_install': False, 'path': '/workspaces/src/opennav_docking', 'symlink_install': False, 'test_result_base': None}
+[0.217s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.219s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.219s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/workspaces/src/opennav_docking_msgs' with build type 'ament_cmake'
+[0.219s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/workspaces/src/opennav_docking_msgs'
+[0.222s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.222s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.222s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.227s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/workspaces/src/wildbot_navigation' with build type 'ament_cmake'
+[0.227s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/workspaces/src/wildbot_navigation'
+[0.227s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.227s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.236s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/workspaces/build/opennav_docking_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/robot_ws/install/lidar_pkg:/opt/ros/jazzy /usr/bin/cmake /workspaces/src/opennav_docking_msgs -DCMAKE_INSTALL_PREFIX=/workspaces/install/opennav_docking_msgs
+[0.246s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/workspaces/build/wildbot_navigation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/robot_ws/install/lidar_pkg:/opt/ros/jazzy /usr/bin/cmake /workspaces/src/wildbot_navigation -DCMAKE_INSTALL_PREFIX=/workspaces/install/wildbot_navigation
+[1.311s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/workspaces/build/wildbot_navigation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/robot_ws/install/lidar_pkg:/opt/ros/jazzy /usr/bin/cmake /workspaces/src/wildbot_navigation -DCMAKE_INSTALL_PREFIX=/workspaces/install/wildbot_navigation
+[1.312s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/workspaces/build/wildbot_navigation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/robot_ws/install/lidar_pkg:/opt/ros/jazzy /usr/bin/cmake --build /workspaces/build/wildbot_navigation -- -j22 -l22
+[1.382s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/workspaces/build/wildbot_navigation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/robot_ws/install/lidar_pkg:/opt/ros/jazzy /usr/bin/cmake --build /workspaces/build/wildbot_navigation -- -j22 -l22
+[1.391s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/workspaces/build/wildbot_navigation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/robot_ws/install/lidar_pkg:/opt/ros/jazzy /usr/bin/cmake --install /workspaces/build/wildbot_navigation
+[1.402s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(wildbot_navigation)
+[1.403s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/workspaces/build/wildbot_navigation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/robot_ws/install/lidar_pkg:/opt/ros/jazzy /usr/bin/cmake --install /workspaces/build/wildbot_navigation
+[1.409s] Level 1:colcon.colcon_core.environment:checking '/workspaces/install/wildbot_navigation' for CMake module files
+[1.410s] Level 1:colcon.colcon_core.environment:checking '/workspaces/install/wildbot_navigation' for CMake config files
+[1.410s] Level 1:colcon.colcon_core.shell:create_environment_hook('wildbot_navigation', 'cmake_prefix_path')
+[1.410s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/install/wildbot_navigation/share/wildbot_navigation/hook/cmake_prefix_path.ps1'
+[1.411s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspaces/install/wildbot_navigation/share/wildbot_navigation/hook/cmake_prefix_path.dsv'
+[1.411s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/install/wildbot_navigation/share/wildbot_navigation/hook/cmake_prefix_path.sh'
+[1.412s] Level 1:colcon.colcon_core.environment:checking '/workspaces/install/wildbot_navigation/bin'
+[1.412s] Level 1:colcon.colcon_core.environment:checking '/workspaces/install/wildbot_navigation/lib/pkgconfig/wildbot_navigation.pc'
+[1.414s] Level 1:colcon.colcon_core.environment:checking '/workspaces/install/wildbot_navigation/lib/python3.12/site-packages'
+[1.415s] Level 1:colcon.colcon_core.environment:checking '/workspaces/install/wildbot_navigation/bin'
+[1.415s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/install/wildbot_navigation/share/wildbot_navigation/package.ps1'
+[1.416s] INFO:colcon.colcon_core.shell:Creating package descriptor '/workspaces/install/wildbot_navigation/share/wildbot_navigation/package.dsv'
+[1.416s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/install/wildbot_navigation/share/wildbot_navigation/package.sh'
+[1.417s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/install/wildbot_navigation/share/wildbot_navigation/package.bash'
+[1.417s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/install/wildbot_navigation/share/wildbot_navigation/package.zsh'
+[1.417s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/workspaces/install/wildbot_navigation/share/colcon-core/packages/wildbot_navigation)
+[1.418s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(wildbot_navigation)
+[1.418s] Level 1:colcon.colcon_core.environment:checking '/workspaces/install/wildbot_navigation' for CMake module files
+[1.419s] Level 1:colcon.colcon_core.environment:checking '/workspaces/install/wildbot_navigation' for CMake config files
+[1.419s] Level 1:colcon.colcon_core.shell:create_environment_hook('wildbot_navigation', 'cmake_prefix_path')
+[1.419s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/install/wildbot_navigation/share/wildbot_navigation/hook/cmake_prefix_path.ps1'
+[1.419s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspaces/install/wildbot_navigation/share/wildbot_navigation/hook/cmake_prefix_path.dsv'
+[1.420s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/install/wildbot_navigation/share/wildbot_navigation/hook/cmake_prefix_path.sh'
+[1.420s] Level 1:colcon.colcon_core.environment:checking '/workspaces/install/wildbot_navigation/bin'
+[1.420s] Level 1:colcon.colcon_core.environment:checking '/workspaces/install/wildbot_navigation/lib/pkgconfig/wildbot_navigation.pc'
+[1.420s] Level 1:colcon.colcon_core.environment:checking '/workspaces/install/wildbot_navigation/lib/python3.12/site-packages'
+[1.421s] Level 1:colcon.colcon_core.environment:checking '/workspaces/install/wildbot_navigation/bin'
+[1.421s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/install/wildbot_navigation/share/wildbot_navigation/package.ps1'
+[1.422s] INFO:colcon.colcon_core.shell:Creating package descriptor '/workspaces/install/wildbot_navigation/share/wildbot_navigation/package.dsv'
+[1.422s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/install/wildbot_navigation/share/wildbot_navigation/package.sh'
+[1.422s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/install/wildbot_navigation/share/wildbot_navigation/package.bash'
+[1.423s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/install/wildbot_navigation/share/wildbot_navigation/package.zsh'
+[1.423s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/workspaces/install/wildbot_navigation/share/colcon-core/packages/wildbot_navigation)
+[4.834s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/workspaces/build/opennav_docking_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/robot_ws/install/lidar_pkg:/opt/ros/jazzy /usr/bin/cmake /workspaces/src/opennav_docking_msgs -DCMAKE_INSTALL_PREFIX=/workspaces/install/opennav_docking_msgs
+[4.835s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/workspaces/build/opennav_docking_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/robot_ws/install/lidar_pkg:/opt/ros/jazzy /usr/bin/cmake --build /workspaces/build/opennav_docking_msgs -- -j22 -l22
+[12.186s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/workspaces/build/opennav_docking_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/robot_ws/install/lidar_pkg:/opt/ros/jazzy /usr/bin/cmake --build /workspaces/build/opennav_docking_msgs -- -j22 -l22
+[12.189s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/workspaces/build/opennav_docking_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/robot_ws/install/lidar_pkg:/opt/ros/jazzy /usr/bin/cmake --install /workspaces/build/opennav_docking_msgs
+[12.319s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(opennav_docking_msgs)
+[12.319s] Level 1:colcon.colcon_core.environment:checking '/workspaces/install/opennav_docking_msgs' for CMake module files
+[12.320s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/workspaces/build/opennav_docking_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/robot_ws/install/lidar_pkg:/opt/ros/jazzy /usr/bin/cmake --install /workspaces/build/opennav_docking_msgs
+[12.321s] Level 1:colcon.colcon_core.environment:checking '/workspaces/install/opennav_docking_msgs' for CMake config files
+[12.321s] Level 1:colcon.colcon_core.shell:create_environment_hook('opennav_docking_msgs', 'cmake_prefix_path')
+[12.321s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/hook/cmake_prefix_path.ps1'
+[12.322s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/hook/cmake_prefix_path.dsv'
+[12.323s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/hook/cmake_prefix_path.sh'
+[12.323s] Level 1:colcon.colcon_core.environment:checking '/workspaces/install/opennav_docking_msgs/lib'
+[12.324s] Level 1:colcon.colcon_core.shell:create_environment_hook('opennav_docking_msgs', 'ld_library_path_lib')
+[12.324s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/hook/ld_library_path_lib.ps1'
+[12.324s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/hook/ld_library_path_lib.dsv'
+[12.324s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/hook/ld_library_path_lib.sh'
+[12.325s] Level 1:colcon.colcon_core.environment:checking '/workspaces/install/opennav_docking_msgs/bin'
+[12.325s] Level 1:colcon.colcon_core.environment:checking '/workspaces/install/opennav_docking_msgs/lib/pkgconfig/opennav_docking_msgs.pc'
+[12.325s] Level 1:colcon.colcon_core.environment:checking '/workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages'
+[12.325s] Level 1:colcon.colcon_core.shell:create_environment_hook('opennav_docking_msgs', 'pythonpath')
+[12.326s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/hook/pythonpath.ps1'
+[12.326s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/hook/pythonpath.dsv'
+[12.326s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/hook/pythonpath.sh'
+[12.327s] Level 1:colcon.colcon_core.environment:checking '/workspaces/install/opennav_docking_msgs/bin'
+[12.327s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/package.ps1'
+[12.328s] INFO:colcon.colcon_core.shell:Creating package descriptor '/workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/package.dsv'
+[12.328s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/package.sh'
+[12.329s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/package.bash'
+[12.329s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/package.zsh'
+[12.330s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/workspaces/install/opennav_docking_msgs/share/colcon-core/packages/opennav_docking_msgs)
+[12.330s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(opennav_docking_msgs)
+[12.331s] Level 1:colcon.colcon_core.environment:checking '/workspaces/install/opennav_docking_msgs' for CMake module files
+[12.332s] Level 1:colcon.colcon_core.environment:checking '/workspaces/install/opennav_docking_msgs' for CMake config files
+[12.332s] Level 1:colcon.colcon_core.shell:create_environment_hook('opennav_docking_msgs', 'cmake_prefix_path')
+[12.332s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/hook/cmake_prefix_path.ps1'
+[12.333s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/hook/cmake_prefix_path.dsv'
+[12.333s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/hook/cmake_prefix_path.sh'
+[12.334s] Level 1:colcon.colcon_core.environment:checking '/workspaces/install/opennav_docking_msgs/lib'
+[12.334s] Level 1:colcon.colcon_core.shell:create_environment_hook('opennav_docking_msgs', 'ld_library_path_lib')
+[12.334s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/hook/ld_library_path_lib.ps1'
+[12.335s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/hook/ld_library_path_lib.dsv'
+[12.335s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/hook/ld_library_path_lib.sh'
+[12.336s] Level 1:colcon.colcon_core.environment:checking '/workspaces/install/opennav_docking_msgs/bin'
+[12.336s] Level 1:colcon.colcon_core.environment:checking '/workspaces/install/opennav_docking_msgs/lib/pkgconfig/opennav_docking_msgs.pc'
+[12.336s] Level 1:colcon.colcon_core.environment:checking '/workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages'
+[12.336s] Level 1:colcon.colcon_core.shell:create_environment_hook('opennav_docking_msgs', 'pythonpath')
+[12.336s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/hook/pythonpath.ps1'
+[12.337s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/hook/pythonpath.dsv'
+[12.337s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/hook/pythonpath.sh'
+[12.338s] Level 1:colcon.colcon_core.environment:checking '/workspaces/install/opennav_docking_msgs/bin'
+[12.338s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/package.ps1'
+[12.339s] INFO:colcon.colcon_core.shell:Creating package descriptor '/workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/package.dsv'
+[12.340s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/package.sh'
+[12.340s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/package.bash'
+[12.341s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/install/opennav_docking_msgs/share/opennav_docking_msgs/package.zsh'
+[12.341s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/workspaces/install/opennav_docking_msgs/share/colcon-core/packages/opennav_docking_msgs)
+[12.342s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/workspaces/src/opennav_docking_core' with build type 'ament_cmake'
+[12.342s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/workspaces/src/opennav_docking_core'
+[12.342s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[12.342s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[12.347s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/workspaces/src/wildbot_strategy' with build type 'ament_cmake'
+[12.347s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/workspaces/src/wildbot_strategy'
+[12.347s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[12.347s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[12.360s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/workspaces/build/opennav_docking_core': AMENT_PREFIX_PATH=/workspaces/install/opennav_docking_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspaces/install/opennav_docking_msgs:/robot_ws/install/orbbec_description:/robot_ws/install/orbbec_camera:/robot_ws/install/orbbec_camera_msgs:/robot_ws/install/oradar_lidar:/robot_ws/install/kros_car:/robot_ws/install/kros_car_description:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/robot_ws/install/lidar_pkg:/opt/ros/jazzy LD_LIBRARY_PATH=/workspaces/install/opennav_docking_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake /workspaces/src/opennav_docking_core -DCMAKE_INSTALL_PREFIX=/workspaces/install/opennav_docking_core
+[12.362s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/workspaces/build/wildbot_strategy': AMENT_PREFIX_PATH=/workspaces/install/opennav_docking_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspaces/install/opennav_docking_msgs:/robot_ws/install/orbbec_description:/robot_ws/install/orbbec_camera:/robot_ws/install/orbbec_camera_msgs:/robot_ws/install/oradar_lidar:/robot_ws/install/kros_car:/robot_ws/install/kros_car_description:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/robot_ws/install/lidar_pkg:/opt/ros/jazzy LD_LIBRARY_PATH=/workspaces/install/opennav_docking_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake /workspaces/src/wildbot_strategy -DCMAKE_INSTALL_PREFIX=/workspaces/install/wildbot_strategy
+[14.128s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/workspaces/build/wildbot_strategy' returned '0': AMENT_PREFIX_PATH=/workspaces/install/opennav_docking_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspaces/install/opennav_docking_msgs:/robot_ws/install/orbbec_description:/robot_ws/install/orbbec_camera:/robot_ws/install/orbbec_camera_msgs:/robot_ws/install/oradar_lidar:/robot_ws/install/kros_car:/robot_ws/install/kros_car_description:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/robot_ws/install/lidar_pkg:/opt/ros/jazzy LD_LIBRARY_PATH=/workspaces/install/opennav_docking_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake /workspaces/src/wildbot_strategy -DCMAKE_INSTALL_PREFIX=/workspaces/install/wildbot_strategy
+[14.129s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/workspaces/build/wildbot_strategy': AMENT_PREFIX_PATH=/workspaces/install/opennav_docking_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspaces/install/opennav_docking_msgs:/robot_ws/install/orbbec_description:/robot_ws/install/orbbec_camera:/robot_ws/install/orbbec_camera_msgs:/robot_ws/install/oradar_lidar:/robot_ws/install/kros_car:/robot_ws/install/kros_car_description:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/robot_ws/install/lidar_pkg:/opt/ros/jazzy LD_LIBRARY_PATH=/workspaces/install/opennav_docking_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /workspaces/build/wildbot_strategy -- -j22 -l22
+[14.439s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/workspaces/build/opennav_docking_core' returned '0': AMENT_PREFIX_PATH=/workspaces/install/opennav_docking_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspaces/install/opennav_docking_msgs:/robot_ws/install/orbbec_description:/robot_ws/install/orbbec_camera:/robot_ws/install/orbbec_camera_msgs:/robot_ws/install/oradar_lidar:/robot_ws/install/kros_car:/robot_ws/install/kros_car_description:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/robot_ws/install/lidar_pkg:/opt/ros/jazzy LD_LIBRARY_PATH=/workspaces/install/opennav_docking_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake /workspaces/src/opennav_docking_core -DCMAKE_INSTALL_PREFIX=/workspaces/install/opennav_docking_core
+[14.440s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/workspaces/build/opennav_docking_core': AMENT_PREFIX_PATH=/workspaces/install/opennav_docking_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspaces/install/opennav_docking_msgs:/robot_ws/install/orbbec_description:/robot_ws/install/orbbec_camera:/robot_ws/install/orbbec_camera_msgs:/robot_ws/install/oradar_lidar:/robot_ws/install/kros_car:/robot_ws/install/kros_car_description:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/robot_ws/install/lidar_pkg:/opt/ros/jazzy LD_LIBRARY_PATH=/workspaces/install/opennav_docking_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /workspaces/build/opennav_docking_core -- -j22 -l22
+[14.513s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/workspaces/build/opennav_docking_core' returned '0': AMENT_PREFIX_PATH=/workspaces/install/opennav_docking_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspaces/install/opennav_docking_msgs:/robot_ws/install/orbbec_description:/robot_ws/install/orbbec_camera:/robot_ws/install/orbbec_camera_msgs:/robot_ws/install/oradar_lidar:/robot_ws/install/kros_car:/robot_ws/install/kros_car_description:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/robot_ws/install/lidar_pkg:/opt/ros/jazzy LD_LIBRARY_PATH=/workspaces/install/opennav_docking_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /workspaces/build/opennav_docking_core -- -j22 -l22
+[14.515s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/workspaces/build/opennav_docking_core': AMENT_PREFIX_PATH=/workspaces/install/opennav_docking_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspaces/install/opennav_docking_msgs:/robot_ws/install/orbbec_description:/robot_ws/install/orbbec_camera:/robot_ws/install/orbbec_camera_msgs:/robot_ws/install/oradar_lidar:/robot_ws/install/kros_car:/robot_ws/install/kros_car_description:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/robot_ws/install/lidar_pkg:/opt/ros/jazzy LD_LIBRARY_PATH=/workspaces/install/opennav_docking_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --install /workspaces/build/opennav_docking_core
+[14.528s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(opennav_docking_core)
+[14.529s] Level 1:colcon.colcon_core.environment:checking '/workspaces/install/opennav_docking_core' for CMake module files
+[14.529s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/workspaces/build/opennav_docking_core' returned '0': AMENT_PREFIX_PATH=/workspaces/install/opennav_docking_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspaces/install/opennav_docking_msgs:/robot_ws/install/orbbec_description:/robot_ws/install/orbbec_camera:/robot_ws/install/orbbec_camera_msgs:/robot_ws/install/oradar_lidar:/robot_ws/install/kros_car:/robot_ws/install/kros_car_description:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/robot_ws/install/lidar_pkg:/opt/ros/jazzy LD_LIBRARY_PATH=/workspaces/install/opennav_docking_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --install /workspaces/build/opennav_docking_core
+[14.529s] Level 1:colcon.colcon_core.environment:checking '/workspaces/install/opennav_docking_core' for CMake config files
+[14.529s] Level 1:colcon.colcon_core.shell:create_environment_hook('opennav_docking_core', 'cmake_prefix_path')
+[14.530s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/install/opennav_docking_core/share/opennav_docking_core/hook/cmake_prefix_path.ps1'
+[14.530s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspaces/install/opennav_docking_core/share/opennav_docking_core/hook/cmake_prefix_path.dsv'
+[14.531s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/install/opennav_docking_core/share/opennav_docking_core/hook/cmake_prefix_path.sh'
+[14.532s] Level 1:colcon.colcon_core.environment:checking '/workspaces/install/opennav_docking_core/bin'
+[14.532s] Level 1:colcon.colcon_core.environment:checking '/workspaces/install/opennav_docking_core/lib/pkgconfig/opennav_docking_core.pc'
+[14.532s] Level 1:colcon.colcon_core.environment:checking '/workspaces/install/opennav_docking_core/lib/python3.12/site-packages'
+[14.532s] Level 1:colcon.colcon_core.environment:checking '/workspaces/install/opennav_docking_core/bin'
+[14.532s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/install/opennav_docking_core/share/opennav_docking_core/package.ps1'
+[14.533s] INFO:colcon.colcon_core.shell:Creating package descriptor '/workspaces/install/opennav_docking_core/share/opennav_docking_core/package.dsv'
+[14.533s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/install/opennav_docking_core/share/opennav_docking_core/package.sh'
+[14.534s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/install/opennav_docking_core/share/opennav_docking_core/package.bash'
+[14.534s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/install/opennav_docking_core/share/opennav_docking_core/package.zsh'
+[14.534s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/workspaces/install/opennav_docking_core/share/colcon-core/packages/opennav_docking_core)
+[14.535s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(opennav_docking_core)
+[14.535s] Level 1:colcon.colcon_core.environment:checking '/workspaces/install/opennav_docking_core' for CMake module files
+[14.535s] Level 1:colcon.colcon_core.environment:checking '/workspaces/install/opennav_docking_core' for CMake config files
+[14.536s] Level 1:colcon.colcon_core.shell:create_environment_hook('opennav_docking_core', 'cmake_prefix_path')
+[14.536s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/install/opennav_docking_core/share/opennav_docking_core/hook/cmake_prefix_path.ps1'
+[14.536s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspaces/install/opennav_docking_core/share/opennav_docking_core/hook/cmake_prefix_path.dsv'
+[14.536s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/install/opennav_docking_core/share/opennav_docking_core/hook/cmake_prefix_path.sh'
+[14.537s] Level 1:colcon.colcon_core.environment:checking '/workspaces/install/opennav_docking_core/bin'
+[14.537s] Level 1:colcon.colcon_core.environment:checking '/workspaces/install/opennav_docking_core/lib/pkgconfig/opennav_docking_core.pc'
+[14.537s] Level 1:colcon.colcon_core.environment:checking '/workspaces/install/opennav_docking_core/lib/python3.12/site-packages'
+[14.537s] Level 1:colcon.colcon_core.environment:checking '/workspaces/install/opennav_docking_core/bin'
+[14.538s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/install/opennav_docking_core/share/opennav_docking_core/package.ps1'
+[14.538s] INFO:colcon.colcon_core.shell:Creating package descriptor '/workspaces/install/opennav_docking_core/share/opennav_docking_core/package.dsv'
+[14.538s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/install/opennav_docking_core/share/opennav_docking_core/package.sh'
+[14.539s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/install/opennav_docking_core/share/opennav_docking_core/package.bash'
+[14.539s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/install/opennav_docking_core/share/opennav_docking_core/package.zsh'
+[14.539s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/workspaces/install/opennav_docking_core/share/colcon-core/packages/opennav_docking_core)
+[14.540s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/workspaces/src/opennav_docking' with build type 'ament_cmake'
+[14.540s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/workspaces/src/opennav_docking'
+[14.540s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[14.540s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[14.562s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/workspaces/build/opennav_docking': AMENT_PREFIX_PATH=/workspaces/install/opennav_docking_core:/workspaces/install/opennav_docking_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspaces/install/opennav_docking_core:/workspaces/install/opennav_docking_msgs:/robot_ws/install/orbbec_description:/robot_ws/install/orbbec_camera:/robot_ws/install/orbbec_camera_msgs:/robot_ws/install/oradar_lidar:/robot_ws/install/kros_car:/robot_ws/install/kros_car_description:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/robot_ws/install/lidar_pkg:/opt/ros/jazzy LD_LIBRARY_PATH=/workspaces/install/opennav_docking_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake /workspaces/src/opennav_docking -DCMAKE_INSTALL_PREFIX=/workspaces/install/opennav_docking
+[17.899s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/workspaces/build/opennav_docking' returned '0': AMENT_PREFIX_PATH=/workspaces/install/opennav_docking_core:/workspaces/install/opennav_docking_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspaces/install/opennav_docking_core:/workspaces/install/opennav_docking_msgs:/robot_ws/install/orbbec_description:/robot_ws/install/orbbec_camera:/robot_ws/install/orbbec_camera_msgs:/robot_ws/install/oradar_lidar:/robot_ws/install/kros_car:/robot_ws/install/kros_car_description:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/robot_ws/install/lidar_pkg:/opt/ros/jazzy LD_LIBRARY_PATH=/workspaces/install/opennav_docking_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake /workspaces/src/opennav_docking -DCMAKE_INSTALL_PREFIX=/workspaces/install/opennav_docking
+[17.900s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/workspaces/build/opennav_docking': AMENT_PREFIX_PATH=/workspaces/install/opennav_docking_core:/workspaces/install/opennav_docking_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspaces/install/opennav_docking_core:/workspaces/install/opennav_docking_msgs:/robot_ws/install/orbbec_description:/robot_ws/install/orbbec_camera:/robot_ws/install/orbbec_camera_msgs:/robot_ws/install/oradar_lidar:/robot_ws/install/kros_car:/robot_ws/install/kros_car_description:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/robot_ws/install/lidar_pkg:/opt/ros/jazzy LD_LIBRARY_PATH=/workspaces/install/opennav_docking_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /workspaces/build/opennav_docking -- -j22 -l22
+[25.455s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/workspaces/build/wildbot_strategy' returned '0': AMENT_PREFIX_PATH=/workspaces/install/opennav_docking_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspaces/install/opennav_docking_msgs:/robot_ws/install/orbbec_description:/robot_ws/install/orbbec_camera:/robot_ws/install/orbbec_camera_msgs:/robot_ws/install/oradar_lidar:/robot_ws/install/kros_car:/robot_ws/install/kros_car_description:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/robot_ws/install/lidar_pkg:/opt/ros/jazzy LD_LIBRARY_PATH=/workspaces/install/opennav_docking_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /workspaces/build/wildbot_strategy -- -j22 -l22
+[25.457s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/workspaces/build/wildbot_strategy': AMENT_PREFIX_PATH=/workspaces/install/opennav_docking_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspaces/install/opennav_docking_msgs:/robot_ws/install/orbbec_description:/robot_ws/install/orbbec_camera:/robot_ws/install/orbbec_camera_msgs:/robot_ws/install/oradar_lidar:/robot_ws/install/kros_car:/robot_ws/install/kros_car_description:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/robot_ws/install/lidar_pkg:/opt/ros/jazzy LD_LIBRARY_PATH=/workspaces/install/opennav_docking_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --install /workspaces/build/wildbot_strategy
+[25.480s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(wildbot_strategy)
+[25.480s] Level 1:colcon.colcon_core.environment:checking '/workspaces/install/wildbot_strategy' for CMake module files
+[25.481s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/workspaces/build/wildbot_strategy' returned '0': AMENT_PREFIX_PATH=/workspaces/install/opennav_docking_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspaces/install/opennav_docking_msgs:/robot_ws/install/orbbec_description:/robot_ws/install/orbbec_camera:/robot_ws/install/orbbec_camera_msgs:/robot_ws/install/oradar_lidar:/robot_ws/install/kros_car:/robot_ws/install/kros_car_description:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/robot_ws/install/lidar_pkg:/opt/ros/jazzy LD_LIBRARY_PATH=/workspaces/install/opennav_docking_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --install /workspaces/build/wildbot_strategy
+[25.481s] Level 1:colcon.colcon_core.environment:checking '/workspaces/install/wildbot_strategy' for CMake config files
+[25.481s] Level 1:colcon.colcon_core.shell:create_environment_hook('wildbot_strategy', 'cmake_prefix_path')
+[25.481s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/install/wildbot_strategy/share/wildbot_strategy/hook/cmake_prefix_path.ps1'
+[25.482s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspaces/install/wildbot_strategy/share/wildbot_strategy/hook/cmake_prefix_path.dsv'
+[25.482s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/install/wildbot_strategy/share/wildbot_strategy/hook/cmake_prefix_path.sh'
+[25.483s] Level 1:colcon.colcon_core.environment:checking '/workspaces/install/wildbot_strategy/lib'
+[25.483s] Level 1:colcon.colcon_core.environment:checking '/workspaces/install/wildbot_strategy/bin'
+[25.483s] Level 1:colcon.colcon_core.environment:checking '/workspaces/install/wildbot_strategy/lib/pkgconfig/wildbot_strategy.pc'
+[25.483s] Level 1:colcon.colcon_core.environment:checking '/workspaces/install/wildbot_strategy/lib/python3.12/site-packages'
+[25.483s] Level 1:colcon.colcon_core.environment:checking '/workspaces/install/wildbot_strategy/bin'
+[25.484s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/install/wildbot_strategy/share/wildbot_strategy/package.ps1'
+[25.484s] INFO:colcon.colcon_core.shell:Creating package descriptor '/workspaces/install/wildbot_strategy/share/wildbot_strategy/package.dsv'
+[25.484s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/install/wildbot_strategy/share/wildbot_strategy/package.sh'
+[25.485s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/install/wildbot_strategy/share/wildbot_strategy/package.bash'
+[25.485s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/install/wildbot_strategy/share/wildbot_strategy/package.zsh'
+[25.485s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/workspaces/install/wildbot_strategy/share/colcon-core/packages/wildbot_strategy)
+[25.486s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(wildbot_strategy)
+[25.486s] Level 1:colcon.colcon_core.environment:checking '/workspaces/install/wildbot_strategy' for CMake module files
+[25.486s] Level 1:colcon.colcon_core.environment:checking '/workspaces/install/wildbot_strategy' for CMake config files
+[25.486s] Level 1:colcon.colcon_core.shell:create_environment_hook('wildbot_strategy', 'cmake_prefix_path')
+[25.486s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/install/wildbot_strategy/share/wildbot_strategy/hook/cmake_prefix_path.ps1'
+[25.487s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspaces/install/wildbot_strategy/share/wildbot_strategy/hook/cmake_prefix_path.dsv'
+[25.487s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/install/wildbot_strategy/share/wildbot_strategy/hook/cmake_prefix_path.sh'
+[25.488s] Level 1:colcon.colcon_core.environment:checking '/workspaces/install/wildbot_strategy/lib'
+[25.488s] Level 1:colcon.colcon_core.environment:checking '/workspaces/install/wildbot_strategy/bin'
+[25.488s] Level 1:colcon.colcon_core.environment:checking '/workspaces/install/wildbot_strategy/lib/pkgconfig/wildbot_strategy.pc'
+[25.488s] Level 1:colcon.colcon_core.environment:checking '/workspaces/install/wildbot_strategy/lib/python3.12/site-packages'
+[25.488s] Level 1:colcon.colcon_core.environment:checking '/workspaces/install/wildbot_strategy/bin'
+[25.488s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/install/wildbot_strategy/share/wildbot_strategy/package.ps1'
+[25.489s] INFO:colcon.colcon_core.shell:Creating package descriptor '/workspaces/install/wildbot_strategy/share/wildbot_strategy/package.dsv'
+[25.489s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/install/wildbot_strategy/share/wildbot_strategy/package.sh'
+[25.489s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/install/wildbot_strategy/share/wildbot_strategy/package.bash'
+[25.490s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/install/wildbot_strategy/share/wildbot_strategy/package.zsh'
+[25.490s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/workspaces/install/wildbot_strategy/share/colcon-core/packages/wildbot_strategy)
+[52.185s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/workspaces/build/opennav_docking' returned '0': AMENT_PREFIX_PATH=/workspaces/install/opennav_docking_core:/workspaces/install/opennav_docking_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspaces/install/opennav_docking_core:/workspaces/install/opennav_docking_msgs:/robot_ws/install/orbbec_description:/robot_ws/install/orbbec_camera:/robot_ws/install/orbbec_camera_msgs:/robot_ws/install/oradar_lidar:/robot_ws/install/kros_car:/robot_ws/install/kros_car_description:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/robot_ws/install/lidar_pkg:/opt/ros/jazzy LD_LIBRARY_PATH=/workspaces/install/opennav_docking_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /workspaces/build/opennav_docking -- -j22 -l22
+[52.186s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/workspaces/build/opennav_docking': AMENT_PREFIX_PATH=/workspaces/install/opennav_docking_core:/workspaces/install/opennav_docking_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspaces/install/opennav_docking_core:/workspaces/install/opennav_docking_msgs:/robot_ws/install/orbbec_description:/robot_ws/install/orbbec_camera:/robot_ws/install/orbbec_camera_msgs:/robot_ws/install/oradar_lidar:/robot_ws/install/kros_car:/robot_ws/install/kros_car_description:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/robot_ws/install/lidar_pkg:/opt/ros/jazzy LD_LIBRARY_PATH=/workspaces/install/opennav_docking_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --install /workspaces/build/opennav_docking
+[52.230s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(opennav_docking)
+[52.230s] Level 1:colcon.colcon_core.environment:checking '/workspaces/install/opennav_docking' for CMake module files
+[52.230s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/workspaces/build/opennav_docking' returned '0': AMENT_PREFIX_PATH=/workspaces/install/opennav_docking_core:/workspaces/install/opennav_docking_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspaces/install/opennav_docking_core:/workspaces/install/opennav_docking_msgs:/robot_ws/install/orbbec_description:/robot_ws/install/orbbec_camera:/robot_ws/install/orbbec_camera_msgs:/robot_ws/install/oradar_lidar:/robot_ws/install/kros_car:/robot_ws/install/kros_car_description:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/robot_ws/install/lidar_pkg:/opt/ros/jazzy LD_LIBRARY_PATH=/workspaces/install/opennav_docking_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/workspaces/install/opennav_docking_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --install /workspaces/build/opennav_docking
+[52.231s] Level 1:colcon.colcon_core.environment:checking '/workspaces/install/opennav_docking' for CMake config files
+[52.231s] Level 1:colcon.colcon_core.shell:create_environment_hook('opennav_docking', 'cmake_prefix_path')
+[52.231s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/install/opennav_docking/share/opennav_docking/hook/cmake_prefix_path.ps1'
+[52.232s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspaces/install/opennav_docking/share/opennav_docking/hook/cmake_prefix_path.dsv'
+[52.233s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/install/opennav_docking/share/opennav_docking/hook/cmake_prefix_path.sh'
+[52.233s] Level 1:colcon.colcon_core.environment:checking '/workspaces/install/opennav_docking/lib'
+[52.233s] Level 1:colcon.colcon_core.shell:create_environment_hook('opennav_docking', 'ld_library_path_lib')
+[52.234s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/install/opennav_docking/share/opennav_docking/hook/ld_library_path_lib.ps1'
+[52.234s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspaces/install/opennav_docking/share/opennav_docking/hook/ld_library_path_lib.dsv'
+[52.234s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/install/opennav_docking/share/opennav_docking/hook/ld_library_path_lib.sh'
+[52.234s] Level 1:colcon.colcon_core.environment:checking '/workspaces/install/opennav_docking/bin'
+[52.235s] Level 1:colcon.colcon_core.environment:checking '/workspaces/install/opennav_docking/lib/pkgconfig/opennav_docking.pc'
+[52.235s] Level 1:colcon.colcon_core.environment:checking '/workspaces/install/opennav_docking/lib/python3.12/site-packages'
+[52.235s] Level 1:colcon.colcon_core.environment:checking '/workspaces/install/opennav_docking/bin'
+[52.235s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/install/opennav_docking/share/opennav_docking/package.ps1'
+[52.236s] INFO:colcon.colcon_core.shell:Creating package descriptor '/workspaces/install/opennav_docking/share/opennav_docking/package.dsv'
+[52.236s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/install/opennav_docking/share/opennav_docking/package.sh'
+[52.237s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/install/opennav_docking/share/opennav_docking/package.bash'
+[52.237s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/install/opennav_docking/share/opennav_docking/package.zsh'
+[52.237s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/workspaces/install/opennav_docking/share/colcon-core/packages/opennav_docking)
+[52.238s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(opennav_docking)
+[52.238s] Level 1:colcon.colcon_core.environment:checking '/workspaces/install/opennav_docking' for CMake module files
+[52.239s] Level 1:colcon.colcon_core.environment:checking '/workspaces/install/opennav_docking' for CMake config files
+[52.239s] Level 1:colcon.colcon_core.shell:create_environment_hook('opennav_docking', 'cmake_prefix_path')
+[52.239s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/install/opennav_docking/share/opennav_docking/hook/cmake_prefix_path.ps1'
+[52.239s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspaces/install/opennav_docking/share/opennav_docking/hook/cmake_prefix_path.dsv'
+[52.240s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/install/opennav_docking/share/opennav_docking/hook/cmake_prefix_path.sh'
+[52.240s] Level 1:colcon.colcon_core.environment:checking '/workspaces/install/opennav_docking/lib'
+[52.240s] Level 1:colcon.colcon_core.shell:create_environment_hook('opennav_docking', 'ld_library_path_lib')
+[52.240s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/install/opennav_docking/share/opennav_docking/hook/ld_library_path_lib.ps1'
+[52.241s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspaces/install/opennav_docking/share/opennav_docking/hook/ld_library_path_lib.dsv'
+[52.241s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/install/opennav_docking/share/opennav_docking/hook/ld_library_path_lib.sh'
+[52.241s] Level 1:colcon.colcon_core.environment:checking '/workspaces/install/opennav_docking/bin'
+[52.241s] Level 1:colcon.colcon_core.environment:checking '/workspaces/install/opennav_docking/lib/pkgconfig/opennav_docking.pc'
+[52.241s] Level 1:colcon.colcon_core.environment:checking '/workspaces/install/opennav_docking/lib/python3.12/site-packages'
+[52.242s] Level 1:colcon.colcon_core.environment:checking '/workspaces/install/opennav_docking/bin'
+[52.242s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/install/opennav_docking/share/opennav_docking/package.ps1'
+[52.242s] INFO:colcon.colcon_core.shell:Creating package descriptor '/workspaces/install/opennav_docking/share/opennav_docking/package.dsv'
+[52.243s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/install/opennav_docking/share/opennav_docking/package.sh'
+[52.243s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/install/opennav_docking/share/opennav_docking/package.bash'
+[52.243s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/install/opennav_docking/share/opennav_docking/package.zsh'
+[52.244s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/workspaces/install/opennav_docking/share/colcon-core/packages/opennav_docking)
+[52.244s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[52.245s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[52.245s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[52.245s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[52.252s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.notify_send': Could not find 'notify-send'
+[52.253s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[52.253s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[52.253s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[52.253s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.NotSupported: Unable to autolaunch a dbus-daemon without a $DISPLAY for X11
+[52.253s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[52.253s] INFO:colcon.colcon_core.shell:Creating prefix script '/workspaces/install/local_setup.ps1'
+[52.254s] INFO:colcon.colcon_core.shell:Creating prefix util module '/workspaces/install/_local_setup_util_ps1.py'
+[52.254s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/workspaces/install/setup.ps1'
+[52.255s] INFO:colcon.colcon_core.shell:Creating prefix script '/workspaces/install/local_setup.sh'
+[52.256s] INFO:colcon.colcon_core.shell:Creating prefix util module '/workspaces/install/_local_setup_util_sh.py'
+[52.256s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/workspaces/install/setup.sh'
+[52.257s] INFO:colcon.colcon_core.shell:Creating prefix script '/workspaces/install/local_setup.bash'
+[52.258s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/workspaces/install/setup.bash'
+[52.259s] INFO:colcon.colcon_core.shell:Creating prefix script '/workspaces/install/local_setup.zsh'
+[52.259s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/workspaces/install/setup.zsh'

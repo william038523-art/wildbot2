@@ -1,0 +1,21 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/opennav_docking_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/opennav_docking_msgs/action/detail/dock_robot__type_support.c.o"
+  "CMakeFiles/opennav_docking_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/opennav_docking_msgs/action/detail/dock_robot__type_support.c.o.d"
+  "CMakeFiles/opennav_docking_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/opennav_docking_msgs/action/detail/undock_robot__type_support.c.o"
+  "CMakeFiles/opennav_docking_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/opennav_docking_msgs/action/detail/undock_robot__type_support.c.o.d"
+  "CMakeFiles/opennav_docking_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/opennav_docking_msgs/srv/detail/reload_database__type_support.c.o"
+  "CMakeFiles/opennav_docking_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/opennav_docking_msgs/srv/detail/reload_database__type_support.c.o.d"
+  "libopennav_docking_msgs__rosidl_typesupport_introspection_c.pdb"
+  "libopennav_docking_msgs__rosidl_typesupport_introspection_c.so"
+  "rosidl_typesupport_introspection_c/opennav_docking_msgs/action/detail/dock_robot__rosidl_typesupport_introspection_c.h"
+  "rosidl_typesupport_introspection_c/opennav_docking_msgs/action/detail/dock_robot__type_support.c"
+  "rosidl_typesupport_introspection_c/opennav_docking_msgs/action/detail/undock_robot__rosidl_typesupport_introspection_c.h"
+  "rosidl_typesupport_introspection_c/opennav_docking_msgs/action/detail/undock_robot__type_support.c"
+  "rosidl_typesupport_introspection_c/opennav_docking_msgs/srv/detail/reload_database__rosidl_typesupport_introspection_c.h"
+  "rosidl_typesupport_introspection_c/opennav_docking_msgs/srv/detail/reload_database__type_support.c"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang C)
+  include(CMakeFiles/opennav_docking_msgs__rosidl_typesupport_introspection_c.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()
